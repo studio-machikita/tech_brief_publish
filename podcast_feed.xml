@@ -25,6 +25,72 @@
     <itunes:type>episodic</itunes:type>
     <podcast:guid>c8740be2-51f9-4580-b870-b33d3c21aa21</podcast:guid>
     <item>
+      <title>#241 OpenAIとシスコ、「Shirudo」を発表 ほか</title>
+      <description>Tech News Radio Show Notes - #241 (2026-11-29)
+
+エピソード情報
+• エピソード: #241
+• 日付: 2026-11-29
+• 尺: 約 11 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• OpenAI and Cisco introduce Shirudo (https://openai.com/index/introducing-shirudo)
+• GitHub - Zabaca/peat: Peat: a fork of Neon&amp;#39;s open-source serverless Postgres, kept on the latest PostgreSQL (19), with a Kubernetes operator. Not affiliated with Neon or Databricks. (https://github.com/Zabaca/peat)
+• Terence Tao sees AI ushering in "Big Math," but calls major tech firms' proofs "toxic waste" (https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/)
+
+注目の深掘り
+• Musk Says Google Interested in Renting More Compute from SpaceX (https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex)
+
+小ネタ・その他
+• New study casts doubt on how AI companies test the safety systems meant to keep their agents in check (https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/)
+• Connected intelligence for in-house legal (https://openai.com/business/learn/connected-intelligence-for-in-house-legal)</description>
+      <enclosure url="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-11-29/episode_audio.mp3" length="11408300" type="audio/mpeg" />
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">Studio Machikita-2026-11-29</guid>
+      <itunes:duration>11:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>OpenAIとシスコ、「Shirudo」を発表 ほか</itunes:title>
+      <itunes:episode>241</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>Tech News Radio Show Notes - #241 (2026-11-29)
+
+エピソード情報
+• エピソード: #241
+• 日付: 2026-11-29
+• 尺: 約 11 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• OpenAI and Cisco introduce Shirudo (https://openai.com/index/introducing-shirudo)
+• GitHub - Zabaca/peat: Peat: a fork of Neon&amp;#39;s open-source serverless Postgres, kept on the latest PostgreSQL (19), with a Kubernetes operator. Not affiliated with Neon or Databricks. (https://github.com/Zabaca/peat)
+• Terence Tao sees AI ushering in "Big Math," but calls major tech firms' proofs "toxic waste" (https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/)
+
+注目の深掘り
+• Musk Says Google Interested in Renting More Compute from SpaceX (https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex)
+
+小ネタ・その他
+• New study casts doubt on how AI companies test the safety systems meant to keep their agents in check (https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/)
+• Connected intelligence for in-house legal (https://openai.com/business/learn/connected-intelligence-for-in-house-legal)</itunes:summary>
+      <link>https://technewsradio.tokyo/episodes/2026-11-29/index.html</link>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="オープニング" />
+        <psc:chapter start="00:00:21.200" title="OpenAI and Cisco introduce Shirudo" href="https://openai.com/index/introducing-shirudo" />
+        <psc:chapter start="00:02:20.580" title="GitHub - Zabaca/peat: Peat: a fork of Neon&amp;#39;s open-source serverless Postgres, kept on the latest PostgreSQL (19), with a Kubernetes operator. Not affiliated with Neon or Databricks." href="https://github.com/Zabaca/peat" />
+        <psc:chapter start="00:04:06.420" title="Terence Tao sees AI ushering in &quot;Big Math,&quot; but calls major tech firms' proofs &quot;toxic waste&quot;" href="https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/" />
+        <psc:chapter start="00:06:16.920" title="Musk Says Google Interested in Renting More Compute from SpaceX" href="https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex" />
+        <psc:chapter start="00:07:58.590" title="New study casts doubt on how AI companies test the safety systems meant to keep their agents in check" href="https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/" />
+        <psc:chapter start="00:09:43.270" title="Connected intelligence for in-house legal" href="https://openai.com/business/learn/connected-intelligence-for-in-house-legal" />
+        <psc:chapter start="00:11:21.650" title="エンディング" />
+      </psc:chapters>
+    </item>
+    <item>
       <title>#240 MetaとAMI Labsによる3件の研究が、ヤン・ルカン氏が大規模言語モデルよりもJEPA型世界モデルに賭ける方針を…</title>
       <description>Tech News Radio Show Notes - #240 (2026-11-28)
 

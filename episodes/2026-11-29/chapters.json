@@ -1,0 +1,42 @@
+[
+  {
+    "start_sec": 0.0,
+    "title": "オープニング",
+    "url": null
+  },
+  {
+    "start_sec": 21.2,
+    "title": "OpenAI and Cisco introduce Shirudo",
+    "url": "https://openai.com/index/introducing-shirudo"
+  },
+  {
+    "start_sec": 140.58,
+    "title": "GitHub - Zabaca/peat: Peat: a fork of Neon&#39;s open-source serverless Postgres, kept on the latest PostgreSQL (19), with a Kubernetes operator. Not affiliated with Neon or Databricks.",
+    "url": "https://github.com/Zabaca/peat"
+  },
+  {
+    "start_sec": 246.42,
+    "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
+    "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/"
+  },
+  {
+    "start_sec": 376.92,
+    "title": "Musk Says Google Interested in Renting More Compute from SpaceX",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex"
+  },
+  {
+    "start_sec": 478.59,
+    "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+    "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/"
+  },
+  {
+    "start_sec": 583.27,
+    "title": "Connected intelligence for in-house legal",
+    "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal"
+  },
+  {
+    "start_sec": 681.65,
+    "title": "エンディング",
+    "url": null
+  }
+]

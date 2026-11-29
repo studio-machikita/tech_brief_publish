@@ -1,0 +1,370 @@
+{
+  "date": "2026-11-29",
+  "episode_date_local": "2026-11-29",
+  "content_snapshot_date": "2026-11-29",
+  "show_length_sec": 712,
+  "audio_size": 11408300,
+  "generated_at": "2026-11-29T01:16:28.766021+00:00",
+  "is_mock": false,
+  "picks": [
+    {
+      "item_id": "item-3fa2e2e2",
+      "title": "OpenAI and Cisco introduce Shirudo",
+      "title_ja": "OpenAIとシスコ、「Shirudo」を発表",
+      "one_liner": "OpenAIとCiscoがLinux向けOSS「Shirudo」を公開",
+      "fingerprint": "3fa2e2e24f147bf630608d3cd4eaa37c",
+      "score": 80,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "item_id": "item-0aab33a6",
+      "title": "GitHub - Zabaca/peat: Peat: a fork of Neon&#39;s open-source serverless Postgres, kept on the latest PostgreSQL (19), with a Kubernetes operator. Not affiliated with Neon or Databricks.",
+      "title_ja": "GitHub - Zabaca/peat: Peat:Neonのオープンソース版サーバーレスPostgresをフォークし、最新のPostgreSQL(19)に対応させたもの。Kubernetesオペレーター付き。NeonおよびDatabricksとは無関係。",
+      "one_liner": "Neon派生のPostgresフォーク「Peat」登場",
+      "fingerprint": "0aab33a63e2cac0c3c773c97b87c8fac",
+      "score": 65,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Hacker News Top"
+      ]
+    },
+    {
+      "item_id": "item-db07afeb",
+      "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
+      "title_ja": "テレンス・タオ氏、AIが「ビッグ・マス」の時代をもたらすと予見――ただし大手テック企業の証明は「有毒廃棄物」と批判",
+      "one_liner": "Terence Tao氏が語るAI時代の「Big Math」構想",
+      "fingerprint": "db07afeb174829454fdf18eda91cd76e",
+      "score": 54,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder"
+      ]
+    },
+    {
+      "item_id": "item-3642bbee",
+      "title": "Musk Says Google Interested in Renting More Compute from SpaceX",
+      "title_ja": "マスク氏「グーグルがスペースXの計算資源の追加レンタルに関心」",
+      "one_liner": "GoogleがSpaceXの計算資源の追加借用に関心",
+      "fingerprint": "3642bbee16a6c03ec4c51fb8ec1d5aa1",
+      "score": 53,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Bloomberg Technology"
+      ]
+    },
+    {
+      "item_id": "item-24e2f708",
+      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+      "title_ja": "新たな研究、AI企業によるエージェント制御用安全システムの検証方法に疑問を投げかける",
+      "one_liner": "AI監視の安全テストは実態を測れていない",
+      "fingerprint": "24e2f7086fac1a23b0767e6f933c9036",
+      "score": 49,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder"
+      ]
+    },
+    {
+      "item_id": "item-b5a4a859",
+      "title": "Connected intelligence for in-house legal",
+      "title_ja": "企業法務のためのコネクテッド・インテリジェンス",
+      "one_liner": "企業の法務部門でAI活用が本格化しています",
+      "fingerprint": "b5a4a859dffae01c1bf9de6d6722ab8e",
+      "score": 47,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "OpenAI News"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item_id": "item-0480d8e4",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "How Intentful uses dots to make more time for growth"
+    },
+    {
+      "item_id": "item-f36de53c",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Dynamic Configuration Validation to Prevent Crash-Looping on Missing Environment Variables: A Pydantic v2 & orjson Post-Mortem"
+    },
+    {
+      "item_id": "item-7192cc09",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Strengthening our defenses against distillation attacks"
+    },
+    {
+      "item_id": "item-7dc08ade",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "September 28, 2026"
+    },
+    {
+      "item_id": "item-f8dbbbdb",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "lua"
+    },
+    {
+      "item_id": "item-bd852571",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Etsy clarifies AI terms after seller backlash"
+    },
+    {
+      "item_id": "item-a7fe7915",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 11, 2026"
+    },
+    {
+      "item_id": "item-42c7b1b5",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Walmart Leans on Value and AI for Holidays"
+    },
+    {
+      "item_id": "item-f2fd59a7",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Iran reportedly used Starlink in military operations against U.S."
+    },
+    {
+      "item_id": "item-14608091",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "How to Build a ATP Tennis Tournament Tracker with Sportmicro"
+    },
+    {
+      "item_id": "item-a63bf767",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "New home - https://ganigeorgiev.com/pocketbase · Issue #7872 · pocketbase/pocketbase"
+    },
+    {
+      "item_id": "item-4e620b09",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’"
+    },
+    {
+      "item_id": "item-cf98a89e",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Safeguards"
+    },
+    {
+      "item_id": "item-a746011b",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Grubhub on Track to Lose $100 Million in 2026"
+    },
+    {
+      "item_id": "item-a4123782",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Copilot code review billing will default to the organization"
+    },
+    {
+      "item_id": "item-d15f571c",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Jensen Huang Apologizes to Employees and Says He’s in Therapy"
+    },
+    {
+      "item_id": "item-2ad0c471",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM"
+    },
+    {
+      "item_id": "item-e90e5051",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com"
+    }
+  ],
+  "score_cache": {
+    "f8dbbbdb3b80b4f170a8272978f579eb": {
+      "score": 38,
+      "title": "lua",
+      "date": "2026-11-29",
+      "reason": "[Claude API Evaluation] Luaは組み込み開発、ゲーム、拡張スクリプトなどで利用される主要なプログラミング言語ですが、タイトル以外の情報がなく、仕様変更や新バージョン、採用事例など具体的なニュース性を確認できません。言語関連トピックとして一定の技術的関心はあるものの、影響範囲と新規性を評価できないため、中程度のスコアに留めます。"
+    },
+    "0480d8e43aaa68b064bd405c98290c5e": {
+      "score": 44,
+      "title": "How Intentful uses dots to make more time for growth",
+      "date": "2026-11-29",
+      "reason": "[Claude API Evaluation] ウェブ調査、提案書作成、メッセージの監視、問題解決までを自律的に進めるAIエージェントの活用事例であり、業務自動化の観点では技術的に興味深い。一方で、記事は新しい基盤技術やアーキテクチャの発表というより、既存のAIエージェントを活用したスタートアップ事例に近い。また、AI・エージェント関連は直近の放送で既出のため、重複分を減点した。 [Editori"
+    },
+    "7192cc09384ef79a10308eedc2179715": {
+      "score": 41,
+      "title": "Strengthening our defenses against distillation attacks",
+      "date": "2026-11-29",
+      "reason": "[Claude API Evaluation] AIモデルの出力を利用して別モデルを訓練する蒸留攻撃への対策は、モデル提供者にとって重要なセキュリティ・知財保護のテーマです。一方で、記事タイトルだけでは具体的な防御手法や業界への影響範囲が不明で、脆弱性対策寄りのニュースでもあるため評価を抑えています。また、既出のAI・モデル関連トピックと近い角度であるため減点しました。 [Editorial: A"
+    },
+    "a4123782c64aa97dc6b6a600cdf1176e": {
+      "score": 21,
+      "title": "Copilot code review billing will default to the organization",
+      "date": "2026-11-29",
+      "reason": "[Claude API Evaluation] GitHub Copilotのコードレビュー料金の請求先が、未設定の場合に個人ではなく組織へ自動的に切り替わるという運用・課金ポリシーの変更です。企業の予算管理や管理者設定には影響しますが、技術的な革新やアーキテクチャの進展は限定的です。Copilot関連かつ既存キーワードに該当するため、同一テーマの続報として減点しました。 [Editorial: "
+    },
+    "7dc08ade5f8a32458a8af08db87dccea": {
+      "score": 39,
+      "title": "September 28, 2026",
+      "date": "2026-11-29",
+      "reason": "[Claude API Evaluation] Agent Platform WorkbenchのCritical/High severity CVE修正は運用上重要ですが、既存機能のセキュリティ保守であり、技術革新や新しいアーキテクチャの発表ではありません。Colab Enterpriseのデフォルトランタイムテンプレート設定も、プロジェクト単位の運用効率を高める改善にとどまります。さらに、既出"
+    },
+    "f2fd59a764394f55f416a9f5edd664b8": {
+      "score": 36,
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "date": "2026-11-29",
+      "reason": "[Claude API Evaluation] 衛星通信サービスが軍事作戦に利用されたという点は、通信インフラの濫用、アクセス制御、地政学的リスクを考えるうえで一定の重要性があります。一方で、記事は「報道による」とする未確認情報で、技術的な新機能や具体的な攻撃手法、Starlinkのアーキテクチャ変更が示されていません。主題も軍事・運用・ガバナンス寄りで、AIやクラウド基盤の革新的ニュースほどエン"
+    },
+    "24e2f7086fac1a23b0767e6f933c9036": {
+      "score": 49,
+      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+      "date": "2026-11-29",
+      "reason": "[Claude API Evaluation] AIエージェントの安全性評価について、標準的な攻撃では検知漏れが0.2〜0.5%でも、攻撃手法を最適化すると約23%まで悪化するという具体的な実証は重要です。安全モニターのベンチマーク設計や、シミュレーション結果を実運用の保証とみなす危険性を示しており、AIシステムの評価・レッドチーム手法に影響します。一方で、新しいモデルや製品の発表ではなく、既存の"
+    },
+    "bd8525711a3aede4d8f9ae4244e0b39a": {
+      "score": 38,
+      "title": "Etsy clarifies AI terms after seller backlash",
+      "date": "2026-11-29",
+      "reason": "[Claude API Evaluation] EtsyがAI利用に関する用語や方針を明確化する動きは、出品者・クリエイターへの影響やプラットフォーム運営上の意義はありますが、新しい技術やアーキテクチャの発表ではありません。ベテランイラストレーターの反発からも、主眼はAI技術の進展ではなく、規約・説明責任・コミュニティ対応にあります。既出のAI関連トピックとも近く、明確な技術的ブレークスルーや具体"
+    },
+    "2ad0c471eef6efbb2fc645ab8db113fc": {
+      "score": 6,
+      "title": "2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM",
+      "date": "2026-11-28",
+      "reason": "[ScoreCache 2026-11-28] [Claude API Evaluation] ブラックフライデーの一般消費者向けテック製品セール情報であり、ソフトウェア技術、アーキテクチャ、AI、クラウドなどへの新規性や技術的影響はほぼありません。評価基準上、スマートフォンやイヤホン等の消費者向けガジェット記事に該当するため、最低評価帯としました。"
+    },
+    "42c7b1b54a3a7d4604ceb6986821613c": {
+      "score": 37,
+      "title": "Walmart Leans on Value and AI for Holidays",
+      "date": "2026-11-29",
+      "reason": "[Claude API Evaluation] Walmartが導入するSparky AIアシスタントは、ギフト調査や献立作成など小売UXへのAI活用事例として一定の実務的価値があります。ただし、基盤モデルや新しいアーキテクチャの発表ではなく、既存AI技術の消費者向け応用にとどまります。また、AI関連は直近の既出キーワードに含まれるため減点対象です。小売業界への影響はあるものの、エンジニアリング上"
+    },
+    "d15f571ce1709accd4c7b46ed1f105f4": {
+      "score": 18,
+      "title": "Jensen Huang Apologizes to Employees and Says He’s in Therapy",
+      "date": "2026-11-29",
+      "reason": "[Claude API Evaluation] Nvidia CEOの謝罪やセラピー、従業員との対話方針は企業文化や経営面では注目されますが、ソフトウェアエンジニアリング、AI技術、半導体アーキテクチャ、開発者向け製品への直接的な影響は限定的です。月次フィードバックの実施は組織運営上の動きではあるものの、技術革新や業界の前提を変える発表ではないため、低めの評価としました。"
+    },
+    "f36de53c8dec072b25ba25d6b4990fe6": {
+      "score": 42,
+      "title": "Dynamic Configuration Validation to Prevent Crash-Looping on Missing Environment Variables: A Pydantic v2 & orjson Post-",
+      "date": "2026-11-29",
+      "reason": "[Claude API Evaluation] Pydantic v2の必須性とNullableの混同、mode=\"before\"バリデータの設計ミス、ValidationError.errors()とorjsonの非シリアライズ可能な例外オブジェクトによる二重障害を具体的に分析しており、実装上の学びはあります。一方で、対象はPythonの設定検証という限定的な開発課題で、業界全体の前提を変える新"
+    },
+    "0aab33a63e2cac0c3c773c97b87c8fac": {
+      "score": 65,
+      "title": "GitHub - Zabaca/peat: Peat: a fork of Neon&#39;s open-source serverless Postgres, kept on the latest PostgreSQL (19), wi",
+      "date": "2026-11-29",
+      "reason": "[Claude API Evaluation] Neon系のオープンソースなサーバーレスPostgresを最新のPostgreSQL 19へ追随させ、Kubernetes Operatorまで提供する点は、クラウドネイティブなデータベース基盤として技術的に注目度が高いです。Postgresの新機能を早期に利用したい組織や、Kubernetes上でデータベース運用を標準化したいチームに影響します。一"
+    },
+    "3fa2e2e24f147bf630608d3cd4eaa37c": {
+      "score": 80,
+      "title": "OpenAI and Cisco introduce Shirudo",
+      "date": "2026-11-29",
+      "reason": "[Claude API Evaluation] OpenAIとCiscoによるLinux向けオープンソース実行基盤は、パッチ適用中の稼働システムを保護するという実運用上の課題に直接取り組む技術であり、Linux基盤、ランタイム、セキュリティ運用に影響し得ます。特にオープンソースとして提供される点は導入・検証の敷居を下げ、企業インフラへの波及性もあります。一方で、現時点の情報では具体的なアーキテクチ"
+    },
+    "cf98a89ef4a5ac4949000a3baf75b5f8": {
+      "score": 26,
+      "title": "Safeguards",
+      "date": "2026-11-26",
+      "reason": "[ScoreCache 2026-11-26] [ScoreCache 2026-11-26] [ScoreCache 2026-11-26] [Claude API Evaluation] タイトルが「Safeguards」のみで、具体的な技術内容、対象製品、影響範囲、新規性を判断できません。一般に安全対策や規制・運用ルールに関する話題と推測され、先端技術の革新というより堅実なリスク管理寄りです"
+    },
+    "a7fe7915fd65b82ac63f88c5832a5ce0": {
+      "score": 38,
+      "title": "October 11, 2026",
+      "date": "2026-11-29",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2のリリースですが、内容の中心は依存パッケージの更新と、pyOpenSSLとcryptographyのバージョン不整合によるgcloud・gsutilの起動障害修正であり、技術的には保守・互換性対応の範囲です。利用者の開発環境を安定化させる実務的な価値はあるものの、アーキテクチャの刷新や新機能、業界"
+    },
+    "4e620b09b68bfe2cdd7054e2831a2c02": {
+      "score": 29,
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "date": "2026-11-29",
+      "reason": "[Claude API Evaluation] Claudeの訓練方針や業務妨害疑惑に対するAnthropicの否定であり、AIの信頼性やモデル評価の観点では一定の重要性があります。ただし、具体的な技術仕様や新モデル、アーキテクチャの発表ではなく、企業側の説明にとどまっています。また、既に取り上げ済みの「Anthropic」「Claude」「AI」「models」に直接関連する同一テーマの続報であ"
+    },
+    "db07afeb174829454fdf18eda91cd76e": {
+      "score": 54,
+      "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
+      "date": "2026-11-29",
+      "reason": "[Claude API Evaluation] AIが数学研究を大規模な人間・AI協働へ変えるという「Big Math」の構想は、研究開発の進め方や検証プロセスに影響し得る興味深い話題です。一方で、具体的な製品、アルゴリズム、導入事例の発表ではなく、主にTerence Tao氏の見解と問題提起にとどまります。また、既に取り上げ済みの「ai」関連トピックと同じ軸であるため20点減点しました。AIによ"
+    },
+    "e90e50512dcc12eb7f81e280e644f3e5": {
+      "score": 6,
+      "title": "The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com",
+      "date": "2026-11-29",
+      "reason": "[Claude API Evaluation] Black Fridayの消費者向けバッグや旅行用品のセール情報であり、ソフトウェア、AI、クラウド、アーキテクチャなどの技術的な新規性やエンジニアリング上の影響がありません。評価基準上、一般消費者向け製品の販促記事に該当するため、最低評価帯としました。"
+    },
+    "3642bbee16a6c03ec4c51fb8ec1d5aa1": {
+      "score": 53,
+      "title": "Musk Says Google Interested in Renting More Compute from SpaceX",
+      "date": "2026-11-29",
+      "reason": "[Claude API Evaluation] 宇宙空間に配置した計算資源をGoogleがSpaceXからレンタルする可能性は、クラウドインフラと衛星ネットワークの融合という点で新規性があり、将来的にはデータセンターの立地やレイテンシ、電力・冷却設計に影響し得ます。一方で、現時点ではMusk氏の発言のみで、契約内容、対象ワークロード、実際の計算基盤、提供時期が明らかになっていません。技術的な実証や"
+    },
+    "a746011b6fa20e28321285555e24cccf": {
+      "score": 23,
+      "title": "Grubhub on Track to Lose $100 Million in 2026",
+      "date": "2026-11-29",
+      "reason": "[Claude API Evaluation] Grubhubの巨額赤字見通しや買収協議の頓挫は、フードデリバリー業界や事業戦略の観点では重要ですが、AI・クラウド・ソフトウェアアーキテクチャなどの技術革新を扱うニュースではありません。エンジニア視点での直接的な影響は限定的で、主に市場競争、事業運営、収益性に関する内容のため低めに評価します。Amazonへの言及はあるものの、既出テーマの単純な続報"
+    },
+    "146080913bbf0bc7580c41e789775403": {
+      "score": 32,
+      "title": "How to Build a ATP Tennis Tournament Tracker with Sportmicro",
+      "date": "2026-11-29",
+      "reason": "[Claude API Evaluation] Next.js、React、TypeScriptで外部スポーツAPIを統合する小規模な実装例であり、API層の分離、環境変数による認証情報管理、fetchのモックテストなど、初学者向けの実践的な知見はあります。ただし、技術的な新規性や影響範囲は限定的で、実際のUIもデータ表示前の段階です。AI・クラウド基盤・主要言語の大きな進化に該当せず、一般的なチ"
+    },
+    "a63bf767e639c94faf749327dced67d4": {
+      "score": 30,
+      "title": "New home - https://ganigeorgiev.com/pocketbase · Issue #7872 · pocketbase/pocketbase",
+      "date": "2026-11-29",
+      "reason": "[Claude API Evaluation] PocketBaseの新しいホームページやプロジェクト移転に関する告知と見られ、バックエンド開発者には一定の関心があるものの、機能追加・アーキテクチャ刷新・業界全体への影響を伴う技術革新ではありません。主にプロジェクト運営や情報提供基盤の変更に留まるため、重要度は低めです。"
+    },
+    "b5a4a859dffae01c1bf9de6d6722ab8e": {
+      "score": 47,
+      "title": "Connected intelligence for in-house legal",
+      "date": "2026-11-29",
+      "reason": "[Claude API Evaluation] 法務部門向けにAIを活用して業務コンテキストの共有や再利用可能なワークフローを構築する内容で、企業内AI活用の実務的な示唆はあります。一方、具体的な製品発表や技術仕様、導入事例ではなく、パネルディスカッション的な内容に留まっているため影響範囲と新規性は限定的です。また、既出キーワードのAIに関連する話題であるため、重複分を減点しています。 [Edit"
+    }
+  },
+  "outputs": {
+    "blog_path": "out/2026-11-29/blog.md",
+    "show_notes_path": "out/2026-11-29/show_notes.md",
+    "script_path": "out/2026-11-29/script_2hosts.md",
+    "audio_path": "out/2026-11-29/episode_audio.wav",
+    "video_full_path": null,
+    "note_draft_path": "out/2026-11-29/note_draft.md",
+    "eyecatch_path": null,
+    "chapters_path": "out/2026-11-29/chapters.json"
+  },
+  "cost": {
+    "llm": [
+      {
+        "model": "gpt-5.6-luna",
+        "calls": 34,
+        "input_tokens": 36787,
+        "output_tokens": 10549,
+        "cost_usd": 0.020016
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "calls": 21,
+        "input_tokens": 46102,
+        "output_tokens": 9741,
+        "cost_usd": 0.189614
+      }
+    ],
+    "tts": {
+      "chars": 4529,
+      "audio_sec": 686.4,
+      "cost_usd": 0.132349
+    },
+    "openai_tts_details": [],
+    "total_cost_usd": 0.341979
+  }
+}

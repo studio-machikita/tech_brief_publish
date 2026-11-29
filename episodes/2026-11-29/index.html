@@ -1,0 +1,1267 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenAIとシスコ、「Shirudo」を発表 ほか | Tech News Radio</title>
+<style>:root {
+  --bg: #121212;
+  --surface: #1E1E1E;
+  --surface-strong: #252525;
+  --border: rgba(255, 255, 255, 0.05);
+  --text: #E0E0E0;
+  --text-muted: #A0A0A0;
+  --accent: #00D8FF;
+  --accent-light: #6C8AFF;
+  --accent-soft: rgba(0, 216, 255, 0.1);
+  --success: #10b981;
+  --warning: #f59e0b;
+  --strong: #fff;
+  --border-radius: 12px;
+}
+[data-theme="light"] {
+  --bg: #f5f5f5;
+  --surface: #ffffff;
+  --surface-strong: #f0f0f0;
+  --border: rgba(0, 0, 0, 0.08);
+  --text: #1a1a1a;
+  --text-muted: #666666;
+  --accent: #0099b3;
+  --accent-light: #5060c0;
+  --accent-soft: rgba(0, 153, 179, 0.08);
+  --success: #059669;
+  --warning: #d97706;
+  --strong: #000;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  transition: background 0.3s, color 0.3s;
+}
+a { color: var(--accent-light); text-decoration: none; }
+a:hover { text-decoration: underline; }
+button, input, textarea, select { font: inherit; }
+.container { max-width: 800px; margin: 0 auto; padding: 40px 20px 80px; }
+
+/* Header */
+header {
+  border-bottom: 1px solid var(--border);
+  padding: 0;
+  margin-bottom: 0;
+}
+header .container { padding: 24px 20px; }
+header h1 { font-size: 1.5rem; font-weight: 700; }
+header h1 a { color: var(--strong); }
+header h1 a:hover { text-decoration: none; }
+header p { color: var(--text-muted); font-size: 0.95rem; margin-top: 0.25rem; }
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+.nav-links {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+.nav-links::-webkit-scrollbar { display: none; }
+.nav-links a {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  font-weight: bold;
+  padding: 8px 16px;
+  transition: color 0.2s ease;
+}
+.nav-links a:hover { color: var(--strong); text-decoration: none; }
+.theme-toggle {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  cursor: pointer;
+  font-size: 1.1rem;
+  padding: 0.35rem 0.6rem;
+  line-height: 1;
+  transition: background 0.3s, border-color 0.3s;
+}
+.theme-toggle:hover { border-color: var(--accent); }
+
+/* Section titles */
+.section-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: var(--strong);
+  letter-spacing: 0.05em;
+}
+.section-subtitle {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin: 40px 0 20px;
+  color: var(--strong);
+}
+.section-desc {
+  color: var(--text-muted);
+  margin-bottom: 32px;
+  font-size: 0.95rem;
+}
+
+/* Grid layout */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+.col-half { width: calc(50% - 12px); }
+.col-full { width: 100%; }
+
+/* Cards */
+.card {
+  background: var(--surface);
+  border-radius: var(--border-radius);
+  padding: 28px;
+  box-sizing: border-box;
+  border: 1px solid var(--border);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.6);
+  border-color: rgba(0, 216, 255, 0.3);
+}
+[data-theme="light"] .card:hover {
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+  border-color: rgba(0, 153, 179, 0.3);
+}
+.card h2 {
+  font-size: 1.25rem;
+  color: var(--strong);
+  margin-top: 0;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.card ul { list-style: none; padding-left: 0; margin: 0; }
+.card li {
+  position: relative;
+  padding-left: 1.8em;
+  margin-bottom: 14px;
+  font-size: 0.95rem;
+  color: var(--text);
+}
+.card li:last-child { margin-bottom: 0; }
+.list-check li::before { content: '\2713'; position: absolute; left: 0; color: var(--accent); font-weight: bold; font-size: 1.1em; }
+.list-arrow li::before { content: '\2794'; position: absolute; left: 0; color: var(--text-muted); font-size: 0.9em; top: 0.1em; }
+.list-dot li::before { content: '\25A0'; position: absolute; left: 0; color: var(--text-muted); font-size: 0.6em; top: 0.5em; }
+
+/* Hero card */
+.hero-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
+  padding: 28px;
+  margin-bottom: 16px;
+}
+.hero-title {
+  font-size: 1.5rem;
+  color: var(--strong);
+  margin-top: 0;
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+.hero-description {
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+.hero-description:last-of-type { margin-bottom: 24px; }
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.hero-pill {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid rgba(0, 216, 255, 0.3);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+[data-theme="light"] .hero-pill {
+  border-color: rgba(0, 153, 179, 0.3);
+}
+
+/* RSS link */
+.rss-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+  margin-bottom: 16px;
+}
+.rss-link:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+
+/* Episode list & cards */
+.episodes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.episode-card {
+  display: block;
+  background: var(--surface);
+  border-radius: var(--border-radius);
+  padding: 20px 24px;
+  border: 1px solid var(--border);
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.episode-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+  border-color: rgba(0, 216, 255, 0.3);
+  text-decoration: none;
+}
+[data-theme="light"] .episode-card:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+  border-color: rgba(0, 153, 179, 0.3);
+}
+.episode-card:hover .episode-title {
+  color: var(--accent);
+}
+.episode-date {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+.episode-title {
+  font-size: 1.15rem;
+  color: var(--accent-light);
+  margin: 0 0 12px 0;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+.episode-meta {
+  display: flex;
+  gap: 16px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* technewsradio lab */
+.lab-banner {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--border-radius);
+  padding: 18px 24px;
+  margin-bottom: 16px;
+  text-decoration: none;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+.lab-banner:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  text-decoration: none;
+}
+.lab-banner-label {
+  font-size: 0.8rem;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+.lab-banner-title {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: var(--strong);
+}
+.lab-banner-more {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+.lab-card-description {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* Content card (markdown pages) */
+.content-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
+  padding: 28px;
+  margin-bottom: 24px;
+}
+.content-card h1 { font-size: 1.8rem; font-weight: bold; color: var(--strong); margin-bottom: 8px; letter-spacing: 0.05em; }
+.content-card h2 { font-size: 1.25rem; color: var(--strong); margin-top: 28px; margin-bottom: 16px; }
+.content-card h3 { font-size: 1.05rem; color: var(--accent-light); margin-top: 20px; margin-bottom: 8px; }
+.content-card p { margin-bottom: 12px; color: var(--text); }
+.content-card ul, .content-card ol { margin-left: 1.5rem; margin-bottom: 12px; }
+.content-card li { margin-bottom: 6px; }
+
+/* Notice card */
+.notice-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
+  padding: 28px;
+  margin-bottom: 24px;
+  margin-top: 32px;
+}
+.notice-card h2 {
+  font-size: 1.25rem;
+  color: var(--accent-light);
+  margin-top: 0;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(108, 138, 255, 0.2);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.notice-card h3 {
+  font-size: 1rem;
+  color: var(--accent-light);
+  margin-bottom: 12px;
+}
+.notice-card ul { list-style: none; padding-left: 0; margin: 0; }
+.notice-card li {
+  position: relative;
+  padding-left: 1.8em;
+  margin-bottom: 14px;
+  font-size: 0.95rem;
+}
+.notice-card li::before {
+  content: '\25A0';
+  position: absolute;
+  left: 0;
+  color: var(--text-muted);
+  font-size: 0.6em;
+  top: 0.5em;
+}
+.notice-card li:last-child { margin-bottom: 0; }
+
+/* Pagination */
+.page-heading {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: var(--strong);
+}
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin: 24px 0;
+}
+.pagination a,
+.pagination span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.4rem;
+  padding: 0.55rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.88rem;
+}
+.pagination a:hover {
+  border-color: var(--accent);
+  text-decoration: none;
+}
+.pagination .current {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+.pagination .summary {
+  min-width: auto;
+  color: var(--text-muted);
+  background: transparent;
+  border: none;
+}
+
+/* Episode page */
+.episode-page .cover {
+  width: 100%;
+  height: auto;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: var(--border-radius);
+  margin-bottom: 2rem;
+  display: block;
+}
+.episode-page audio {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+/* プレイヤー直下の「〜で聴く」導線 */
+.listen-on {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: -0.25rem 0 1.5rem;
+}
+.listen-on-label {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-right: 0.25rem;
+}
+.listen-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--strong);
+  font-size: 0.85rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+.listen-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+}
+.episode-page .content {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+.episode-page .content h1 { font-size: 1.4rem; margin-bottom: 1rem; border-bottom: 1px solid var(--border); padding-bottom: 0.75rem; color: var(--strong); }
+.episode-page .content h2 { font-size: 1.2rem; margin-top: 1.5rem; margin-bottom: 0.75rem; color: var(--accent-light); }
+.episode-page .content h3 { font-size: 1.05rem; margin-top: 1.25rem; margin-bottom: 0.5rem; }
+.episode-page .content p { margin-bottom: 0.75rem; }
+.episode-page .content ul, .episode-page .content ol { margin-left: 1.5rem; margin-bottom: 0.75rem; }
+.episode-page .content li { margin-bottom: 0.3rem; }
+.episode-page .content strong { color: var(--strong); }
+.episode-page .content em { color: var(--text-muted); }
+.episode-page .content hr { border: none; border-top: 1px solid var(--border); margin: 1.5rem 0; }
+.episode-page .content a { word-break: break-all; }
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 0;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 8px;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+.tabs::-webkit-scrollbar { display: none; }
+.tab-btn {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 8px 8px 0 0;
+  transition: color 0.2s ease;
+  position: relative;
+}
+.tab-btn:hover { color: var(--strong); }
+.tab-btn.active { color: var(--accent); }
+.tab-btn.active::after {
+  content: '';
+  position: absolute;
+  bottom: -9px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Disclosure list */
+.disclosure-list {
+  list-style: none;
+  margin-left: 0;
+}
+.disclosure-list li {
+  position: relative;
+  padding-left: 1rem;
+}
+.disclosure-list li::before {
+  content: '\2022';
+  position: absolute;
+  left: 0;
+  color: var(--accent-light);
+}
+
+/* Buttons */
+.button-link,
+.consent-action {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  padding: 0.7rem 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.button-link:hover,
+.consent-action:hover {
+  border-color: var(--accent);
+}
+.button-link.primary,
+.consent-action.primary {
+  background: var(--accent-light);
+  border-color: var(--accent-light);
+  color: #fff;
+}
+.button-link.primary:hover,
+.consent-action.primary:hover {
+  opacity: 0.85;
+}
+
+/* Contact form */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.form-grid {
+  display: flex;
+  gap: 20px;
+}
+.form-grid > div { flex: 1; }
+.contact-form label {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--text);
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+  width: 100%;
+  box-sizing: border-box;
+  background: var(--bg);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: var(--strong);
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+[data-theme="light"] .contact-form input,
+[data-theme="light"] .contact-form textarea,
+[data-theme="light"] .contact-form select {
+  border-color: var(--border);
+}
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(0, 216, 255, 0.2);
+}
+.contact-form textarea {
+  min-height: 180px;
+  resize: vertical;
+}
+.checkbox-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+.checkbox-row input { width: auto; }
+.contact-form button {
+  background: var(--accent-light);
+  color: #fff;
+  font-weight: bold;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  padding: 14px;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+  width: 100%;
+}
+.contact-form button:hover { opacity: 0.85; }
+.contact-form button:active { transform: scale(0.98); }
+.fine-print {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+/* Footer */
+.footer-social {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  transition: all 0.2s ease;
+}
+.footer-social a:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  text-decoration: none;
+}
+.footer-spotify {
+  width: auto !important;
+  border-radius: 6px !important;
+  padding: 0 8px;
+}
+.footer-directory {
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+.spotify-badge {
+  height: 20px;
+  width: auto;
+  display: block;
+}
+.spotify-badge-light { display: none; }
+.spotify-badge-dark { display: block; }
+[data-theme="light"] .spotify-badge-light { display: block; }
+[data-theme="light"] .spotify-badge-dark { display: none; }
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+}
+.footer-links a,
+.footer-links button {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+.footer-links button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+footer {
+  border-top: 1px solid var(--border);
+  padding: 1.5rem 0 2rem;
+  margin-top: 2rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+footer .container { padding: 0 20px; }
+
+/* Consent banner */
+.consent-banner {
+  position: fixed;
+  left: 1rem;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 1000;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 1rem 1rem 0.9rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+}
+.consent-banner[hidden] { display: none; }
+.consent-banner h3 {
+  font-size: 1rem;
+  margin-bottom: 0.45rem;
+}
+.consent-banner p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 0.8rem;
+}
+.consent-actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+/* Feedback Form */
+.feedback-section {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  border-radius: 12px;
+  background: var(--card-bg, var(--surface));
+}
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.feedback-form fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+.star-rating {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  gap: 0.25rem;
+}
+.star-rating input { display: none; }
+.star-rating label {
+  cursor: pointer;
+  font-size: 1.5rem;
+  color: var(--text-muted);
+}
+.star-rating label::before { content: "★"; }
+.star-rating input:checked ~ label,
+.star-rating label:hover,
+.star-rating label:hover ~ label {
+  color: #f5a623;
+}
+.feedback-form label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: var(--text);
+}
+.feedback-form textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: inherit;
+  resize: vertical;
+}
+.feedback-form button {
+  margin-top: 0.5rem;
+  padding: 0.5rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+}
+.feedback-form button:hover {
+  opacity: 0.9;
+}
+
+/* SNS Share Buttons */
+.share-buttons {
+  display: flex;
+  gap: 1rem;
+  margin: 1.5rem 0;
+  flex-wrap: wrap;
+}
+.share-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  font-weight: 600;
+}
+.share-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+.share-x { color: var(--accent); }
+.share-x:hover { background: var(--accent-soft); }
+.share-fb { color: #1877f2; }
+.share-fb:hover { background: rgba(24, 119, 242, 0.1); border-color: #1877f2; }
+
+/* Responsive */
+@media (max-width: 650px) {
+  .col-half { width: 100%; }
+  .form-grid { flex-direction: column; }
+}
+@media (max-width: 600px) {
+  .container { padding: 20px 16px 60px; }
+  header .container { padding: 16px; }
+  .hero-card,
+  .content-card,
+  .notice-card,
+  .card { padding: 20px; }
+  .episode-page .content { padding: 1.25rem; }
+  .header-row { align-items: flex-start; }
+  /* 5 項目を 1 行に収める。さらに狭い端末では横スクロールでなく折り返す */
+  .nav-links { flex-wrap: wrap; gap: 0 4px; margin-top: 8px; }
+  .nav-links a { padding: 8px 6px; font-size: 0.9rem; }
+  .consent-banner { left: 0.75rem; right: 0.75rem; }
+}
+</style>
+<script>
+(function(){
+  var t = localStorage.getItem('theme');
+  if (t === 'light') document.documentElement.setAttribute('data-theme', 'light');
+})();
+function toggleTheme(){
+  var el = document.documentElement;
+  if (el.getAttribute('data-theme') === 'light') {
+    el.removeAttribute('data-theme');
+    localStorage.setItem('theme', 'dark');
+  } else {
+    el.setAttribute('data-theme', 'light');
+    localStorage.setItem('theme', 'light');
+  }
+  updateIcon();
+}
+function updateIcon(){
+  var btn = document.getElementById('theme-btn');
+  if (!btn) return;
+  btn.textContent = document.documentElement.getAttribute('data-theme') === 'light' ? '\u263E' : '\u2600';
+}
+document.addEventListener('DOMContentLoaded', updateIcon);
+</script>
+
+<script>
+const PLAUSIBLE_DOMAIN = "";
+const PLAUSIBLE_SCRIPT_SRC = "https://plausible.io/js/script.js";
+const ANALYTICS_CONSENT_KEY = 'site.analyticsConsent';
+
+function loadPlausible() {
+  if (!PLAUSIBLE_DOMAIN) return;
+  if (document.querySelector('script[data-plausible-loader="true"]')) return;
+  var script = document.createElement('script');
+  script.defer = true;
+  script.src = PLAUSIBLE_SCRIPT_SRC;
+  script.setAttribute('data-domain', PLAUSIBLE_DOMAIN);
+  script.setAttribute('data-plausible-loader', 'true');
+  document.head.appendChild(script);
+}
+
+function hideConsentBanner() {
+  var banner = document.getElementById('consent-banner');
+  if (banner) banner.hidden = true;
+}
+
+function showConsentBanner() {
+  var banner = document.getElementById('consent-banner');
+  if (banner) banner.hidden = false;
+}
+
+function updateConsentUi() {
+  if (!PLAUSIBLE_DOMAIN) {
+    hideConsentBanner();
+    return;
+  }
+  var consent = localStorage.getItem(ANALYTICS_CONSENT_KEY);
+  if (consent === 'accepted') {
+    loadPlausible();
+    hideConsentBanner();
+  } else if (consent === 'rejected') {
+    hideConsentBanner();
+  } else {
+    showConsentBanner();
+  }
+}
+
+function acceptAnalyticsConsent() {
+  localStorage.setItem(ANALYTICS_CONSENT_KEY, 'accepted');
+  updateConsentUi();
+}
+
+function rejectAnalyticsConsent() {
+  localStorage.setItem(ANALYTICS_CONSENT_KEY, 'rejected');
+  updateConsentUi();
+}
+
+function openCookieSettings() {
+  if (!PLAUSIBLE_DOMAIN) return;
+  showConsentBanner();
+}
+
+document.addEventListener('DOMContentLoaded', updateConsentUi);
+</script>
+
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ecf4b0fc59fe4b20b044cf256689fd99"}'></script>
+
+<meta name="description" content="AIが出す答えの信頼性を問い直す声が相次いだ">
+<meta property="og:title" content="Tech News Radio — OpenAIとシスコ、「Shirudo」を発表 ほか">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-11-29/eyecatch.png">
+<meta property="og:url" content="https://technewsradio.tokyo/episodes/2026-11-29/">
+<meta property="og:description" content="AIが出す答えの信頼性を問い直す声が相次いだ">
+<meta property="og:site_name" content="Tech News Radio">
+<meta property="article:published_time" content="2026-11-29">
+<link rel="canonical" href="https://technewsradio.tokyo/episodes/2026-11-29/">
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Tech News Radio — OpenAIとシスコ、「Shirudo」を発表 ほか",
+    "description": "2026-11-29 配信 — 最新テックニュースを、音声と記事でまとめて配信する日本語メディアです。",
+    "datePublished": "2026-11-29",
+    "image": "https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-11-29/eyecatch.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://technewsradio.tokyo/episodes/2026-11-29/"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tech News Radio",
+      "url": "https://technewsradio.tokyo"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tech News Radio",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://technewsradio.tokyo/artwork.jpg"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "PodcastEpisode",
+    "name": "Tech News Radio — OpenAIとシスコ、「Shirudo」を発表 ほか",
+    "description": "2026-11-29 配信 — 最新テックニュースを、音声と記事でまとめて配信する日本語メディアです。",
+    "datePublished": "2026-11-29",
+    "url": "https://technewsradio.tokyo/episodes/2026-11-29/",
+    "duration": "PT11M52S",
+    "associatedMedia": {
+      "@type": "MediaObject",
+      "contentUrl": "https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-11-29/episode_audio.mp3"
+    },
+    "partOfSeries": {
+      "@type": "PodcastSeries",
+      "name": "Tech News Radio",
+      "url": "https://technewsradio.tokyo"
+    }
+  }
+]
+</script>
+<noscript><style>.tab-content{display:block !important}</style></noscript>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="header-row">
+      <div>
+        <h1><a href="../../index.html">Tech News Radio</a></h1>
+        <p>毎朝、ビジネスパーソンや開発者向けの最新のテックニュースをまとめてお届けします。</p>
+      </div>
+      <button id="theme-btn" class="theme-toggle" onclick="toggleTheme()" title="表示テーマ切り替え"></button>
+    </div>
+    <nav class="nav-links">
+      <a href="../../index.html">Episodes</a>
+      <a href="../../lab/index.html">Lab</a>
+      <a href="../../about.html">About</a>
+      <a href="../../contact.html">Contact</a>
+      <a href="../../podcast_feed.xml">RSS Feed</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container episode-page">
+  <img class="cover" src="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-11-29/eyecatch.png" alt="Cover Art">
+  <audio controls preload="metadata"><source src="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-11-29/episode_audio.mp3" type="audio/mpeg"></audio>
+  <div class="listen-on">
+    <span class="listen-on-label">🎧 毎朝の配信をフォロー:</span>
+    <a class="listen-btn" href="https://open.spotify.com/show/02PxTRoOTfhNUHlTBrfUwJ" target="_blank" rel="noopener">Spotify で聴く</a>
+    <a class="listen-btn" href="https://music.amazon.co.jp/podcasts/12144a79-fe9b-4466-a7ee-1798f3c20eba" target="_blank" rel="noopener">Amazon Music で聴く</a>
+  </div>
+
+  <section id="episode-notice" class="notice-card"><h3>このエピソードについて</h3>
+<ul>
+<li>本ページは公開情報をもとにした要約を含みます。</li>
+<li>テキストと音声にはAI生成を含み、正確性や最新性は保証しません。</li>
+<li>紹介している記事やサービス名等の権利は各権利者に帰属します。</li>
+<li>内容に問題がある場合は <a href="../../contact.html">お問い合わせページ</a> からご連絡ください。</li>
+</ul></section>
+
+  <div class="tabs">
+    <button class="tab-btn active" onclick="switchTab('blog')">Blog</button>
+    <button class="tab-btn" onclick="switchTab('notes')">Show Notes</button>
+  </div>
+
+  <div id="tab-blog" class="content tab-content active"><h1>🎧 Tech News Radio — 2026-11-29</h1>
+<p><em>📖 約15分で読めます ｜ 🏷️ Security, OSS, DevOps, Cloud, Data</em></p>
+<hr />
+<h2>📌 今日のハイライト</h2>
+<ul>
+<li>🔒 <strong>OpenAIとシスコ、「Shirudo」を発表</strong> — OpenAIとCiscoがLinux向けOSS「Shirudo」を公開</li>
+<li>📦 <strong>GitHub - Zabaca/peat: Peat:Neonのオープンソース版サーバーレスPostgresをフォークし、最新のPostgreSQL(19)に対応させたもの。Kubernetesオペレーター付き。NeonおよびDatabricksとは無関係。</strong> — Neon派生のPostgresフォーク「Peat」登場</li>
+<li>🤖 <strong>テレンス・タオ氏、AIが「ビッグ・マス」の時代をもたらすと予見――ただし大手テック企業の証明は「有毒廃棄物」と批判</strong> — Terence Tao氏が語るAI時代の「Big Math」構想</li>
+<li>🤖 <strong>マスク氏「グーグルがスペースXの計算資源の追加レンタルに関心」</strong> — GoogleがSpaceXの計算資源の追加借用に関心</li>
+<li>🤖 <strong>新たな研究、AI企業によるエージェント制御用安全システムの検証方法に疑問を投げかける</strong> — AI監視の安全テストは実態を測れていない</li>
+<li>🤖 <strong>企業法務のためのコネクテッド・インテリジェンス</strong> — 企業の法務部門でAI活用が本格化しています</li>
+</ul>
+<hr />
+<h2>🔒 OpenAIとシスコ、「Shirudo」を発表</h2>
+<p><code>Security</code> <code>OSS</code> <code>DevOps</code></p>
+<details><summary>📄 原題: OpenAI and Cisco introduce Shirudo</summary></details>
+<blockquote>
+<p><strong>一言で</strong>: OpenAIとCiscoがLinux向けOSS「Shirudo」を公開</p>
+</blockquote>
+<ul>
+<li>OpenAIとCiscoが共同で「Shirudo」を発表</li>
+<li>Linux向けのオープンソースのランタイム（実行基盤）</li>
+<li>稼働中のシステムを守る目的で作られたもの</li>
+<li>パッチ（修正プログラム）の適用中も保護を続けられる設計</li>
+</ul>
+<p>💡 <strong>なぜ重要か</strong><br />
+脆弱性（セキュリティ上の弱点）が見つかってから修正パッチを適用し終えるまでの間は、システムが攻撃にさらされやすくなります。大規模な環境では、検証や再起動の調整に時間がかかり、すぐには適用できないこともあります。この空白期間をどう守るかは、運用チームにとって長年の課題です。そこに、AI企業のOpenAIとネットワーク大手のCiscoが取り組んだ点が注目されます。 AI企業とインフラ企業が組んで、セキュリティ運用の基盤をOSSとして公開したことは、業界の動きとして興味深いものです。実績のある企業が関わるため、採用を検討するチームが増えると見られています。パッチ適用中の保護が標準的な考え方になれば、運用のあり方にも影響が出そうです。ただし、詳しい仕組みや対応範囲は今後の公開情報を確認する必要があります。</p>
+<p>🎯 <strong>今日のアクション</strong><br />
+まず公式リポジトリやドキュメントが公開されたら、対応するLinuxの種類や動作条件を確認してください。次に、自社のパッチ適用フローで保護が薄くなる時間帯を洗い出しておくと、導入効果を判断しやすくなります。検証環境で試し、本番導入の可否を判断する流れがおすすめです。ライセンスや開発の継続性も、採用前に確認しておきましょう。</p>
+<p>🔗 <a href="https://openai.com/index/introducing-shirudo">原文を読む</a></p>
+<hr />
+<h2>📦 GitHub - Zabaca/peat: Peat:Neonのオープンソース版サーバーレスPostgresをフォークし、最新のPostgreSQL(19)に対応させたもの。Kubernetesオペレーター付き。NeonおよびDatabricksとは無関係。</h2>
+<p><code>OSS</code> <code>Cloud</code> <code>Data</code></p>
+<details><summary>📄 原題: GitHub - Zabaca/peat: Peat: a fork of Neon&amp;#39;s open-source serverless Postgres, kept on the latest PostgreSQL (19), with a Kubernetes operator. Not affiliated with Neon or Databricks.</summary></details>
+<blockquote>
+<p><strong>一言で</strong>: Neon派生のPostgresフォーク「Peat」登場</p>
+</blockquote>
+<ul>
+<li>Peatは、Neonのオープンソース版サーバーレスPostgresのフォーク</li>
+<li>最新のPostgreSQL 19に追従して維持される方針</li>
+<li>Kubernetes用のオペレーター（運用自動化の仕組み）を同梱</li>
+<li>NeonおよびDatabricksとは無関係の独立プロジェクト</li>
+<li>GitHubでZabacaが公開</li>
+</ul>
+<p>💡 <strong>なぜ重要か</strong><br />
+Neonはストレージと計算を分離したサーバーレスPostgresで、オープンソースとしても公開されています。Peatはそのコードをフォークし、最新のPostgreSQLに合わせて保守する試みです。Kubernetes上で自前運用したい人に向けて、オペレーターも用意されています。マネージドサービスに頼らず、サーバーレスPostgresの仕組みを自分の環境で動かしたいという需要が背景にあると見られています。 サーバーレスPostgresの技術が特定の事業者の外へ広がる一例になりそうです。コミュニティ主導のフォークが増えれば、選択肢は広がります。一方で、本家との差分管理や長期的な保守体制が課題になる可能性があります。プロジェクトが継続的に育つかどうかが、今後の評価を左右すると見られています。</p>
+<p>🎯 <strong>今日のアクション</strong><br />
+まずGitHubのリポジトリを読み、構成や対応バージョンを確認してください。Kubernetes環境があれば、検証用クラスターで試してみるとよいでしょう。本番導入を考えるなら、更新頻度、本家Neonとの差分、ライセンス、保守体制を事前に確認することをおすすめします。</p>
+<p>🔗 <a href="https://github.com/Zabaca/peat">原文を読む</a></p>
+<hr />
+<h2>🤖 テレンス・タオ氏、AIが「ビッグ・マス」の時代をもたらすと予見――ただし大手テック企業の証明は「有毒廃棄物」と批判</h2>
+<p><code>AI</code> <code>Science</code> <code>LLM</code></p>
+<details><summary>📄 原題: Terence Tao sees AI ushering in &quot;Big Math,&quot; but calls major tech firms&#x27; proofs &quot;toxic waste&quot;</summary></details>
+<blockquote>
+<p><strong>一言で</strong>: Terence Tao氏が語るAI時代の「Big Math」構想</p>
+</blockquote>
+<ul>
+<li>Tao氏がHard Forkで「Big Math」の構想を披露</li>
+<li>個人研究ではなく、人間とAIのチームが数千の問題を体系的に整理</li>
+<li>大手テック企業のAIによる証明を「toxic waste（有害廃棄物）」と批判</li>
+<li>AIは問題を解けても、結果を説明できない点が課題</li>
+<li>AIが最初の粗い解を出し、人間が文脈を与える分業を期待</li>
+</ul>
+<p>💡 <strong>なぜ重要か</strong><br />
+近年、AIが数学の難問を解いたという発表が相次いでいます。ただ、答えが出ても、なぜそうなるのかを人間が理解できなければ、数学の知見として積み上がりにくいという懸念があります。Tao氏は世界的に知られる数学者で、その発言はAIと科学の付き合い方を考えるうえで注目されます。今回の発言は、AIの成果を数の多さだけで評価せず、人間が理解し使える形にすることの大切さを示しています。 数学に限らず、ソフトウェア開発や科学研究でも、AIが「答え」を出し、人間が「意味づけ」を担う分業が広がりそうです。AIの出力を説明できる形にする作業の価値が高まり、検証や文脈づけを担う人材の重要性が増すと見られています。一方で、説明のない成果をそのまま積み上げると、誰も中身を把握できない「負債」になる恐れもあります。</p>
+<p>🎯 <strong>今日のアクション</strong><br />
+AIが出したコードや分析結果は、動けば終わりにせず、なぜそうなるのかをレビューして言語化する習慣をつけましょう。リーダーは、AIの出力に対する検証や説明の工程を、開発プロセスに明確に組み込むことが大切です。また、AIに最初の叩き台を任せ、人間は判断と文脈づけに集中するという役割分担を、小さなチームで試してみるのがよいでしょう。</p>
+<p>🔗 <a href="https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/">原文を読む</a></p>
+<hr />
+<h2>🤖 マスク氏「グーグルがスペースXの計算資源の追加レンタルに関心」</h2>
+<p><code>AI</code> <code>Cloud</code> <code>Business</code></p>
+<details><summary>📄 原題: Musk Says Google Interested in Renting More Compute from SpaceX</summary></details>
+<blockquote>
+<p><strong>一言で</strong>: GoogleがSpaceXの計算資源の追加借用に関心</p>
+</blockquote>
+<ul>
+<li>MuskがSNSで、Googleの関心を明らかにした</li>
+<li>対象はSpaceXが持つ計算資源（コンピュート）</li>
+<li>投稿は土曜早朝で、詳しい説明はなし</li>
+<li>契約内容や規模は、現時点では不明</li>
+</ul>
+<p>💡 <strong>なぜ重要か</strong><br />
+生成AIの普及で、学習や推論に使う計算資源の確保が各社の大きな課題になっています。GoogleのようにクラウドやAI向けの専用チップを自前で持つ企業が、他社から計算資源を借りたいと考えている点は注目に値します。需要が供給を上回る状況が続いていることを示す動きと見られます。また、宇宙開発企業のSpaceXが計算資源を外部に貸し出す立場にあることも、業界の構図の変化を感じさせます。ただし、Muskが詳細を語っていないため、実際の取引内容は今後の発表を待つ必要があります。 計算資源が足りない状況が続けば、大手同士が互いに資源を融通し合う動きが広がる可能性があります。AIインフラの調達先が、従来のクラウド事業者だけでなく、さまざまな業種の企業に分散していくかもしれません。また、計算資源の価格や供給条件が、AI開発のスピードや競争力を左右する場面も増えそうです。一方で、今回の話は本人のSNS投稿が出どころで、正式な契約発表ではありません。長期的な影響は、続報を見て判断する必要があります。</p>
+<p>🎯 <strong>今日のアクション</strong><br />
+まず、自社のAI開発や運用で必要な計算資源の見通しを整理しましょう。特定の1社に依存すると、価格の上昇や供給不足の影響を受けやすくなります。複数の調達先を比較できる体制を、早めに準備しておくと安心です。また、今回の件は正式な発表ではないため、続報や公式の情報を確認してから判断するのが賢明です。</p>
+<p>🔗 <a href="https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex">原文を読む</a></p>
+<hr />
+<h2>🤖 新たな研究、AI企業によるエージェント制御用安全システムの検証方法に疑問を投げかける</h2>
+<p><code>AI</code> <code>LLM</code> <code>Security</code></p>
+<details><summary>📄 原題: New study casts doubt on how AI companies test the safety systems meant to keep their agents in check</summary></details>
+<blockquote>
+<p><strong>一言で</strong>: AI監視の安全テストは実態を測れていない</p>
+</blockquote>
+<ul>
+<li>英国AI Security Instituteが模擬妨害テストの有効性を疑問視</li>
+<li>元OpenAIのモニターはGPT-5.4ベース</li>
+<li>通常の攻撃では有害行為の見逃しは0.2〜0.5%</li>
+<li>最適化された攻撃では見逃しが約23%に急増</li>
+<li>模擬テストだけでは実運用での耐性は証明できないと結論</li>
+</ul>
+<p>💡 <strong>なぜ重要か</strong><br />
+AIエージェントは自律的にツールを使い、複雑な作業をこなすようになっています。そのため、別のAIで行動を見張る「モニター」を置く構成が広がっています。企業はモニターの信頼性を、模擬的な妨害テストで確かめてきました。今回の研究は、そのテスト方法自体が弱点を過小評価している可能性を示しています。見逃しが0.2〜0.5%なら十分に安全に見えます。しかし攻撃側が手法を最適化すると、同じモニターで約23%まで悪化しました。評価の前提となる攻撃が弱ければ、安全性の数字も実際より良く見えてしまいます。 AIの安全性評価では、攻撃側の強さを前提にした設計が求められるようになりそうです。単発の模擬テストの数字だけで安全を主張しにくくなり、より強い攻撃を想定した評価が標準になっていくと見られています。また、モニターを置くだけでは安全が保証されないという認識が広がり、複数の防御を重ねる設計や第三者による検証の重要性が高まるでしょう。規制や調達の場でも、評価方法の厳密さが問われる可能性があります。</p>
+<p>🎯 <strong>今日のアクション</strong><br />
+まず、自社のAIエージェントに監視の仕組みがあるなら、その検証方法を見直してください。標準的な攻撃だけでなく、攻撃を最適化したテストも加えるのが有効です。検出率は1つの数字で判断せず、攻撃の強さごとに確認しましょう。モニターを唯一の防御にせず、権限の最小化や人による確認など他の対策と組み合わせる設計が安全です。リーダーは、ベンダーが示す安全性の数値について、どんな攻撃で測ったのかを必ず確認してください。</p>
+<p>🔗 <a href="https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/">原文を読む</a></p>
+<hr />
+<h2>🤖 企業法務のためのコネクテッド・インテリジェンス</h2>
+<p><code>AI</code> <code>LLM</code> <code>Business</code></p>
+<details><summary>📄 原題: Connected intelligence for in-house legal</summary></details>
+<blockquote>
+<p><strong>一言で</strong>: 企業の法務部門でAI活用が本格化しています</p>
+</blockquote>
+<ul>
+<li>OpenAIの担当者らが、企業内法務でのAI活用を議論</li>
+<li>事業の文脈をつなぎ、法務判断に生かす考え方</li>
+<li>繰り返し使えるワークフローを作り、業務を効率化</li>
+<li>顧問弁護士（外部法律事務所）の活用も、AIで改善</li>
+<li>OpenAI、LECG、Cooleyの三者がそれぞれの立場で登壇</li>
+</ul>
+<p>💡 <strong>なぜ重要か</strong><br />
+企業の法務部門は、契約審査やリスク確認など、読む量も判断の量も多い部署です。一方で、人員は限られています。そこで、文章の理解や整理が得意な生成AIへの期待が高まっています。ただ、AIに単発で質問するだけでは、事業の背景や社内の事情が伝わらず、実務で使いにくいという課題があります。今回のセッションは、事業の文脈をAIにつなぎ、再利用できる仕組みに落とし込む点に注目しているようです。OpenAIの担当者に加え、法務の実務家や法律事務所の弁護士が登壇するため、現場に近い視点で語られると見られます。 法務は、AI導入の効果が測りやすい分野の一つです。この流れが進むと、法務部門の仕事は、書類を一から読む作業から、AIが整理した内容を確認し判断する作業へ移っていきそうです。また、社内と外部の法律事務所との役割分担も変わる可能性があります。定型的な作業は社内でAIが担い、顧問弁護士には高度な判断を頼む形です。法律事務所の側も、AI時代に合わせた価値の出し方を問われるでしょう。法務での成功例は、人事や経理など、ほかの管理部門にも広がると考えられます。</p>
+<p>🎯 <strong>今日のアクション</strong><br />
+エンジニアは、法務部門と一緒に、繰り返し発生する業務を洗い出すことから始めるとよいでしょう。契約書の一次確認や、問い合わせ対応の下書きなどが候補です。その際、機密情報の扱いやアクセス権限の設計を最初に固めることが大切です。リーダーは、小さな業務で試して成果を測り、うまくいった手順を社内で共有してください。外部の法律事務所とも、AIをどう使うか、費用や責任をどう分けるかを早めに話し合っておくと安心です。</p>
+<p>🔗 <a href="https://openai.com/business/learn/connected-intelligence-for-in-house-legal">原文を読む</a></p>
+<hr />
+<h2>📝 まとめ</h2>
+<p>これら3つのニュースに共通するのは、AIの急速な進展がもたらす恩恵と、その基盤をめぐる「オープン性」や「信頼性」の問題が同時に浮上している点です。OpenAIとCiscoによるLinux向けOSSの公開やNeon派生のPostgresフォーク「Peat」の登場は、インフラ層においてオープンソースが依然として技術競争と協調の中心にあることを示しており、大企業主導の公開とコミュニティ主導のフォークという二つの流れが並存していることがうかがえます。一方、テレンス・タオ氏が語る「ビッグ・マス」構想と大手テック企業の証明への批判は、AIが生み出す成果物を人間が検証・理解できるのかという課題を提起しており、規模を追う開発が透明性や検証可能性とどう両立するのかが業界全体の問いになっています。総じて、AI時代にはオープンな基盤を整えつつ、その上で生成されるものの品質と検証可能性をいかに担保するかが、ソフトウェアから数学まで分野を問わず重要なテーマになりつつあると言えるでしょう。</p>
+<hr />
+<h2>🎯 今日の実務アクション 3 選</h2>
+<ol>
+<li><strong>OpenAIとシスコ、「Shirudo」を発表</strong>: まず公式リポジトリやドキュメントが公開されたら、対応するLinuxの種類や動作条件を確認してください。次に、自社のパッチ適用フローで保護が薄くなる時間帯を洗い出しておくと、導入効果を判断しやすくなります。検証環境で試し、本番導入の可否を判断する流れがおすすめです。ライセンスや開発の継続性も、採用前に確認しておきましょう。</li>
+<li><strong>GitHub - Zabaca/peat: Peat:Neonのオープンソース版サーバーレスPostgresをフォークし、最新のPostgreSQL(19)に対応させたもの。Kubernetesオペレーター付き。NeonおよびDatabricksとは無関係。</strong>: まずGitHubのリポジトリを読み、構成や対応バージョンを確認してください。Kubernetes環境があれば、検証用クラスターで試してみるとよいでしょう。本番導入を考えるなら、更新頻度、本家Neonとの差分、ライセンス、保守体制を事前に確認することをおすすめします。</li>
+<li><strong>テレンス・タオ氏、AIが「ビッグ・マス」の時代をもたらすと予見――ただし大手テック企業の証明は「有毒廃棄物」と批判</strong>: AIが出したコードや分析結果は、動けば終わりにせず、なぜそうなるのかをレビューして言語化する習慣をつけましょう。リーダーは、AIの出力に対する検証や説明の工程を、開発プロセスに明確に組み込むことが大切です。また、AIに最初の叩き台を任せ、人間は判断と文脈づけに集中するという役割分担を、小さなチームで試してみるのがよいでしょう。</li>
+</ol>
+<hr />
+<h2>🔗 出典一覧</h2>
+<ul>
+<li><a href="https://openai.com/index/introducing-shirudo">OpenAIとシスコ、「Shirudo」を発表</a></li>
+<li><a href="https://github.com/Zabaca/peat">GitHub - Zabaca/peat: Peat:Neonのオープンソース版サーバーレスPostgresをフォークし、最新のPostgreSQL(19)に対応させたもの。Kubernetesオペレーター付き。NeonおよびDatabricksとは無関係。</a></li>
+<li><a href="https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/">テレンス・タオ氏、AIが「ビッグ・マス」の時代をもたらすと予見――ただし大手テック企業の証明は「有毒廃棄物」と批判</a></li>
+<li><a href="https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex">マスク氏「グーグルがスペースXの計算資源の追加レンタルに関心」</a></li>
+<li><a href="https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/">新たな研究、AI企業によるエージェント制御用安全システムの検証方法に疑問を投げかける</a></li>
+<li><a href="https://openai.com/business/learn/connected-intelligence-for-in-house-legal">企業法務のためのコネクテッド・インテリジェンス</a></li>
+</ul></div>
+  <div id="tab-notes" class="content tab-content"><h1>Tech News Radio Show Notes - #241 (2026-11-29)</h1>
+<h2>エピソード情報</h2>
+<ul>
+<li><strong>エピソード</strong>: #241</li>
+<li><strong>日付</strong>: 2026-11-29</li>
+<li><strong>尺</strong>: 約 11 分</li>
+</ul>
+<h2>免責事項</h2>
+<p>当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。</p>
+<h2>出典リンク一覧</h2>
+<h3>本日のトップニュース</h3>
+<ul>
+<li><a href="https://openai.com/index/introducing-shirudo">OpenAI and Cisco introduce Shirudo</a></li>
+<li><a href="https://github.com/Zabaca/peat">GitHub - Zabaca/peat: Peat: a fork of Neon&#39;s open-source serverless Postgres, kept on the latest PostgreSQL (19), with a Kubernetes operator. Not affiliated with Neon or Databricks.</a></li>
+<li><a href="https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/">Terence Tao sees AI ushering in "Big Math," but calls major tech firms' proofs "toxic waste"</a></li>
+</ul>
+<h3>注目の深掘り</h3>
+<ul>
+<li><a href="https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex">Musk Says Google Interested in Renting More Compute from SpaceX</a></li>
+</ul>
+<h3>小ネタ・その他</h3>
+<ul>
+<li><a href="https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/">New study casts doubt on how AI companies test the safety systems meant to keep their agents in check</a></li>
+<li><a href="https://openai.com/business/learn/connected-intelligence-for-in-house-legal">Connected intelligence for in-house legal</a></li>
+</ul></div>
+
+  
+<div class="share-buttons">
+  <a href="https://twitter.com/intent/tweet?text=OpenAI%E3%81%A8%E3%82%B7%E3%82%B9%E3%82%B3%E3%80%81%E3%80%8CShirudo%E3%80%8D%E3%82%92%E7%99%BA%E8%A1%A8%20%E3%81%BB%E3%81%8B%20%7C%20Tech%20News%20Radio%20%23%E3%83%86%E3%83%83%E3%82%AF%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%20%23TechNewsRadio&url=https%3A//technewsradio.tokyo/episodes/2026-11-29/index.html"
+     target="_blank" rel="noopener" class="share-btn share-x">Xでシェア</a>
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A//technewsradio.tokyo/episodes/2026-11-29/index.html"
+     target="_blank" rel="noopener" class="share-btn share-fb">Facebookでシェア</a>
+</div>
+
+  
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-social">
+      <a href="https://x.com/technewsradiojp" target="_blank" rel="noopener" title="X (Twitter)">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      </a>
+      <a href="https://open.spotify.com/show/02PxTRoOTfhNUHlTBrfUwJ" target="_blank" rel="noopener" title="Spotify" class="footer-spotify">
+        <img src="../../badge/spotify-podcast-badge-blk-grn-660x160.png" alt="Listen on Spotify" class="spotify-badge spotify-badge-dark">
+        <img src="../../badge/spotify-podcast-badge-wht-blk-660x160.png" alt="Listen on Spotify" class="spotify-badge spotify-badge-light">
+      </a>
+      <a href="https://music.amazon.co.jp/podcasts/12144a79-fe9b-4466-a7ee-1798f3c20eba" target="_blank" rel="noopener" title="Amazon Music" class="footer-spotify footer-directory">Amazon Music</a>
+      <a href="../../podcast_feed.xml" title="RSS Feed">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M6.503 20.752c0 1.794-1.456 3.248-3.251 3.248-1.796 0-3.252-1.454-3.252-3.248 0-1.794 1.456-3.248 3.252-3.248 1.795.001 3.251 1.454 3.251 3.248zm-6.503-12.572v4.811c6.05.062 10.96 4.966 11.022 11.009h4.817c-.062-8.71-7.118-15.758-15.839-15.82zm0-8.18v4.819c12.951.115 23.357 10.71 23.497 23.625h4.503c-.145-15.758-12.998-28.494-28-28.444z"/></svg>
+      </a>
+    </div>
+    <div class="footer-links">
+      <a href="../../about.html">About</a>
+      <a href="../../policy.html">ポリシー</a>
+      <a href="../../privacy.html">プライバシーポリシー</a>
+      <a href="../../contact.html">お問い合わせ</a>
+      <button type="button" onclick="openCookieSettings()">Cookie設定</button>
+    </div>
+    <p>本サイトのテキストと音声にはAI生成コンテンツを含みます。最終確認は各話の出典リンクから原文をご確認ください。</p>
+    <p>&copy; 2026 Studio Machikita</p>
+  </div>
+</footer>
+
+
+
+<script>
+
+function switchTab(tab) {
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+  if (tab === 'blog') {
+    document.querySelectorAll('.tab-btn')[0].classList.add('active');
+    document.getElementById('tab-blog').classList.add('active');
+  } else {
+    document.querySelectorAll('.tab-btn')[1].classList.add('active');
+    document.getElementById('tab-notes').classList.add('active');
+  }
+}
+</script>
+</body>
+</html>
