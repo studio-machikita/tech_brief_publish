@@ -1,0 +1,370 @@
+{
+  "date": "2026-11-30",
+  "episode_date_local": "2026-11-30",
+  "content_snapshot_date": "2026-11-30",
+  "show_length_sec": 710,
+  "audio_size": 11366444,
+  "generated_at": "2026-11-30T02:00:25.986318+00:00",
+  "is_mock": false,
+  "picks": [
+    {
+      "item_id": "item-924f0a46",
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "title_ja": "インドのアストロベース、7500万ドルを調達 スペースX型の再利用ロケット開発へ",
+      "one_liner": "インドのAstrobaseが75Mドル調達、再使用ロケットへ",
+      "fingerprint": "924f0a469cf8511c6a1321640d6a1def",
+      "score": 79,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "item_id": "item-39faa817",
+      "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
+      "title_ja": "Anthropic、シンガポールに拠点を開設 シンガポール政府と覚書を締結",
+      "one_liner": "Anthropicがシンガポール拠点を開設し政府と覚書",
+      "fingerprint": "39faa8177c8a3aa4c6e6c85e8c9e452e",
+      "score": 66,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Anthropic News"
+      ]
+    },
+    {
+      "item_id": "item-77176d74",
+      "title": "Claude and I Found a Dwarf Planet Candidate",
+      "title_ja": "クロードと私で準惑星の候補を発見",
+      "one_liner": "ClaudeとRubinのデータで準惑星候補を発見",
+      "fingerprint": "77176d74325d1b1a06dc6118103ee6f6",
+      "score": 60,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Hacker News Top"
+      ]
+    },
+    {
+      "item_id": "item-e6b13091",
+      "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+      "title_ja": "AIラボが理論上の壁を突破した兆候が強まる中、暗号の専門家パネルが声明を準備中",
+      "one_liner": "AI研究所が暗号解読の理論的壁を破った兆し",
+      "fingerprint": "e6b130913ad5779b5295e44dbad383b1",
+      "score": 58,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder"
+      ]
+    },
+    {
+      "item_id": "item-1ee33336",
+      "title": "Richpanel helps companies automate 50% of support in 30 days",
+      "title_ja": "Richpanel、企業のカスタマーサポートの50%を30日で自動化",
+      "one_liner": "Richpanelが30日でサポート半分を自動化",
+      "fingerprint": "1ee3333609d73ed9d4855730f2856daa",
+      "score": 49,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "item_id": "item-49233907",
+      "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+      "title_ja": "哲学者トーマス・ネーゲル氏、AIに意識があるという考えは「まったくばかげている」",
+      "one_liner": "Nagel氏、AIに意識は宿らないと断言",
+      "fingerprint": "49233907c307b0447fe8135a2902eadf",
+      "score": 49,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item_id": "item-33dcf13f",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body"
+    },
+    {
+      "item_id": "item-0480d8e4",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "How Intentful uses dots to make more time for growth"
+    },
+    {
+      "item_id": "item-a7fe7915",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 11, 2026"
+    },
+    {
+      "item_id": "item-50238eb3",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Chinese AI Firms Confront Dire Future as U.S. Tightens Access to Chips and Tokens"
+    },
+    {
+      "item_id": "item-df9c3d24",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "AI Stocks’ Big Worry: a Chip Glut"
+    },
+    {
+      "item_id": "item-4eb00726",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Claude Code Developer for Hire: Rates, Security Risks & Vetting Guide"
+    },
+    {
+      "item_id": "item-7dc08ade",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "September 28, 2026"
+    },
+    {
+      "item_id": "item-10f2739d",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Singapore Prosus Spinout Targets $100 Million Debut Fund"
+    },
+    {
+      "item_id": "item-7192cc09",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Strengthening our defenses against distillation attacks"
+    },
+    {
+      "item_id": "item-d87544f7",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Cyanobacterium can adapt to simulated Martian conditions"
+    },
+    {
+      "item_id": "item-bd852571",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Etsy clarifies AI terms after seller backlash"
+    },
+    {
+      "item_id": "item-cc33b566",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "从知识资料到公开页面：内容生成、审阅、审批与发布的可追溯工作流"
+    },
+    {
+      "item_id": "item-d9bec800",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "The US lock of the Web"
+    },
+    {
+      "item_id": "item-cf98a89e",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Safeguards"
+    },
+    {
+      "item_id": "item-a4123782",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Copilot code review billing will default to the organization"
+    },
+    {
+      "item_id": "item-ef515062",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Record Dangote Refinery IPO Offers Blueprint for Africa Listings"
+    },
+    {
+      "item_id": "item-30abd562",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More"
+    },
+    {
+      "item_id": "item-81c9b49c",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "194 Best Last Minute Black Friday Deals (2026) to Shop Before They Disappear"
+    }
+  ],
+  "score_cache": {
+    "d9bec8005c073c21270d9d4cb3a9d71a": {
+      "score": 27,
+      "title": "The US lock of the Web",
+      "date": "2026-11-30",
+      "reason": "[Claude API Evaluation] タイトルだけでは具体的な技術、製品、企業、実装内容が判別できず、エンジニアにとっての新規性や実務的インパクトを評価しにくい記事です。米国によるWeb支配・インターネット政策や規制を扱う内容であれば、業界構造には関係しますが、技術革新そのものではないため低めに評価します。"
+    },
+    "0480d8e43aaa68b064bd405c98290c5e": {
+      "score": 44,
+      "title": "How Intentful uses dots to make more time for growth",
+      "date": "2026-11-29",
+      "reason": "[ScoreCache 2026-11-29] [Claude API Evaluation] ウェブ調査、提案書作成、メッセージの監視、問題解決までを自律的に進めるAIエージェントの活用事例であり、業務自動化の観点では技術的に興味深い。一方で、記事は新しい基盤技術やアーキテクチャの発表というより、既存のAIエージェントを活用したスタートアップ事例に近い。また、AI・エージェント関連は直近の放送で"
+    },
+    "7192cc09384ef79a10308eedc2179715": {
+      "score": 36,
+      "title": "Strengthening our defenses against distillation attacks",
+      "date": "2026-11-30",
+      "reason": "[Claude API Evaluation] モデルの蒸留攻撃に対する防御強化は、AIサービスの不正なモデル抽出や知的財産保護に関わる重要なセキュリティテーマです。一方で、記事タイトル以外の具体的な技術内容や新規手法が示されておらず、業界の前提を変える発表とまでは判断できません。既出のAI・モデル関連テーマとも近く、重複による減点を考慮したスコアです。 [Editorial: AI-focuse"
+    },
+    "a4123782c64aa97dc6b6a600cdf1176e": {
+      "score": 19,
+      "title": "Copilot code review billing will default to the organization",
+      "date": "2026-11-30",
+      "reason": "[Claude API Evaluation] Copilotコードレビューの請求先が、設定未選択時に個人ではなく組織へ自動変更されるという運用・課金ポリシーの告知であり、技術的な新機能やアーキテクチャ上の革新性は限定的です。組織の予算管理や利用者への影響はあるものの、業界の前提を変える内容ではありません。既出キーワードのGitHubおよびAI関連の話題と近く、重複分を考慮して低く評価しました。 "
+    },
+    "7dc08ade5f8a32458a8af08db87dccea": {
+      "score": 38,
+      "title": "September 28, 2026",
+      "date": "2026-11-30",
+      "reason": "[Claude API Evaluation] Agent Platform WorkbenchのCritical/High深刻度CVE修正は運用上重要ですが、既存機能の依存パッケージ更新とコンテナイメージのセキュリティ対応であり、新しい技術革新ではありません。Colab Enterpriseのデフォルトランタイムテンプレート設定も、プロジェクト・リージョン単位の管理効率を高める実務的な改善に留ま"
+    },
+    "924f0a469cf8511c6a1321640d6a1def": {
+      "score": 79,
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "date": "2026-11-30",
+      "reason": "[Claude API Evaluation] インド発の宇宙スタートアップが7,500万ドルを調達し、2029年の軌道投入と再使用型ロケットの開発を具体化している点は、先端スタートアップおよび宇宙インフラ分野で高い技術的・産業的インパクトがあります。SpaceXと同じ燃焼サイクルを採用することで実績ある設計思想を活用する一方、独自エンジン、再使用技術、軌道投入の実証には大きな技術リスクが残ります"
+    },
+    "e6b130913ad5779b5295e44dbad383b1": {
+      "score": 58,
+      "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+      "date": "2026-11-30",
+      "reason": "[Claude API Evaluation] AIによる理論暗号解析のブレークスルーは、暗号設計や計算機科学の前提を揺るがし得る非常に重要なテーマです。一方で、現時点では専門家パネルの声明が未公開で、具体的なアルゴリズムや再現可能な成果、実用暗号への影響も確認されていません。また、既出キーワードのAIや関連するAI研究の話題と重なるため、重複分として減点しました。将来の暗号移行を促す可能性はある"
+    },
+    "bd8525711a3aede4d8f9ae4244e0b39a": {
+      "score": 33,
+      "title": "Etsy clarifies AI terms after seller backlash",
+      "date": "2026-11-30",
+      "reason": "[Claude API Evaluation] EtsyのAI利用に関する用語や方針の明確化は、マーケットプレイス運営や出品者コミュニケーション上は意味がありますが、新しいAI技術やアーキテクチャの発表ではありません。出品者の反発を受けた説明の修正にとどまり、技術的な具体性や業界全体への波及効果も限定的です。既出のAI関連トピックと同じ文脈に近いため、重複分も考慮して低めに評価しました。 [Edi"
+    },
+    "30abd562befab03270fa7d9fd914cb43": {
+      "score": 6,
+      "title": "Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
+      "date": "2026-11-30",
+      "reason": "[Claude API Evaluation] AirPods、iPad、MacBookなど一般消費者向け製品のCyber Monday割引情報であり、ソフトウェア技術、アーキテクチャ、クラウド、AIなどの技術革新を含みません。エンジニアリング上の新規性や業界への構造的な影響も限定的なため、最低評価帯としました。"
+    },
+    "ef5150626e34d9307210ecd270ba71f4": {
+      "score": 18,
+      "title": "Record Dangote Refinery IPO Offers Blueprint for Africa Listings",
+      "date": "2026-11-30",
+      "reason": "[Claude API Evaluation] アフリカ最大級の製油所IPOが企業の資金調達や上場モデルに与える影響を扱う金融・市場ニュースであり、技術革新やソフトウェア開発への直接的な関連は限定的です。エンジニア視点では、資本市場インフラや大規模産業設備の事業展開に示唆はあるものの、AI・クラウド・プログラミング言語などの主要技術領域には該当しないため低めに評価します。"
+    },
+    "df9c3d24207c8852537904c68b47f6df": {
+      "score": 41,
+      "title": "AI Stocks’ Big Worry: a Chip Glut",
+      "date": "2026-11-30",
+      "reason": "[Claude API Evaluation] AI向けチップの価格下落や供給過剰懸念は、Nvidia、ネオクラウド、AIインフラ投資の採算性に影響する重要な市場シグナルです。ただし、技術的なブレークスルーや新製品ではなく、主に株価・需給・価格動向の分析にとどまります。また、既出キーワードのAIおよびchipと同じ文脈で、AI計算資源と半導体市場を扱っているため減点しました。 [Editorial"
+    },
+    "cc33b5662492fb41d492932d0e83cf53": {
+      "score": 32,
+      "title": "从知识资料到公开页面：内容生成、审阅、审批与发布的可追溯工作流",
+      "date": "2026-11-30",
+      "reason": "[Claude API Evaluation] 知識資料の版管理、生成内容の人手レビュー、承認、公開後の実ページ確認、不確実な結果の再利用防止など、コンテンツ生成・公開基盤における監査可能性と運用上の安全性を整理した記事です。エンジニア視点では、状態遷移、イミュータブルなバージョン、冪等性、認可確認、公開結果のエンドツーエンド検証といった実務上重要な設計原則を含みます。一方で、新しいアーキテクチャ"
+    },
+    "77176d74325d1b1a06dc6118103ee6f6": {
+      "score": 60,
+      "title": "Claude and I Found a Dwarf Planet Candidate",
+      "date": "2026-11-30",
+      "reason": "[Claude API Evaluation] LLMを天文学データの解析や未知の天体候補の発見に活用した事例で、AIの科学研究への応用として新規性があります。一方で、発見はあくまで候補段階であり、天文学の前提やソフトウェア業界を直接変える技術革新ではありません。既出のAI関連テーマと接点はあるものの、科学探索という新しい応用領域のため大幅な減点は不要と判断しました。 [Editorial: AI"
+    },
+    "1ee3333609d73ed9d4855730f2856daa": {
+      "score": 49,
+      "title": "Richpanel helps companies automate 50% of support in 30 days",
+      "date": "2026-11-30",
+      "reason": "[Claude API Evaluation] GPTベースのAIサポートエージェントが、ツールや手順を組み合わせて顧客対応の半分を自動化する実用事例であり、企業導入の具体性は評価できます。一方で、業界全体の前提を変える基盤技術の発表ではなく、効果もベンダーの主張に依存しています。また、AI・エージェント・モデルは直近放送済みのキーワードで、同じ応用領域の話題として20点減点しました。 [Edit"
+    },
+    "39faa8177c8a3aa4c6e6c85e8c9e452e": {
+      "score": 66,
+      "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
+      "date": "2026-11-30",
+      "reason": "[Claude API Evaluation] Anthropicのシンガポール拠点開設と政府とのMOUは、東南アジアにおけるAI事業展開、企業導入、行政との連携を強化する動きとして重要です。一方で、新しいモデルや基盤技術、アーキテクチャの発表ではなく、主眼は地域展開と政策・事業提携にあります。AI関連ではあるものの、直近のAIトピックと同じ技術革新そのものではないため、業界の前提を変えるほどの評"
+    },
+    "a7fe7915fd65b82ac63f88c5832a5ce0": {
+      "score": 43,
+      "title": "October 11, 2026",
+      "date": "2026-11-30",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2という開発基盤の更新自体は、エージェント実装環境に関わるため一定の技術的 relevanceがあります。しかし、今回の主な内容は依存パッケージの更新と、pyOpenSSL／cryptographyのバージョン不整合によるgcloud・gsutilの起動障害修正であり、革新的な機能追加やアーキテクチ"
+    },
+    "33dcf13fab6a0b738d7d5fb846b6935a": {
+      "score": 47,
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "date": "2026-11-30",
+      "reason": "[Claude API Evaluation] スマートコンタクトレンズやスマートバンデージのように、電子デバイスを眼や皮膚へ直接統合するウェアラブル技術は新規性が高く、医療モニタリングや拡張現実などへの発展性があります。センサー、小型電源、無線通信、生体適合性といった複数の技術課題を同時に解く必要があり、エンジニアリング面でも興味深いテーマです。一方で、記事は2社の探索段階の取り組みを紹介する内"
+    },
+    "49233907c307b0447fe8135a2902eadf": {
+      "score": 49,
+      "title": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+      "date": "2026-11-30",
+      "reason": "[Claude API Evaluation] AIの意識という技術・哲学上の重要な論点を、意識研究の著名な哲学者Thomas Nagelが明確に否定した点には話題性があります。ただし、新しいモデルやアーキテクチャ、実装、実証結果ではなく、AnthropicのAIの福祉に関する議論への批判的見解が中心です。既出キーワードの「AI」に関連する話題ですが、同じ製品発表や技術進展ではないため大幅な減点は"
+    },
+    "81c9b49c6e8cddc971f04e89ca600910": {
+      "score": 6,
+      "title": "194 Best Last Minute Black Friday Deals (2026) to Shop Before They Disappear",
+      "date": "2026-11-30",
+      "reason": "[Claude API Evaluation] ブラックフライデーの一般消費者向けセール情報であり、ソフトウェア技術、AI、クラウド、アーキテクチャなどの技術革新を扱う記事ではありません。エンジニアリング上の新規性や業界への影響も限定的なため、最低評価帯としました。"
+    },
+    "10f2739daa98a8213682303e317b030a": {
+      "score": 38,
+      "title": "Singapore Prosus Spinout Targets $100 Million Debut Fund",
+      "date": "2026-11-30",
+      "reason": "[Claude API Evaluation] 東南アジアのスタートアップ市場における新たな資金供給源としては注目度があります。Prosus出身者によるVCの設立は、今後のAI、ソフトウェア、フィンテックなどへの投資や地域エコシステムの活性化につながる可能性があります。一方で、現時点では具体的な投資先や技術、プロダクトが示されておらず、エンジニアリング上の直接的な影響は限定的です。そのため、技術革"
+    },
+    "50238eb3faa72681f12ad82707844d2d": {
+      "score": 43,
+      "title": "Chinese AI Firms Confront Dire Future as U.S. Tightens Access to Chips and Tokens",
+      "date": "2026-11-30",
+      "reason": "[Claude API Evaluation] 中国のAI開発企業に対する先端GPUへのアクセス制限は、モデル学習・推論基盤、データセンター設計、クラウド調達に大きく影響するため、技術業界への波及性は高いです。一方で、主題は新しいAI技術の発表ではなく、半導体輸出規制という政策・地政学上の続報です。また、既出の「AI」「chip」関連トピックと同じ方向性が強いため減点しました。 [Editoria"
+    },
+    "4eb0072679c07b200584130e738e3ee9": {
+      "score": 41,
+      "title": "Claude Code Developer for Hire: Rates, Security Risks & Vetting Guide",
+      "date": "2026-11-30",
+      "reason": "[Claude API Evaluation] Claude CodeなどのAIコーディングエージェントが生成したアプリに対するBOLA、秘密情報漏えい、管理者APIや決済Webhookの不備を具体的に指摘しており、実務上の有用性はあります。一方で、新しい技術そのものの発表ではなく、既存ツールを使った開発支援・採用単価・監査手順をまとめたガイド記事です。AIエージェントやAI開発という既出キーワー"
+    },
+    "d87544f70dbc34442b64557c58842867": {
+      "score": 36,
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "date": "2026-11-30",
+      "reason": "[Claude API Evaluation] 火星環境でシアノバクテリアが適応できる可能性を示す基礎研究で、将来的な宇宙バイオテクノロジーや現地資源利用につながる点は興味深い。一方、シミュレーション環境での成果に留まり、ソフトウェア、AI、クラウド、ロボティクスなどのエンジニアリング業界への直接的な影響や実用化の具体性はまだ限定的であるため、中程度の評価とした。"
+    },
+    "cf98a89ef4a5ac4949000a3baf75b5f8": {
+      "score": 24,
+      "title": "Safeguards",
+      "date": "2026-11-30",
+      "reason": "[Claude API Evaluation] タイトルだけでは対象技術や具体的な発表内容を特定できず、技術革新・アーキテクチャ変更・実装上の影響を評価できません。「Safeguards」は安全対策や運用ルール、規制対応を示唆する一般的な語であり、仮にセキュリティやガバナンス関連の記事であっても、具体性がないため重要度は低く評価します。 [Editorial: AI-focused source "
+    }
+  },
+  "outputs": {
+    "blog_path": "out/2026-11-30/blog.md",
+    "show_notes_path": "out/2026-11-30/show_notes.md",
+    "script_path": "out/2026-11-30/script_2hosts.md",
+    "audio_path": "out/2026-11-30/episode_audio.wav",
+    "video_full_path": null,
+    "note_draft_path": "out/2026-11-30/note_draft.md",
+    "eyecatch_path": null,
+    "chapters_path": "out/2026-11-30/chapters.json"
+  },
+  "cost": {
+    "llm": [
+      {
+        "model": "gpt-5.6-luna",
+        "calls": 35,
+        "input_tokens": 26546,
+        "output_tokens": 10518,
+        "cost_usd": 0.017931
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "calls": 21,
+        "input_tokens": 45530,
+        "output_tokens": 9666,
+        "cost_usd": 0.18772
+      }
+    ],
+    "tts": {
+      "chars": 4503,
+      "audio_sec": 685.4,
+      "cost_usd": 0.132158
+    },
+    "openai_tts_details": [],
+    "total_cost_usd": 0.337809
+  }
+}

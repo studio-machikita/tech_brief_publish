@@ -25,6 +25,72 @@
     <itunes:type>episodic</itunes:type>
     <podcast:guid>c8740be2-51f9-4580-b870-b33d3c21aa21</podcast:guid>
     <item>
+      <title>#242 インドのアストロベース、7500万ドルを調達 スペースX型の再利用ロケット開発へ ほか</title>
+      <description>Tech News Radio Show Notes - #242 (2026-11-30)
+
+エピソード情報
+• エピソード: #242
+• 日付: 2026-11-30
+• 尺: 約 11 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• India’s Astrobase raises $75M to build SpaceX-style reusable rockets (https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/)
+• Anthropic opens Singapore office and signs MOU with the Government of Singapore (https://www.anthropic.com/news/singapore-office-opening)
+• Claude and I Found a Dwarf Planet Candidate (https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
+
+注目の深掘り
+• An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier (https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/)
+
+小ネタ・その他
+• Richpanel helps companies automate 50% of support in 30 days (https://openai.com/business/customer-stories/richpanel-ai-customer-support)
+• Philosopher Thomas Nagel calls the idea of AI consciousness "just ridiculous" (https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/)</description>
+      <enclosure url="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-11-30/episode_audio.mp3" length="11366444" type="audio/mpeg" />
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">Studio Machikita-2026-11-30</guid>
+      <itunes:duration>11:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>インドのアストロベース、7500万ドルを調達 スペースX型の再利用ロケット開発へ ほか</itunes:title>
+      <itunes:episode>242</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>Tech News Radio Show Notes - #242 (2026-11-30)
+
+エピソード情報
+• エピソード: #242
+• 日付: 2026-11-30
+• 尺: 約 11 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• India’s Astrobase raises $75M to build SpaceX-style reusable rockets (https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/)
+• Anthropic opens Singapore office and signs MOU with the Government of Singapore (https://www.anthropic.com/news/singapore-office-opening)
+• Claude and I Found a Dwarf Planet Candidate (https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
+
+注目の深掘り
+• An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier (https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/)
+
+小ネタ・その他
+• Richpanel helps companies automate 50% of support in 30 days (https://openai.com/business/customer-stories/richpanel-ai-customer-support)
+• Philosopher Thomas Nagel calls the idea of AI consciousness "just ridiculous" (https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/)</itunes:summary>
+      <link>https://technewsradio.tokyo/episodes/2026-11-30/index.html</link>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="オープニング" />
+        <psc:chapter start="00:00:20.680" title="India’s Astrobase raises $75M to build SpaceX-style reusable rockets" href="https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/" />
+        <psc:chapter start="00:01:50.610" title="Anthropic opens Singapore office and signs MOU with the Government of Singapore" href="https://www.anthropic.com/news/singapore-office-opening" />
+        <psc:chapter start="00:03:38.850" title="Claude and I Found a Dwarf Planet Candidate" href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate" />
+        <psc:chapter start="00:05:31.460" title="An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier" href="https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/" />
+        <psc:chapter start="00:07:30.260" title="Richpanel helps companies automate 50% of support in 30 days" href="https://openai.com/business/customer-stories/richpanel-ai-customer-support" />
+        <psc:chapter start="00:09:46.580" title="Philosopher Thomas Nagel calls the idea of AI consciousness &quot;just ridiculous&quot;" href="https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/" />
+        <psc:chapter start="00:11:18.900" title="エンディング" />
+      </psc:chapters>
+    </item>
+    <item>
       <title>#241 OpenAIとシスコ、「Shirudo」を発表 ほか</title>
       <description>Tech News Radio Show Notes - #241 (2026-11-29)
 
