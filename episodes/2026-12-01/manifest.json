@@ -1,0 +1,370 @@
+{
+  "date": "2026-12-01",
+  "episode_date_local": "2026-12-01",
+  "content_snapshot_date": "2026-12-01",
+  "show_length_sec": 749,
+  "audio_size": 11998124,
+  "generated_at": "2026-12-01T09:29:28.320043+00:00",
+  "is_mock": false,
+  "picks": [
+    {
+      "item_id": "item-70d36372",
+      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "title_ja": "AI買収統合スタートアップのAries Global、ジェネラル・カタリストから5億ドルの非希薄化型資金を調達",
+      "one_liner": "AI買収スタートアップが5億ドルを調達",
+      "fingerprint": "70d363724b36fed9187498f3ad0c1381",
+      "score": 74,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "TechCrunch",
+        "Bloomberg Technology"
+      ]
+    },
+    {
+      "item_id": "item-d5dea267",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "title_ja": "アマゾン、生産性ソフトに再挑戦 今度はAIエージェントで",
+      "one_liner": "AmazonがAIエージェント型の仕事ツールに再挑戦",
+      "fingerprint": "d5dea2675c0dac61761bd180fb710c1d",
+      "score": 60,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Ars Technica AI"
+      ]
+    },
+    {
+      "item_id": "item-7f29114d",
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "title_ja": "ソーシャル・ワールドモデルに向けて:創発するストーリーとプレイ可能なシネマティック世界",
+      "one_liner": "AIで続く仮想社会の物語を作る研究",
+      "fingerprint": "7f29114dae7ee900aea43d9d5fc57ca8",
+      "score": 55,
+      "allowed_action": "FULLTEXT_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows FULLTEXT_SUMMARY.",
+      "source_names": [
+        "arXiv CS.AI"
+      ]
+    },
+    {
+      "item_id": "item-cb998045",
+      "title": "C++ Needs to Catch Up, and Fast",
+      "title_ja": "C++は急いで追いつく必要がある",
+      "one_liner": "C++は不足する基盤部品の整備を急ぐべき",
+      "fingerprint": "cb9980456d68698b94dd504767166e9b",
+      "score": 55,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Hacker News Top"
+      ]
+    },
+    {
+      "item_id": "item-43c47ed5",
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "title_ja": "インド、Soketの2,700万ドル調達ラウンドを主導 VCがAIモデル構想に難色を示す中",
+      "one_liner": "SoketのAI資金調達、インドが主導",
+      "fingerprint": "43c47ed5a54e95b079e31ab1946c1fc7",
+      "score": 54,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "item_id": "item-a36ceced",
+      "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
+      "title_ja": "OpenAI、人類から主導権を奪う超知能なら、むしろ存在しないほうがよいとの立場",
+      "one_liner": "OpenAI、人間が制御できない超知能は作らないと表明",
+      "fingerprint": "a36ceceddc857434cfadfcb921cbc22f",
+      "score": 51,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder",
+        "OpenAI News"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item_id": "item-f09c9c46",
+      "reason": "LINK_ONLY: Source classified as joke: SpaceXSIやGrok Build、Cursorを600億ドルで買収したという設定は現実の企業・買収動向と大きく乖離しており、Starmind衛星なども含めて明らかにネタ的な架空話です。ニュース記事の体裁を取っていますが、風刺・ジョーク目的のコンテンツと判断できます。",
+      "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August"
+    },
+    {
+      "item_id": "item-ac2b525b",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Netomi unlocks the agentic web for the enterprise"
+    },
+    {
+      "item_id": "item-3661e1b9",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review"
+    },
+    {
+      "item_id": "item-7dc08ade",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "September 28, 2026"
+    },
+    {
+      "item_id": "item-7192cc09",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Strengthening our defenses against distillation attacks"
+    },
+    {
+      "item_id": "item-1a9c966b",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI"
+    },
+    {
+      "item_id": "item-3a617dea",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026"
+    },
+    {
+      "item_id": "item-6ec6dcb3",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Tech Loves Jensen’s Return. America Does Not"
+    },
+    {
+      "item_id": "item-a5005c6b",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Automation and more in GitHub Copilot for JetBrains"
+    },
+    {
+      "item_id": "item-088fa019",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "YouTube Buffers in Low Network Connection but Video Calls Don't Stop"
+    },
+    {
+      "item_id": "item-a7fe7915",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 11, 2026"
+    },
+    {
+      "item_id": "item-de5002e2",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop"
+    },
+    {
+      "item_id": "item-cf98a89e",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Safeguards"
+    },
+    {
+      "item_id": "item-2e8a635b",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Morgan Stanley Sees Europe as 'The Great Diversifier' in 2027"
+    },
+    {
+      "item_id": "item-5e4f9248",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Ikea Flips Out With a New $71 Kulturell Speaker"
+    },
+    {
+      "item_id": "item-5b3820ff",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Bob’s Company"
+    },
+    {
+      "item_id": "item-aa8e473b",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Loop Earplugs Discount Codes: 25% Off"
+    },
+    {
+      "item_id": "item-5f747c2c",
+      "reason": "[Duplicate] 「OpenAI would rather have no superintelligence than one that 」と同じ出来事のため除外",
+      "title": "People must remain in control of the future"
+    }
+  ],
+  "score_cache": {
+    "5b3820ffd4405449ec420a154f0c6b82": {
+      "score": 6,
+      "title": "Bob’s Company",
+      "date": "2026-12-01",
+      "reason": "[Claude API Evaluation] 記事タイトルが一般名詞的な「Bob’s Company」のみで、技術革新、製品発表、アーキテクチャ、企業動向などを判断できる具体的な情報がありません。スニペットも空欄のため、エンジニアリング上の影響や新規性を評価できず、最低水準のスコアとしました。"
+    },
+    "ac2b525b313fb15b17d358e17e3b325b": {
+      "score": 49,
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "date": "2026-12-01",
+      "reason": "[Claude API Evaluation] 企業向けに顧客ごとに動的なデジタル体験を生成するエージェント基盤であり、LLMをチャットボットからブランドサイト全体の自律的な体験設計へ拡張する点は注目に値します。一方で、記事スニペットだけでは実装方式、対応する業務範囲、導入実績、既存システムとの統合方法などの具体性が乏しく、業界の前提を変えるほどの新規性は判断できません。また、AI・エージェント関"
+    },
+    "7192cc09384ef79a10308eedc2179715": {
+      "score": 44,
+      "title": "Strengthening our defenses against distillation attacks",
+      "date": "2026-12-01",
+      "reason": "[Claude API Evaluation] モデルの出力を利用して競合モデルを訓練する蒸留攻撃への対策は、AIサービスの不正利用防止や知的財産保護に関わる重要なセキュリティテーマです。一方で、具体的な新技術やアーキテクチャの発表というより防御運用・アクセス制御の強化に近く、業界の前提を変える規模ではありません。既出のAI・モデル関連トピックと重なるため、重複分を減点しています。 [Editor"
+    },
+    "1a9c966b858f8efa6cad5fba41fca9e7": {
+      "score": 43,
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      "date": "2026-12-01",
+      "reason": "[Claude API Evaluation] EU AI Act対応という規制・コンプライアンス寄りの話題で、技術革新そのものより監査要件への対応が中心のため、評価は低めです。一方、Amazon SageMaker AI上でLLMファインチューニング時のFLOPsを計測し、設定フラグによる適用判定と監査用ドキュメント生成まで具体化しており、実務面での有用性はあります。既出キーワードであるAI、L"
+    },
+    "3661e1b9b7bc1a1dc87a4a4f60d3379b": {
+      "score": 46,
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "date": "2026-12-01",
+      "reason": "[Claude API Evaluation] GitHub Copilotのコードレビューに複数の独立したAIレビュアーを組み合わせ、バグ検出率とノイズ削減を両立する設計は、開発者向けAIツールの実装・品質保証に関わる有益な技術情報です。一方で、AIエージェントを活用した開発支援という観点は直近の既出テーマと重なるため減点しました。業界全体の前提を変える新発表というより、既存プロダクトのアーキテ"
+    },
+    "3a617dea13cf99805a1e74e38bfbf077": {
+      "score": 43,
+      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+      "date": "2026-12-01",
+      "reason": "[Claude API Evaluation] GitHub Copilot全体でClaude Opus 4.8（fast）が廃止されるため、利用者や開発チームにはモデル選択、品質、コスト、ワークフローへの影響があり、運用上は一定の重要性があります。一方で、新機能や技術革新ではなく、既存モデルの提供終了に関する変更告知です。また、直近に取り上げ済みのClaudeおよびモデル関連の話題と重なるため、"
+    },
+    "7dc08ade5f8a32458a8af08db87dccea": {
+      "score": 46,
+      "title": "September 28, 2026",
+      "date": "2026-12-01",
+      "reason": "[Claude API Evaluation] Agent Platform WorkbenchのCritical/High CVE修正は運用上重要ですが、既存機能の保守・依存パッケージ更新が中心で、技術革新や新しいアーキテクチャの発表ではありません。Colab Enterpriseのランタイムテンプレート既定化は、プロジェクト・リージョン単位の環境標準化やアクセラレータ設定に有用なクラウド運用改"
+    },
+    "43c47ed5a54e95b079e31ab1946c1fc7": {
+      "score": 54,
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "date": "2026-12-01",
+      "reason": "[Claude API Evaluation] インド主導の2,700万ドル調達と、2027年に1兆パラメータ級モデルを目指す新興AI企業の動向は、AIスタートアップの資金調達競争や大規模モデル開発の潮流を示す点で注目度が高い。一方、1兆パラメータモデルは現時点では計画段階で、技術仕様・計算資源・収益化の具体性が乏しく、業界の前提を変える確定的な発表とは言いにくい。また、AIやモデルに関する既出テ"
+    },
+    "f09c9c46801ef116b54eb58b0fb2e27b": {
+      "score": 58,
+      "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+      "date": "2026-12-01",
+      "reason": "[Claude API Evaluation] CursorをGrok Buildへ統合し、エージェント型開発環境、マルチプレイヤー開発、コンピュータ操作機能を一体化する点は、AIコーディングツールの競争や開発者ワークフローに影響し得る重要な動きです。さらに大規模な計算基盤拡張も技術面で注目されます。一方で、業界全体の前提を直ちに変えるほどの具体的な性能・導入実績は示されておらず、AIおよびage"
+    },
+    "de5002e205c771fb492a7cfed47d3eaf": {
+      "score": 30,
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+      "date": "2026-12-01",
+      "reason": "[Claude API Evaluation] AI生成コンテンツの急増により、Valveの審査・キュレーション基盤が処理能力の限界に達し、主要イベントの中止に至った点は、プラットフォーム運用やコンテンツモデレーションの課題として注目に値します。ただし、技術革新そのものではなく、ゲーム配信サービスの運用上の問題が中心です。また、既出キーワードの「ai」と同じ話題に該当するため減点しました。 [Ed"
+    },
+    "5e4f9248da4607d5d5ad8bdec6263282": {
+      "score": 10,
+      "title": "Ikea Flips Out With a New $71 Kulturell Speaker",
+      "date": "2026-12-01",
+      "reason": "[Claude API Evaluation] Ikeaの新型スピーカーは、設置向きや照明機能を工夫した一般消費者向けガジェットであり、ソフトウェア工学や技術業界の前提を変える新規性・影響範囲は限定的です。価格も手頃な製品紹介が中心で、指定基準では最低評価帯に該当します。"
+    },
+    "2e8a635bd7ed1e0df0de5b42cf102bfa": {
+      "score": 23,
+      "title": "Morgan Stanley Sees Europe as 'The Great Diversifier' in 2027",
+      "date": "2026-12-01",
+      "reason": "[Claude API Evaluation] AI関連の投資見通しと欧州株のポートフォリオ分散を扱う金融ニュースであり、AI技術そのものの新規性、実装、アーキテクチャ上の進展はありません。エンジニア視点での技術的影響範囲や具体性は限定的です。また、既出キーワードの「ai」と同じ投資動向の文脈を含むため減点しました。 [Editorial: AI/SaaS topic +5]"
+    },
+    "6ec6dcb37e3919c73178416d987ac6bf": {
+      "score": 43,
+      "title": "Tech Loves Jensen’s Return. America Does Not",
+      "date": "2026-12-01",
+      "reason": "[Claude API Evaluation] Nvidia CEOの復帰をめぐる世論調査と、AI産業・半導体輸出規制・企業課税への政治的波及を扱う記事です。AIおよびチップに関連するため技術業界との接点は強く、Nvidiaが規制・調査の標的になり得るという示唆はエンジニアや事業者にとって無視できません。一方で、技術的な新製品やアーキテクチャの発表ではなく、中心は政治分析と世論であり、既出キーワー"
+    },
+    "7f29114dae7ee900aea43d9d5fc57ca8": {
+      "score": 55,
+      "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "date": "2026-12-01",
+      "reason": "[Claude API Evaluation] 自律キャラクターが経験・関係性・因果関係を蓄積し、ユーザーが観察・参加できる持続的な仮想社会を構築する研究であり、AIによるワールドシミュレーションやインタラクティブコンテンツの発展性は非常に高い。一方で、現時点ではarXiv上の研究プロトタイプで、実用化や業界への影響はまだ限定的である。また、既出キーワードの「models」と近いAIモデル関連の話"
+    },
+    "088fa019b48536c16202c348ba51c537": {
+      "score": 38,
+      "title": "YouTube Buffers in Low Network Connection but Video Calls Don't Stop",
+      "date": "2026-12-01",
+      "reason": "[Claude API Evaluation] TCPとUDPの特性、動画ストリーミングとリアルタイム通話の設計差、さらにHTTP/3・QUICまでを説明しており、ネットワーク基礎を理解する教育記事としては有用です。特にQUICがUDP上で信頼性を実現する点は実務的な補足ですが、既知の技術を平易に解説した内容で、新規の仕様発表・実装成果・性能データ・業界への大きな影響はありません。一般消費者向け現"
+    },
+    "cb9980456d68698b94dd504767166e9b": {
+      "score": 55,
+      "title": "C++ Needs to Catch Up, and Fast",
+      "date": "2026-12-01",
+      "reason": "[Claude API Evaluation] C++は組み込み、ゲーム、金融、インフラなどで依然として影響力が大きく、その進化や開発体験の改善はエンジニアにとって重要です。一方で、タイトルだけでは具体的な仕様変更、コンパイラ機能、メモリ安全性対策、競合言語への対応などの新情報が不明で、業界の前提を変える発表とは判断できません。主要プログラミング言語に関する論点として中〜高評価ですが、具体性の不足"
+    },
+    "5f747c2c5006bf7315d8ee0713d125ca": {
+      "score": 47,
+      "title": "People must remain in control of the future",
+      "date": "2026-12-01",
+      "reason": "[Claude API Evaluation] AIの安全性に関する共通標準をOpenAIが提案する内容で、将来的な評価手法や開発・運用プロセスに影響し得る点は重要です。一方、具体的な技術仕様や実装、採用状況ではなく、規範・標準化に向けた初期提案にとどまるため、即時の技術インパクトは限定的です。また、既出のAI関連トピックと重なるため減点しました。 [Editorial: AI-focused s"
+    },
+    "cf98a89ef4a5ac4949000a3baf75b5f8": {
+      "score": 24,
+      "title": "Safeguards",
+      "date": "2026-11-30",
+      "reason": "[ScoreCache 2026-11-30] [Claude API Evaluation] タイトルだけでは対象技術や具体的な発表内容を特定できず、技術革新・アーキテクチャ変更・実装上の影響を評価できません。「Safeguards」は安全対策や運用ルール、規制対応を示唆する一般的な語であり、仮にセキュリティやガバナンス関連の記事であっても、具体性がないため重要度は低く評価します。 [Edito"
+    },
+    "a5005c6bd3790542abd7766515124bb6": {
+      "score": 41,
+      "title": "Automation and more in GitHub Copilot for JetBrains",
+      "date": "2026-12-01",
+      "reason": "[Claude API Evaluation] GitHub CopilotのJetBrains向けアップデートで、コード変更の自動化、複数モデル対応、レビュー機能の拡張は開発者の生産性やIDE体験に直接影響する実用的な進化です。一方で、業界の前提を変える新技術ではなく、既存のAIコーディング支援機能の改善にとどまります。また、直近に取り上げ済みのAI・エージェント・モデル系トピックと同じ文脈にあ"
+    },
+    "a7fe7915fd65b82ac63f88c5832a5ce0": {
+      "score": 35,
+      "title": "October 11, 2026",
+      "date": "2026-12-01",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2のリリースですが、内容の中心は依存パッケージの更新と、pyOpenSSLとcryptographyのバージョン不整合によるgcloud・gsutilの起動障害修正です。実運用上は重要な互換性改善である一方、新しいアーキテクチャやエージェント機能、業界を変える技術的進展は示されていません。既出キーワ"
+    },
+    "70d363724b36fed9187498f3ad0c1381": {
+      "score": 74,
+      "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+      "date": "2026-12-01",
+      "reason": "[Claude API Evaluation] 既存のソフトウェア企業を買収し、AIによって事業やプロダクトを再構築するロールアップモデルに対して、5億ドルの非希薄化資金を確保した点は、AIスタートアップの資本調達として非常に大きな動きです。今後、より大型の買収を通じて複数企業の技術基盤・開発体制・データを統合する可能性があり、ソフトウェア産業の再編やAI導入の加速につながります。一方で、具体的な"
+    },
+    "a36ceceddc857434cfadfcb921cbc22f": {
+      "score": 51,
+      "title": "OpenAI would rather have no superintelligence than one that takes control from humanity",
+      "date": "2026-12-01",
+      "reason": "[Claude API Evaluation] 超知能の能力上限や安全性の証明を開発段階のゲートとして導入し、企業間で共通基準を設ける提案は、AIの安全設計や開発ガバナンスに影響し得る重要な内容です。一方で、具体的な技術仕様・検証手法・強制力のある合意が示された発表ではなく、現時点では理念・方針の表明に近いため、技術革新としての即時性は限定的です。AIおよび安全性に関する既出テーマと重なるため、重"
+    },
+    "d5dea2675c0dac61761bd180fb710c1d": {
+      "score": 60,
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "date": "2026-12-01",
+      "reason": "[Claude API Evaluation] 文書・表計算・プレゼンテーションを横断して編集やコメントを実行するAIエージェントは、業務ソフトウェアの操作モデルを変える可能性があり、Amazonが生産性ソフトウェアへ再参入する点も注目されます。一方で、AIエージェント関連は既出キーワードかつ同じ主題に該当し、目新しさの評価を減点しました。また、記事からは提供範囲、対応サービス、権限管理、既存ツー"
+    },
+    "aa8e473bdef7139c5aabd4ca1cea115d": {
+      "score": 6,
+      "title": "Loop Earplugs Discount Codes: 25% Off",
+      "date": "2026-12-01",
+      "reason": "[Claude API Evaluation] Loop Earplugsの割引コードと一般消費者向けイヤープラグ製品の販促情報であり、ソフトウェア開発、AI、クラウド、アーキテクチャなどの技術的な新規性やエンジニアへの影響がほぼありません。評価基準上、一般消費者向けガジェット・製品情報に該当するため最低評価帯としました。"
+    }
+  },
+  "outputs": {
+    "blog_path": "out/2026-12-01/blog.md",
+    "show_notes_path": "out/2026-12-01/show_notes.md",
+    "script_path": "out/2026-12-01/script_2hosts.md",
+    "audio_path": "out/2026-12-01/episode_audio.wav",
+    "video_full_path": null,
+    "note_draft_path": "out/2026-12-01/note_draft.md",
+    "eyecatch_path": null,
+    "chapters_path": "out/2026-12-01/chapters.json"
+  },
+  "cost": {
+    "llm": [
+      {
+        "model": "gpt-5.6-luna",
+        "calls": 36,
+        "input_tokens": 29477,
+        "output_tokens": 11401,
+        "cost_usd": 0.019577
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "calls": 21,
+        "input_tokens": 45321,
+        "output_tokens": 10227,
+        "cost_usd": 0.192912
+      }
+    ],
+    "tts": {
+      "chars": 4826,
+      "audio_sec": 724.9,
+      "cost_usd": 0.139786
+    },
+    "openai_tts_details": [],
+    "total_cost_usd": 0.352275
+  }
+}
