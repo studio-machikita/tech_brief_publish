@@ -28,7 +28,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -43,6 +43,21 @@ jobs:
         with:
           path: "."
 
+      # アップロード確定の直後はアーティファクト一覧 API に反映されておらず、
+      # deploy-pages が "No artifacts named github-pages were found" で落ちることがある
+      # (actions/deploy-pages#451。2026-11-25 / 12-01 に発生)。
+      # 1 回目の失敗は許容し、少し待ってから同じ手順をもう一度だけ実行する。
+      # 2 回目も失敗すればジョブは赤になる。
       - name: Deploy to GitHub Pages
         id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Wait before retry
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+
+      - name: Deploy to GitHub Pages (retry)
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
