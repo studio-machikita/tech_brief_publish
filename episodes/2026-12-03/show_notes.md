@@ -10,14 +10,14 @@
 
 ## 出典リンク一覧
 ### 本日のトップニュース
-- [OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers](https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/)
-- [Bringing dots to more people in ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)
-- [Bringing dots to more people in ChatGPT](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/)
-- [OpenAI and AWS expand partnership at re:Invent](https://openai.com/index/openai-aws-reinvent-2026)
+- [Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate](https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/)
+- [October 05, 2026](https://docs.cloud.google.com/vertex-ai/docs/release-notes#October_05_2026)
+- [October 05, 2026](https://docs.cloud.google.com/vertex-ai/docs/release-notes#October_04_2026)
+- [The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence)
 
 ### 注目の深掘り
-- [Jensen Huang at Nvidia GTC Live Updates: NVDA CEO Speaks at Conference in DC](https://www.bloomberg.com/news/live-blog/2026-12-02/jensen-huang-at-nvidia-gtc-event-live-updates)
+- [Forget the hyperbole. Here's what Anthropic's encryption paper really means.](https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/)
 
 ### 小ネタ・その他
-- [Forget the hyperbole. Here's what Anthropic's encryption paper really means.](https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/)
-- [US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon](https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/)
+- [How do you build securely when AI is writing more of the code?](https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/)
+- [Per-model token breakdown in the AI usage REST API](https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/)

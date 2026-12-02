@@ -2,17 +2,17 @@
   "date": "2026-12-03",
   "episode_date_local": "2026-12-03",
   "content_snapshot_date": "2026-12-03",
-  "show_length_sec": 670,
-  "audio_size": 10730540,
-  "generated_at": "2026-12-02T16:09:10.882293+00:00",
+  "show_length_sec": 671,
+  "audio_size": 10748204,
+  "generated_at": "2026-12-02T21:24:39.801175+00:00",
   "is_mock": false,
   "picks": [
     {
-      "item_id": "item-dedeef82",
-      "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
-      "title_ja": "OpenAI、常時稼働型AIアシスタントの欧州消費者向け展開でMetaやAnthropicに先行",
-      "one_liner": "OpenAIが欧州で常時稼働AI助手を先行提供",
-      "fingerprint": "dedeef8253f4d68009466ce293d96c63",
+      "item_id": "item-a5c65bc6",
+      "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+      "title_ja": "Google、リアルタイム音声モデル「Gemini 4 Live」と「Gemini 4 Live Translate」を発表",
+      "one_liner": "Googleが高速な音声AI2種を発表",
+      "fingerprint": "a5c65bc6aef53ddce7b45668dde81187",
       "score": 92,
       "allowed_action": "METADATA_SUMMARY",
       "risks": [],
@@ -22,57 +22,39 @@
       ]
     },
     {
-      "item_id": "item-aea83ba8",
-      "title": "Bringing dots to more people in ChatGPT",
-      "title_ja": "ChatGPTでより多くの人にドットを届ける",
-      "one_liner": "ChatGPT Plusで「dots」が世界中で利用可能に",
-      "fingerprint": "aea83ba8d437580948f85f890e1325b8",
-      "score": 68,
+      "item_id": "item-9d3a28ae",
+      "title": "October 05, 2026",
+      "title_ja": "Workbench v2でBigQueryプラグインが独立",
+      "one_liner": "Workbench v2でBigQueryプラグインが独立",
+      "fingerprint": "9d3a28aead8b626cfd1270b3e265febd",
+      "score": 58,
       "allowed_action": "METADATA_SUMMARY",
-      "risks": [
-        "source_intent_promotional"
-      ],
+      "risks": [],
       "decision_reason": "Source allows METADATA_SUMMARY.",
       "source_names": [
-        "OpenAI News",
-        "TechCrunch"
+        "Vertex AI Release Notes",
+        "Vertex AI Release Notes"
       ]
     },
     {
-      "item_id": "item-11b056cf",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "title_ja": "OpenAIとAWS、re:Inventで提携を拡大",
-      "one_liner": "OpenAIとAWSが提携を拡大",
-      "fingerprint": "11b056cf798d2d0da7bcb249c390a575",
-      "score": 58,
+      "item_id": "item-ac53953d",
+      "title": "The demand for frontier intelligence",
+      "title_ja": "フロンティア・インテリジェンスへの需要",
+      "one_liner": "企業で最先端の推論モデルの利用が拡大中",
+      "fingerprint": "ac53953dd86a245f77c5aacf5a281653",
+      "score": 49,
       "allowed_action": "METADATA_SUMMARY",
-      "risks": [
-        "source_intent_promotional"
-      ],
+      "risks": [],
       "decision_reason": "Source allows METADATA_SUMMARY.",
       "source_names": [
         "OpenAI News"
       ]
     },
     {
-      "item_id": "item-e7f00420",
-      "title": "Jensen Huang at Nvidia GTC Live Updates: NVDA CEO Speaks at Conference in DC",
-      "title_ja": "エヌビディアGTC速報:ジェンスン・ファンCEOがワシントンDCのカンファレンスで講演",
-      "one_liner": "NvidiaのファンCEOがワシントンDCで登壇",
-      "fingerprint": "e7f0042048b5e3cc87e1ca208b549111",
-      "score": 55,
-      "allowed_action": "METADATA_SUMMARY",
-      "risks": [],
-      "decision_reason": "Source allows METADATA_SUMMARY.",
-      "source_names": [
-        "Bloomberg Technology"
-      ]
-    },
-    {
       "item_id": "item-f8b01004",
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-      "title_ja": "大げさな言説は忘れよう:Anthropicの暗号論文が本当に意味すること",
-      "one_liner": "実用性ゼロの暗号論文が示す意義",
+      "title_ja": "誇張は抜きにして――Anthropicの暗号論文が本当に意味すること",
+      "one_liner": "Anthropicの暗号論文、実用性は低いが意義は大きい",
       "fingerprint": "f8b01004bf25240fec2314f14b0d14ec",
       "score": 49,
       "allowed_action": "METADATA_SUMMARY",
@@ -83,80 +65,46 @@
       ]
     },
     {
-      "item_id": "item-6916a55d",
-      "title": "US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon",
-      "title_ja": "米国のセキュリティハッカー、ジョージ・ホッツ氏「AIはすでに自分より賢く、その優位は当分揺るがない」",
-      "one_liner": "著名ハッカーが「AIは自分より賢い」と認めた",
-      "fingerprint": "6916a55d58a1318161faa61bae2f576c",
+      "item_id": "item-524c65da",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "title_ja": "AIがコードを書く割合が増える中、どうすれば安全に開発できるのか?",
+      "one_liner": "AIが書くコードの安全性は人の判断が要",
+      "fingerprint": "524c65da6f27e96644b62d54f9d545e2",
+      "score": 47,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "GitHub AI and ML"
+      ]
+    },
+    {
+      "item_id": "item-9f4ba64c",
+      "title": "Per-model token breakdown in the AI usage REST API",
+      "title_ja": "AI使用状況REST APIにモデル別トークン内訳を追加",
+      "one_liner": "GitHub APIでモデル別のトークン数を取得可能に",
+      "fingerprint": "9f4ba64caf61b816e54f729a840e13e8",
       "score": 47,
       "allowed_action": "METADATA_SUMMARY",
       "risks": [],
       "decision_reason": "Source allows METADATA_SUMMARY.",
       "source_names": [
-        "The Decoder"
+        "GitHub Copilot Changelog"
       ]
     }
   ],
   "excluded": [
     {
-      "item_id": "item-9d3a28ae",
-      "reason": "Ranked too low (skip bucket).",
-      "title": "October 05, 2026"
+      "item_id": "item-425069c8",
+      "reason": "LINK_ONLY: Source classified as joke: 「Astra 6.2」「Gemini Neon」「Fable 5.2」など実在性の乏しい製品名を並べ、著名ハッカーがAIに知性で敗北したと告白する極端な構成になっているため、通常の技術ニュースではなくジョークまたはネタ記事と判断できます。",
+      "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake"
     },
     {
-      "item_id": "item-c571acc4",
+      "item_id": "item-aea83ba8",
       "reason": "Ranked too low (skip bucket).",
-      "title": "Net and Gross Revenue Retention From a Billing Export in Python"
-    },
-    {
-      "item_id": "item-7192cc09",
-      "reason": "Ranked too low (skip bucket).",
-      "title": "Strengthening our defenses against distillation attacks"
-    },
-    {
-      "item_id": "item-3661e1b9",
-      "reason": "Ranked too low (skip bucket).",
-      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review"
-    },
-    {
-      "item_id": "item-cd117ad0",
-      "reason": "Ranked too low (skip bucket).",
-      "title": "pull_request_target enforcement begins December 2"
-    },
-    {
-      "item_id": "item-de5002e2",
-      "reason": "Ranked too low (skip bucket).",
-      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop"
-    },
-    {
-      "item_id": "item-7dc08ade",
-      "reason": "Ranked too low (skip bucket).",
-      "title": "September 28, 2026"
-    },
-    {
-      "item_id": "item-ff302319",
-      "reason": "Ranked too low (skip bucket).",
-      "title": "Private vulnerability reporting is reshaping open source security on GitHub"
-    },
-    {
-      "item_id": "item-9526b79a",
-      "reason": "Ranked too low (skip bucket).",
-      "title": "Objections to &quot;AI&quot; - Eugen Rochko"
-    },
-    {
-      "item_id": "item-bf20cbe3",
-      "reason": "Ranked too low (skip bucket).",
-      "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion"
-    },
-    {
-      "item_id": "item-7d28e350",
-      "reason": "Ranked too low (skip bucket).",
-      "title": "China Imposes Export Controls on Advanced Robots"
-    },
-    {
-      "item_id": "item-2b272d65",
-      "reason": "Ranked too low (skip bucket).",
-      "title": "Targeted organization model rules are closing down"
+      "title": "Bringing dots to more people in ChatGPT"
     },
     {
       "item_id": "item-1a9c966b",
@@ -164,14 +112,59 @@
       "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI"
     },
     {
-      "item_id": "item-ad685326",
+      "item_id": "item-7dc08ade",
       "reason": "Ranked too low (skip bucket).",
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content"
+      "title": "September 28, 2026"
     },
     {
-      "item_id": "item-cd46f5d2",
+      "item_id": "item-9047007f",
       "reason": "Ranked too low (skip bucket).",
-      "title": "Creeps Are Using Open Source Intelligence Tools to Stalk and Harass Their Dates"
+      "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)"
+    },
+    {
+      "item_id": "item-79adf942",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Anthropic Releases Papers on Lattice Cryptography"
+    },
+    {
+      "item_id": "item-68c5e7d1",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Anthropic &amp; OpenAI should release their secret internal models"
+    },
+    {
+      "item_id": "item-3661e1b9",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review"
+    },
+    {
+      "item_id": "item-1175fed2",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Synology's 24 million title matches narrow to 746 when Secure SignIn is added"
+    },
+    {
+      "item_id": "item-7192cc09",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Strengthening our defenses against distillation attacks"
+    },
+    {
+      "item_id": "item-fe52d90c",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Salesforce Gives Outlook That Misses Estimates, Fueling Malaise"
+    },
+    {
+      "item_id": "item-5d2cafd3",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "OpenSSH: Post"
+    },
+    {
+      "item_id": "item-6d21883e",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Billing usage report API limited to the past 24 months"
+    },
+    {
+      "item_id": "item-de5002e2",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop"
     },
     {
       "item_id": "item-cf98a89e",
@@ -179,112 +172,117 @@
       "title": "Safeguards"
     },
     {
-      "item_id": "item-9546e326",
+      "item_id": "item-ee94f3d7",
       "reason": "Ranked too low (skip bucket).",
-      "title": "France’s Last Orcas Are Still Waiting to Be Rescued"
+      "title": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers"
     },
     {
-      "item_id": "item-4921c0e2",
+      "item_id": "item-4435ea17",
       "reason": "Ranked too low (skip bucket).",
-      "title": "AI"
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’"
+    },
+    {
+      "item_id": "item-49579c0a",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin"
     }
   ],
   "score_cache": {
-    "4921c0e2d1f6005abe1f9ec2e2041909": {
-      "score": 5,
-      "title": "AI",
+    "68c5e7d1ef9d85a0b836121b2508eeff": {
+      "score": 41,
+      "title": "Anthropic &amp; OpenAI should release their secret internal models",
       "date": "2026-12-03",
-      "reason": "[Claude API Evaluation] タイトルが「AI」の一語のみで、具体的な技術革新、製品発表、研究成果、企業動向、影響範囲を判断できる情報がありません。評価対象としての具体性がないため、最低スコアとします。 [Editorial: AI/SaaS topic +5]"
+      "reason": "[Claude API Evaluation] AnthropicとOpenAIの内部モデル公開を求める主張は、AIモデルの透明性や研究競争、評価手法に関わるため技術的な関心は高い一方、実際のモデル公開や新機能の発表ではなく、具体性に乏しい論説記事です。また、既に取り上げ済みのAnthropic、OpenAI、modelsに直接重なる話題であり、明確な新展開も確認できないため減点しました。 [Ed"
     },
-    "aea83ba8d437580948f85f890e1325b8": {
-      "score": 68,
-      "title": "Bringing dots to more people in ChatGPT",
+    "ac53953dd86a245f77c5aacf5a281653": {
+      "score": 49,
+      "title": "The demand for frontier intelligence",
       "date": "2026-12-03",
-      "reason": "[Claude API Evaluation] ChatGPT Plus向けに、アプリ横断で日常業務を支援するプロアクティブなAIアシスタントを世界展開するニュースであり、AIエージェントの実利用を広げる点は重要です。一方で、基盤モデルやアーキテクチャの革新ではなく、既存サービスの機能提供・普及フェーズに近いため、業界の前提を変えるほどの重大発表とは言いにくく、具体的な技術仕様や対応アプリも不明で"
+      "reason": "[Claude API Evaluation] フロンティア推論モデルの企業利用動向を、職種や能力別に分析する点は、AI導入の実態や今後の開発優先度を考えるうえで有用です。ただし、技術そのものの新規発表やアーキテクチャ上の革新ではなく、既存モデルの利用状況に関する調査・分析が中心です。また、AI、OpenAI、modelsといった直近に取り上げ済みの話題と明確に重なるため、重複分を減点しました。 "
     },
     "7192cc09384ef79a10308eedc2179715": {
-      "score": 41,
+      "score": 34,
       "title": "Strengthening our defenses against distillation attacks",
       "date": "2026-12-03",
-      "reason": "[Claude API Evaluation] AIモデルの蒸留攻撃対策は、モデル窃取や知的財産保護に関わる実務上重要なテーマですが、記事タイトルだけでは具体的な防御手法や新規性、影響範囲が判断できません。セキュリティ対策寄りの内容であることに加え、既に取り上げ済みのAI・モデル関連トピックとの重複が大きいため、減点しています。 [Editorial: AI-focused source +6]"
+      "reason": "[Claude API Evaluation] AIモデルの知識を不正に蒸留・模倣する攻撃への防御強化は、モデル提供者にとって重要なセキュリティおよび運用上のテーマです。一方で、タイトルだけでは具体的な新技術や業界構造を変える発表内容が確認できず、主眼も脆弱性・防御策という堅実な領域です。さらにAIやモデル関連は直近の既出キーワードと重なり、明確な新展開が示されていないため減点しました。 [Edi"
     },
     "1a9c966b858f8efa6cad5fba41fca9e7": {
-      "score": 31,
+      "score": 43,
       "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
       "date": "2026-12-03",
-      "reason": "[Claude API Evaluation] EU AI Act対応のためにFLOPs追跡と監査用ドキュメント生成を実装する具体的な手順は、LLM開発チームにとって実務価値があります。一方で、主題は規制対応とコンプライアンス運用であり、技術革新そのものではありません。また、既出キーワードであるAI、Amazon、LLMモデル関連の話題と重複しているため減点しました。 [Editorial: AI"
+      "reason": "[Claude API Evaluation] LLMのファインチューニング時にFLOPsを計測し、EU AI Act対応の判定や監査用ドキュメント生成まで自動化できる点は、実務上は有用で具体性も高い。一方で主題はAI規制への対応であり、評価基準上は法律・規制寄りのニュースに該当する。また、既出キーワードのAI・Amazon・modelsと重なり、SageMaker上でのLLM運用という同系統の話"
     },
-    "3661e1b9b7bc1a1dc87a4a4f60d3379b": {
-      "score": 41,
-      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "524c65da6f27e96644b62d54f9d545e2": {
+      "score": 47,
+      "title": "How do you build securely when AI is writing more of the code?",
       "date": "2026-12-03",
-      "reason": "[Claude API Evaluation] GitHub Copilotのコードレビューで、独立した複数のAIレビュアーを組み合わせてバグ検出率を高め、誤検知やノイズを抑える設計は、開発者向けAIツールの実装として技術的に興味深いです。一方で、対象は既存のCopilot機能の改善であり、業界の前提を変えるほどの新規性や影響範囲には達していません。また、AI・agents・softwareといっ"
+      "reason": "[Claude API Evaluation] AIによるコード生成が普及する中で、静的解析とAIベースのセキュリティ分析を開発環境に統合するという実務的な内容で、開発者への影響は大きい。一方で、業界の前提を変える新技術の発表ではなく、既存のセキュリティ対策をAI時代に適用する啓発・運用寄りの記事である。また、既に取り上げ済みの「AI」「software」と同じ文脈に該当するため、重複分として減点"
     },
-    "cd117ad05271e79c37a1324921cbc21b": {
-      "score": 41,
-      "title": "pull_request_target enforcement begins December 2",
+    "9f4ba64caf61b816e54f729a840e13e8": {
+      "score": 47,
+      "title": "Per-model token breakdown in the AI usage REST API",
       "date": "2026-12-03",
-      "reason": "[Claude API Evaluation] GitHub Actionsのpull_request_targetをデフォルトでブロックする運用変更であり、外部コントリビューターのPRを扱うCI/CDに広範な影響があります。権限昇格やシークレット漏えいにつながり得る危険なワークフローを抑止する重要なセキュリティ強化ですが、技術革新というよりOSS運用ルールと既存設定の変更に該当します。対象リポジ"
+      "reason": "[Claude API Evaluation] GitHubのAI利用クレジットについて、REST APIでモデル単位のトークン使用量を取得できるようになる実務的な改善です。コスト分析、利用状況の可視化、モデル別の予算管理には有用ですが、既存のAI利用APIを拡張する機能であり、アーキテクチャや業界の前提を変えるほどの革新性はありません。AI関連の既出トピックと重なるため、重複分を減点しています。"
     },
     "7dc08ade5f8a32458a8af08db87dccea": {
-      "score": 38,
+      "score": 43,
       "title": "September 28, 2026",
       "date": "2026-12-03",
-      "reason": "[Claude API Evaluation] Agent Platform Workbench v2の更新は、カスタムコンテナイメージに含まれるCriticalおよびHigh severityのCVEを修正する保守・セキュリティ対応が中心で、新機能や技術的ブレークスルーではありません。Colab Enterpriseのランタイムテンプレートをプロジェクト・リージョン単位のデフォルトに設定できる機"
+      "reason": "[Claude API Evaluation] Google Cloud系の開発基盤におけるランタイムテンプレートのデフォルト設定機能は、プロジェクト・リージョン単位の環境標準化や運用効率化に有用ですが、既存機能の管理性向上にとどまり、アーキテクチャを大きく変える発表ではありません。Workbench側も新機能ではなく、依存パッケージ更新とCritical/High CVE対応が中心で、重要ではあ"
     },
-    "ad685326116c1474d5373284bc44b0fc": {
-      "score": 29,
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+    "49579c0aea065be0d7ae0bd3f0a6a0ed": {
+      "score": 18,
+      "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
       "date": "2026-12-03",
-      "reason": "[Claude API Evaluation] リアルに見えるAI生成画像への表示義務化は、コンテンツの信頼性やプラットフォーム運用に影響する重要な動きですが、技術そのものの革新というより、AI生成物に関するポリシー・モデレーションの強化です。既出のAI関連トピックと同じ軸であり、新規技術の発表でもないため20点減点しました。 [Editorial: AI/SaaS topic +5]"
+      "reason": "[Claude API Evaluation] Spotifyの聴取データを使った非公式マッチングサイトという、話題性のある小規模なWebサービスですが、既存APIや音楽嗜好分析を組み合わせた消費者向け企画にとどまります。AIや新しいアーキテクチャ、開発者エコシステムへの影響は限定的で、技術革新・業界インパクトの観点では重要度は低めです。"
     },
-    "6916a55d58a1318161faa61bae2f576c": {
-      "score": 47,
-      "title": "US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon",
+    "425069c845ca1348d50c869517164f6b": {
+      "score": 49,
+      "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
       "date": "2026-12-03",
-      "reason": "[Claude API Evaluation] AIが人間のソフトウェア開発能力を上回るという議論はエンジニアにとって示唆的ですが、具体的なモデル発表や性能評価、実装上のブレークスルーではなく、George Hotz氏による個人的な見解が中心です。AIおよびモデルに関する話題は直近の既出キーワードとも重なるため減点しました。開発者の役割やAI活用の将来像を考える材料としては価値があるものの、技術的"
+      "reason": "[Claude API Evaluation] AIモデルによるコーディング能力の向上と、著名なハッカーが従来の見解を転換した点は、ソフトウェア開発者にとって示唆的です。一方で、具体的なベンチマークや新製品の発表ではなく、個人の評価・ブログ上の発言が中心で、技術的な新規性や実務への直接的な影響は限定的です。また、直近に取り上げ済みのAIおよびモデル、コーディングエージェントと同じ角度の話題に該当す"
     },
     "f8b01004bf25240fec2314f14b0d14ec": {
       "score": 49,
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
       "date": "2026-12-03",
-      "reason": "[Claude API Evaluation] Anthropicによる暗号技術の研究は、AIモデルの安全性や内部情報の保護に関わる技術的な話題で、単なる製品発表よりもエンジニアリング上の示唆があります。一方で、アルゴリズム自体が実用性に乏しく、現時点で業界のアーキテクチャや開発手法を変える段階ではありません。また、AnthropicおよびAI関連の話題は直近の放送済みキーワードに該当するため、重"
+      "reason": "[Claude API Evaluation] Anthropicの暗号技術に関する研究であり、AIシステムの安全性や将来的な監査・制御に関わる技術的示唆はあります。ただし、記事自体がアルゴリズムを実用化困難と評価しており、現時点での導入可能性や業界への直接的な影響は限定的です。また、既出キーワードであるAnthropicに該当し、明確な続報とまでは判断できないため20点減点しました。 [Edit"
     },
-    "9546e3261a5e362661a50b3b6eb01f37": {
-      "score": 6,
-      "title": "France’s Last Orcas Are Still Waiting to Be Rescued",
+    "9047007fd8246982632778104d9e0890": {
+      "score": 43,
+      "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
       "date": "2026-12-03",
-      "reason": "[Claude API Evaluation] 海洋生物の救出と水族館の移転問題に関する記事であり、AI・ソフトウェア・クラウド・ロボティクスなどの技術革新を主題としていません。ドローンによる監視要素はあるものの、エンジニアリング業界への影響や技術的新規性は限定的です。一般消費者向けガジェットよりも技術記事との関連性が薄いため、最低評価帯としました。"
+      "reason": "[Claude API Evaluation] 最新AIモデルの自己改善能力や自律的な問題解決能力に関するベンチマークは、モデル評価やAIエージェント設計の観点で技術的な重要性があります。一方で、具体的な新技術や製品発表ではなく、既存モデルの弱点を示す評価研究にとどまります。また、直近に扱われたAI・モデル関連の話題と同じ軸であるため、重複分として減点しました。 [Editorial: AI/Sa"
     },
-    "e7f0042048b5e3cc87e1ca208b549111": {
-      "score": 55,
-      "title": "Jensen Huang at Nvidia GTC Live Updates: NVDA CEO Speaks at Conference in DC",
+    "fe52d90c3aeb2eb879cd0123fa194870": {
+      "score": 32,
+      "title": "Salesforce Gives Outlook That Misses Estimates, Fueling Malaise",
       "date": "2026-12-03",
-      "reason": "[Claude API Evaluation] Nvidia GTCにおけるJensen Huang CEOの発言は、AIインフラ、GPU、データセンター向けアーキテクチャの方向性を示す可能性があり、エンジニアやクラウド基盤に与える影響は大きい。一方で、記事はライブ更新の告知にとどまり、具体的な製品発表や技術仕様が示されていないため、現時点での新規性と確実な技術インパクトは限定的。AI関連の既出テ"
+      "reason": "[Claude API Evaluation] Salesforceの業績見通し未達は、企業向けソフトウェア市場やAI機能の収益化に対する投資家の評価を示すニュースですが、新しい技術仕様やアーキテクチャ、製品革新そのものではなく、主に業績・市場反応の話です。AI製品の収益化という点には一定の技術業界 relevance がある一方、AI関連の話題は既存の取り上げ済みキーワードと重なるため減点しまし"
     },
-    "7d28e35092916de874dc2eed615916cb": {
+    "79adf942d1f22ffd2d88f9bdb91c94a1": {
+      "score": 43,
+      "title": "Anthropic Releases Papers on Lattice Cryptography",
+      "date": "2026-12-03",
+      "reason": "[Claude API Evaluation] Anthropicによる格子暗号の理論論文4本の公開は、耐量子暗号や将来のセキュアな通信基盤に関わる技術的意義があります。暗号方式の研究成果としてエンジニアには有用ですが、現時点では理論論文の発表にとどまり、実装・標準化・製品導入などの具体的な影響は限定的です。Anthropic関連の既出テーマには該当するものの、AIモデルやサービスではなく暗号技術"
+    },
+    "1175fed2b89337cea15ff0e53d26b5ed": {
       "score": 35,
-      "title": "China Imposes Export Controls on Advanced Robots",
+      "title": "Synology's 24 million title matches narrow to 746 when Secure SignIn is added",
       "date": "2026-12-03",
-      "reason": "[Claude API Evaluation] 先進ロボット、とくに歩行型・軍民両用ロボットの輸出規制は、ロボティクス産業のサプライチェーンや国際展開、軍事転用リスクに影響する重要な動きです。一方で、技術そのもののブレークスルーではなく、主題は国家安全保障に基づく規制・輸出管理であるため、評価基準上は低めにしました。"
+      "reason": "[Claude API Evaluation] Synology Secure SignIn Serviceの脆弱性と、ZoomEye検索結果を資産把握に使う際の限界を扱う記事です。リモート認証ユーザーによる限定的なファイル書き込みやサービス停止の可能性は運用上重要ですが、対象は特定製品のセキュリティ問題であり、業界全体の前提を変える技術革新ではありません。また、746件や6件という観測値も脆弱な"
     },
-    "c571acc41865cf2fda345051aa413db4": {
-      "score": 45,
-      "title": "Net and Gross Revenue Retention From a Billing Export in Python",
+    "5d2cafd3a60de9a675b712ee0d0ec807": {
+      "score": 30,
+      "title": "OpenSSH: Post",
       "date": "2026-12-03",
-      "reason": "[Claude API Evaluation] 請求データからNRR（売上純維持率）とGRR（売上総維持率）を算出する実用的なPython／pandas実装で、SaaS事業の分析には有用です。新規顧客を除外し、アップセル・ダウングレード・解約を分離して評価する考え方や、年額課金・失敗決済などの注意点も具体的です。一方で、既存のKPI知識を小規模なサンプルコードに落とし込んだ内容であり、技術革新やア"
+      "reason": "[Claude API Evaluation] OpenSSHはSSH接続を支える重要な基盤ソフトウェアですが、タイトルが「Post」のみで、リリース内容や脆弱性、アーキテクチャ上の新機能など具体的な情報がありません。影響範囲を評価できず、一般的な告知・投稿である可能性が高いため、現時点では低めの評価です。"
     },
-    "9526b79ae602c5d93e0d080f32e4800a": {
-      "score": 37,
-      "title": "Objections to &quot;AI&quot; - Eugen Rochko",
+    "aea83ba8d437580948f85f890e1325b8": {
+      "score": 44,
+      "title": "Bringing dots to more people in ChatGPT",
       "date": "2026-12-03",
-      "reason": "[Claude API Evaluation] AIに対するEugen Rochko氏の批判的な見解を扱う記事ですが、具体的な技術革新、製品発表、アーキテクチャ変更、実装上の成果は示されていません。業界議論として一定の意義はあるものの、意見・論考にとどまり、エンジニアリングへの直接的な影響は限定的です。また、既に取り上げ済みの「AI」と同じ主要テーマであり、新たな続報や具体的展開が確認できないため"
-    },
-    "11b056cf798d2d0da7bcb249c390a575": {
-      "score": 58,
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "date": "2026-12-03",
-      "reason": "[Claude API Evaluation] OpenAIとAWSの提携拡大は、企業向けAIの本番導入やサイバー防御に影響し得るため、クラウド基盤・AI活用の観点で重要です。一方、具体的な製品仕様や技術的差分、導入実績が示されておらず、提携拡大という発表にとどまっています。また、OpenAIやAIに関する話題は直近の既出キーワードと重なるため減点しました。 [Editorial: AI-focu"
+      "reason": "[Claude API Evaluation] ChatGPT Plus向けに、アプリ横断で日常業務を自律的に支援する「Dots」を世界展開する発表であり、AIエージェントの一般ユーザーへの普及という点では一定の重要性があります。一方で、基盤技術やアーキテクチャの新規性、具体的な性能向上は記事から読み取れず、既出キーワードの「ai」「agents」「openai」と同一領域の続報に近いため、20点"
     },
     "cf98a89ef4a5ac4949000a3baf75b5f8": {
       "score": 24,
@@ -292,47 +290,47 @@
       "date": "2026-11-30",
       "reason": "[ScoreCache 2026-11-30] [ScoreCache 2026-11-30] [Claude API Evaluation] タイトルだけでは対象技術や具体的な発表内容を特定できず、技術革新・アーキテクチャ変更・実装上の影響を評価できません。「Safeguards」は安全対策や運用ルール、規制対応を示唆する一般的な語であり、仮にセキュリティやガバナンス関連の記事であっても、具体性"
     },
-    "ff302319302ead9fcf825a84e73cd9eb": {
-      "score": 38,
-      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+    "3661e1b9b7bc1a1dc87a4a4f60d3379b": {
+      "score": 41,
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
       "date": "2026-12-03",
-      "reason": "[Claude API Evaluation] OSSの脆弱性報告を非公開化する仕組みは、未修正情報の悪用を防ぎ、報告から修正・アドバイザリ公開までの運用を改善する点で実務的な価値があります。GitHub上の採用状況や対応時間、アドバイザリメタデータを分析しているため具体性もあります。一方で、既存の脆弱性開示プロセスやセキュリティ運用の改善に関するニュースであり、AIや基盤技術の革新、業界の前提を"
+      "reason": "[Claude API Evaluation] GitHub Copilotのコードレビューに複数の独立したAIレビュアーを組み合わせ、バグ検出率とノイズ削減を両立させる設計は、開発者体験やAI支援開発の実運用に関わる具体的な技術事例として価値があります。一方で、既に取り上げ済みのAI・エージェント・ソフトウェア関連の話題と直接重複しており、業界の前提を変える新発表というより既存技術の改善・詳細解"
     },
-    "2b272d6500978b08f89b30054d87ed28": {
-      "score": 33,
-      "title": "Targeted organization model rules are closing down",
+    "6d21883e0a588d4b316010e82eea5e02": {
+      "score": 30,
+      "title": "Billing usage report API limited to the past 24 months",
       "date": "2026-12-03",
-      "reason": "[Claude API Evaluation] GitHub Copilot Business／Enterpriseにおける組織単位のモデル指定ルールのプレビュー終了とサポート廃止であり、利用企業の設定や運用には影響しますが、新しいAI技術やアーキテクチャを示す発表ではありません。既存の「models」関連トピックと重なるため減点し、変更の影響範囲もCopilotの特定機能に限定されることから低め"
+      "reason": "[Claude API Evaluation] GitHubの課金使用量レポートAPIで取得可能な期間を過去24か月に制限する運用変更です。長期的なコスト分析や監査、データ移行に影響し得るため利用者には実務上の注意が必要ですが、技術革新やアーキテクチャ進化ではなく、APIの保持期間に関する運用・仕様変更に留まります。 [Editorial: AI-focused source +6]"
     },
     "9d3a28aead8b626cfd1270b3e265febd": {
-      "score": 47,
+      "score": 58,
       "title": "October 05, 2026",
       "date": "2026-12-03",
-      "reason": "[Claude API Evaluation] Agent Platform Workbench v2における依存パッケージ更新と、BigQuery向けJupyterLabプラグインの有効化設定分離は、Dataproc利用時の構成自由度や運用性を改善する実務的な変更です。ただし、基盤アーキテクチャを大きく変える新機能ではなく、主にリリース設定とプラグイン管理の改善に留まります。また、既出キーワード"
+      "reason": "[Claude API Evaluation] Google CloudのAgent Platform Workbench v2における依存パッケージ更新と、BigQuery向けJupyterLabプラグインの独立有効化は、データ分析・機械学習環境の構成柔軟性と運用性を改善する実務的なアップデートです。一方で、既存サービスの設定変更と保守リリースが中心であり、アーキテクチャや開発基盤への影響は限定"
     },
-    "bf20cbe347d8126df7a0ab105ab606a1": {
-      "score": 36,
-      "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+    "4435ea17c53a72de1d98a22032574d8f": {
+      "score": 23,
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
       "date": "2026-12-03",
-      "reason": "[Claude API Evaluation] BoltによるBirdおよびSpinの資産・営業許可の取得は、北米のマイクロモビリティ市場や事業競争に影響するものの、記事の中心は買収・事業拡大であり、AIやロボティクス、ソフトウェアアーキテクチャなどの技術革新ではありません。エンジニア視点では、既存の配車・車両管理・都市別運用基盤を統合する可能性に注目できますが、具体的な技術仕様や新規プロダクトの"
+      "reason": "[Claude API Evaluation] AIを国家緊急事態と位置付ける政治的発言ですが、具体的な技術革新、実装、製品、政策内容は示されておらず、エンジニアリングへの直接的な影響は限定的です。規制・政治動向に属するため基礎評価は低く、既出のAIおよび政治的警告と同じ角度の話題であることから減点しました。 [Editorial: AI/SaaS topic +5]"
     },
-    "dedeef8253f4d68009466ce293d96c63": {
+    "a5c65bc6aef53ddce7b45668dde81187": {
       "score": 92,
-      "title": "OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers",
+      "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
       "date": "2026-12-03",
-      "reason": "[Claude API Evaluation] 常時稼働して接続サービスを監視し、必要に応じて自律的に働きかけるAIエージェントを、欧州経済領域の一般消費者向けに先行提供する具体的な展開であり、AIアシスタントの利用モデルを受動的なチャットからプロアクティブな実行基盤へ進める点で重要です。MetaやAnthropicに先行することで、実利用データ、エコシステム、開発者・消費者の期待値で優位に立つ可"
+      "reason": "[Claude API Evaluation] リアルタイム音声AIの新モデル投入で、応答開始0.39秒という大幅な低遅延化、カメラ映像の変化に応じた自発発話、リアルタイム翻訳を実現しており、音声エージェントやマルチモーダルアプリのUXに直接影響する重要な技術発表です。特に音声入出力を前提とした対話システムの実装可能性を高める点はエンジニア視点で価値があります。一方、顧客サービスベンチマークでは4"
     },
     "de5002e205c771fb492a7cfed47d3eaf": {
-      "score": 39,
+      "score": 30,
       "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
       "date": "2026-12-03",
-      "reason": "[Claude API Evaluation] AI生成コンテンツの急増によって、Valveの審査・キュレーション運用が破綻し、主要なゲームイベントの中止に至った点は、プラットフォーム設計やコンテンツモデレーションの観点で注目に値します。一方で、AIモデルや基盤技術そのものの革新ではなく、影響範囲もSteamのイベント運営に比較的限定されています。既出のAI関連話題との重複も考慮し、重要度は中程度"
+      "reason": "[Claude API Evaluation] AI生成コンテンツの急増によってValveの審査・運用プロセスが逼迫し、Steam Next Festの開催中止に至った点は、プラットフォーム運営やコンテンツモデレーションの観点では重要です。ただし、基盤技術やAIモデル自体の革新ではなく、イベント運営と審査体制の問題が中心です。また、既出キーワードの「AI」に関連する話題であり、明確な技術的ブレーク"
     },
-    "cd46f5d277f3f6867df962d87f513e85": {
-      "score": 27,
-      "title": "Creeps Are Using Open Source Intelligence Tools to Stalk and Harass Their Dates",
+    "ee94f3d72d61383122a36b600492902d": {
+      "score": 24,
+      "title": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers",
       "date": "2026-12-03",
-      "reason": "[Claude API Evaluation] OSINTツールの一般化によって、個人情報の追跡・嫌がらせが容易になるというセキュリティ／プライバシー上の問題を扱った記事です。社会的な重要性はありますが、技術革新や新しいアーキテクチャの発表ではなく、具体的な製品・脆弱性・対策の詳細もスニペットからは確認できません。規制・セキュリティ運用寄りの話題であるため低めに評価します。既出キーワードとの直接的"
+      "reason": "[Claude API Evaluation] 都市によるナンバープレート認識カメラの撤退と、それに伴う約30％の人員削減は、監視技術の社会受容性や自治体向けビジネスモデルのリスクを示す重要な動きです。一方で、技術革新そのものよりも事業縮小・規制や公共政策に関するニュースであり、エンジニアリング上の新規性は限定的です。ドローン事業への注力には技術転換の要素がありますが、具体的な製品や成果は示されて"
     }
   },
   "outputs": {
@@ -349,25 +347,25 @@
     "llm": [
       {
         "model": "gpt-5.6-luna",
-        "calls": 35,
-        "input_tokens": 29063,
-        "output_tokens": 10657,
-        "cost_usd": 0.018601
+        "calls": 36,
+        "input_tokens": 25235,
+        "output_tokens": 10585,
+        "cost_usd": 0.017749
       },
       {
         "model": "claude-sonnet-5-5",
-        "calls": 21,
-        "input_tokens": 44851,
-        "output_tokens": 8954,
-        "cost_usd": 0.179242
+        "calls": 20,
+        "input_tokens": 44827,
+        "output_tokens": 9234,
+        "cost_usd": 0.181994
       }
     ],
     "tts": {
-      "chars": 4259,
-      "audio_sec": 646.3,
-      "cost_usd": 0.12462
+      "chars": 4356,
+      "audio_sec": 647.4,
+      "cost_usd": 0.124845
     },
     "openai_tts_details": [],
-    "total_cost_usd": 0.322463
+    "total_cost_usd": 0.324588
   }
 }

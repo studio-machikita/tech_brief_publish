@@ -25,7 +25,7 @@
     <itunes:type>episodic</itunes:type>
     <podcast:guid>c8740be2-51f9-4580-b870-b33d3c21aa21</podcast:guid>
     <item>
-      <title>#244 OpenAI、常時稼働型AIアシスタントの欧州消費者向け展開でMetaやAnthropicに先行 ほか</title>
+      <title>#244 Google、リアルタイム音声モデル「Gemini 4 Live」と「Gemini 4 Live Translate」…</title>
       <description>Tech News Radio Show Notes - #244 (2026-12-03)
 
 エピソード情報
@@ -38,23 +38,23 @@
 
 出典リンク一覧
 本日のトップニュース
-• OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers (https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/)
-• Bringing dots to more people in ChatGPT (https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)
-• Bringing dots to more people in ChatGPT (https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/)
-• OpenAI and AWS expand partnership at re:Invent (https://openai.com/index/openai-aws-reinvent-2026)
+• Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate (https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/)
+• October 05, 2026 (https://docs.cloud.google.com/vertex-ai/docs/release-notes#October_05_2026)
+• October 05, 2026 (https://docs.cloud.google.com/vertex-ai/docs/release-notes#October_04_2026)
+• The demand for frontier intelligence (https://openai.com/index/the-demand-for-frontier-intelligence)
 
 注目の深掘り
-• Jensen Huang at Nvidia GTC Live Updates: NVDA CEO Speaks at Conference in DC (https://www.bloomberg.com/news/live-blog/2026-12-02/jensen-huang-at-nvidia-gtc-event-live-updates)
+• Forget the hyperbole. Here's what Anthropic's encryption paper really means. (https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/)
 
 小ネタ・その他
-• Forget the hyperbole. Here's what Anthropic's encryption paper really means. (https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/)
-• US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon (https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/)</description>
-      <enclosure url="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-03/episode_audio.mp3" length="10730540" type="audio/mpeg" />
+• How do you build securely when AI is writing more of the code? (https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/)
+• Per-model token breakdown in the AI usage REST API (https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/)</description>
+      <enclosure url="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-03/episode_audio.mp3" length="10748204" type="audio/mpeg" />
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">Studio Machikita-2026-12-03</guid>
-      <itunes:duration>11:10</itunes:duration>
+      <itunes:duration>11:11</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:title>OpenAI、常時稼働型AIアシスタントの欧州消費者向け展開でMetaやAnthropicに先行 ほか</itunes:title>
+      <itunes:title>Google、リアルタイム音声モデル「Gemini 4 Live」と「Gemini 4 Live Translate」…</itunes:title>
       <itunes:episode>244</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:summary>Tech News Radio Show Notes - #244 (2026-12-03)
@@ -69,27 +69,27 @@
 
 出典リンク一覧
 本日のトップニュース
-• OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers (https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/)
-• Bringing dots to more people in ChatGPT (https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)
-• Bringing dots to more people in ChatGPT (https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/)
-• OpenAI and AWS expand partnership at re:Invent (https://openai.com/index/openai-aws-reinvent-2026)
+• Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate (https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/)
+• October 05, 2026 (https://docs.cloud.google.com/vertex-ai/docs/release-notes#October_05_2026)
+• October 05, 2026 (https://docs.cloud.google.com/vertex-ai/docs/release-notes#October_04_2026)
+• The demand for frontier intelligence (https://openai.com/index/the-demand-for-frontier-intelligence)
 
 注目の深掘り
-• Jensen Huang at Nvidia GTC Live Updates: NVDA CEO Speaks at Conference in DC (https://www.bloomberg.com/news/live-blog/2026-12-02/jensen-huang-at-nvidia-gtc-event-live-updates)
+• Forget the hyperbole. Here's what Anthropic's encryption paper really means. (https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/)
 
 小ネタ・その他
-• Forget the hyperbole. Here's what Anthropic's encryption paper really means. (https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/)
-• US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon (https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/)</itunes:summary>
+• How do you build securely when AI is writing more of the code? (https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/)
+• Per-model token breakdown in the AI usage REST API (https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/)</itunes:summary>
       <link>https://technewsradio.tokyo/episodes/2026-12-03/index.html</link>
       <psc:chapters version="1.2">
         <psc:chapter start="00:00:00.000" title="オープニング" />
-        <psc:chapter start="00:00:22.520" title="OpenAI gets a head start over Meta and Anthropic in bringing always-on AI assistants to European consumers" href="https://the-decoder.com/openai-gets-a-head-start-over-meta-and-anthropic-in-bringing-always-on-ai-assistants-to-european-consumers/" />
-        <psc:chapter start="00:01:52.130" title="Bringing dots to more people in ChatGPT" href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt" />
-        <psc:chapter start="00:03:23.550" title="OpenAI and AWS expand partnership at re:Invent" href="https://openai.com/index/openai-aws-reinvent-2026" />
-        <psc:chapter start="00:04:56.710" title="Jensen Huang at Nvidia GTC Live Updates: NVDA CEO Speaks at Conference in DC" href="https://www.bloomberg.com/news/live-blog/2026-12-02/jensen-huang-at-nvidia-gtc-event-live-updates" />
-        <psc:chapter start="00:07:23.740" title="Forget the hyperbole. Here's what Anthropic's encryption paper really means." href="https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/" />
-        <psc:chapter start="00:09:07.190" title="US security hacker George Hotz says AI is now smarter than he is and won't lose that lead anytime soon" href="https://the-decoder.com/us-security-hacker-george-hotz-says-ai-is-now-smarter-than-he-is-and-wont-lose-that-lead-anytime-soon/" />
-        <psc:chapter start="00:10:39.510" title="エンディング" />
+        <psc:chapter start="00:00:22.460" title="Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate" href="https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/" />
+        <psc:chapter start="00:01:47.150" title="October 05, 2026" href="https://docs.cloud.google.com/vertex-ai/docs/release-notes#October_05_2026" />
+        <psc:chapter start="00:03:22.820" title="The demand for frontier intelligence" href="https://openai.com/index/the-demand-for-frontier-intelligence" />
+        <psc:chapter start="00:05:15.010" title="Forget the hyperbole. Here's what Anthropic's encryption paper really means." href="https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/" />
+        <psc:chapter start="00:07:04.480" title="How do you build securely when AI is writing more of the code?" href="https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/" />
+        <psc:chapter start="00:09:19.920" title="Per-model token breakdown in the AI usage REST API" href="https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/" />
+        <psc:chapter start="00:10:41.090" title="エンディング" />
       </psc:chapters>
     </item>
     <item>
