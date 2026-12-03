@@ -1,0 +1,42 @@
+[
+  {
+    "start_sec": 0.0,
+    "title": "オープニング",
+    "url": null
+  },
+  {
+    "start_sec": 22.59,
+    "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+    "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/"
+  },
+  {
+    "start_sec": 128.48,
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "url": "https://openai.com/business/customer-stories/intuit"
+  },
+  {
+    "start_sec": 229.13,
+    "title": "Bipartite Edge Recovery in Formalized Mathematics",
+    "url": "https://arxiv.org/abs/2612.02458"
+  },
+  {
+    "start_sec": 341.53,
+    "title": "Dissociating word retrieval from semantic control in lesioned language models",
+    "url": "https://arxiv.org/abs/2612.02466"
+  },
+  {
+    "start_sec": 466.88,
+    "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
+    "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/"
+  },
+  {
+    "start_sec": 572.09,
+    "title": "SHA-256 Git repositories are now in public preview",
+    "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/"
+  },
+  {
+    "start_sec": 656.14,
+    "title": "エンディング",
+    "url": null
+  }
+]

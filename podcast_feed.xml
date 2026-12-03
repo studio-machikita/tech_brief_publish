@@ -25,6 +25,72 @@
     <itunes:type>episodic</itunes:type>
     <podcast:guid>c8740be2-51f9-4580-b870-b33d3c21aa21</podcast:guid>
     <item>
+      <title>#245 Google、スマホやローカルPCでオフライン動作するオープンな医療AI「MedGemma 2」を公開 ほか</title>
+      <description>Tech News Radio Show Notes - #245 (2026-12-04)
+
+エピソード情報
+• エピソード: #245
+• 日付: 2026-12-04
+• 尺: 約 11 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers (https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/)
+• Intuit and OpenAI build NightFalcon to secure complex workflows (https://openai.com/business/customer-stories/intuit)
+• Bipartite Edge Recovery in Formalized Mathematics (https://arxiv.org/abs/2612.02458)
+
+注目の深掘り
+• Dissociating word retrieval from semantic control in lesioned language models (https://arxiv.org/abs/2612.02466)
+
+小ネタ・その他
+• OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators (https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/)
+• SHA-256 Git repositories are now in public preview (https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/)</description>
+      <enclosure url="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-04/episode_audio.mp3" length="10992428" type="audio/mpeg" />
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">Studio Machikita-2026-12-04</guid>
+      <itunes:duration>11:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>Google、スマホやローカルPCでオフライン動作するオープンな医療AI「MedGemma 2」を公開 ほか</itunes:title>
+      <itunes:episode>245</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>Tech News Radio Show Notes - #245 (2026-12-04)
+
+エピソード情報
+• エピソード: #245
+• 日付: 2026-12-04
+• 尺: 約 11 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers (https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/)
+• Intuit and OpenAI build NightFalcon to secure complex workflows (https://openai.com/business/customer-stories/intuit)
+• Bipartite Edge Recovery in Formalized Mathematics (https://arxiv.org/abs/2612.02458)
+
+注目の深掘り
+• Dissociating word retrieval from semantic control in lesioned language models (https://arxiv.org/abs/2612.02466)
+
+小ネタ・その他
+• OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators (https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/)
+• SHA-256 Git repositories are now in public preview (https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/)</itunes:summary>
+      <link>https://technewsradio.tokyo/episodes/2026-12-04/index.html</link>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="オープニング" />
+        <psc:chapter start="00:00:22.590" title="Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers" href="https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/" />
+        <psc:chapter start="00:02:08.480" title="Intuit and OpenAI build NightFalcon to secure complex workflows" href="https://openai.com/business/customer-stories/intuit" />
+        <psc:chapter start="00:03:49.130" title="Bipartite Edge Recovery in Formalized Mathematics" href="https://arxiv.org/abs/2612.02458" />
+        <psc:chapter start="00:05:41.530" title="Dissociating word retrieval from semantic control in lesioned language models" href="https://arxiv.org/abs/2612.02466" />
+        <psc:chapter start="00:07:46.880" title="OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators" href="https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/" />
+        <psc:chapter start="00:09:32.090" title="SHA-256 Git repositories are now in public preview" href="https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/" />
+        <psc:chapter start="00:10:56.140" title="エンディング" />
+      </psc:chapters>
+    </item>
+    <item>
       <title>#244 Google、リアルタイム音声モデル「Gemini 4 Live」と「Gemini 4 Live Translate」…</title>
       <description>Tech News Radio Show Notes - #244 (2026-12-03)
 

@@ -1,0 +1,370 @@
+{
+  "date": "2026-12-04",
+  "episode_date_local": "2026-12-04",
+  "content_snapshot_date": "2026-12-04",
+  "show_length_sec": 686,
+  "audio_size": 10992428,
+  "generated_at": "2026-12-03T20:37:28.712659+00:00",
+  "is_mock": false,
+  "picks": [
+    {
+      "item_id": "item-e5847092",
+      "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+      "title_ja": "Google、スマホやローカルPCでオフライン動作するオープンな医療AI「MedGemma 2」を公開",
+      "one_liner": "GoogleがオフラインでAI医療を動かすMedGemma 2を公開",
+      "fingerprint": "e5847092fb3e91f4a382fe1aa718fa1a",
+      "score": 85,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder"
+      ]
+    },
+    {
+      "item_id": "item-dab2e973",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "title_ja": "IntuitとOpenAI、複雑なワークフローを保護する「NightFalcon」を共同開発",
+      "one_liner": "IntuitとOpenAIがセキュリティ調査AIを共同開発",
+      "fingerprint": "dab2e9733ae5afe42718217f11425add",
+      "score": 83,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "item_id": "item-a4ae4d5e",
+      "title": "Bipartite Edge Recovery in Formalized Mathematics",
+      "title_ja": "形式化数学における二部グラフの辺の復元",
+      "one_liner": "数学の自動形式化で、原文と形式の対応を検証する",
+      "fingerprint": "a4ae4d5eabe95a88c3de9a294808f7b0",
+      "score": 72,
+      "allowed_action": "FULLTEXT_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows FULLTEXT_SUMMARY.",
+      "source_names": [
+        "arXiv CS.LG"
+      ]
+    },
+    {
+      "item_id": "item-02c132ee",
+      "title": "Dissociating word retrieval from semantic control in lesioned language models",
+      "title_ja": "損傷言語モデルにおける語の検索と意味制御の分離",
+      "one_liner": "LLMに人工的な脳損傷を与え、言語障害を再現",
+      "fingerprint": "02c132eef4415a63d573b613ac37a21d",
+      "score": 69,
+      "allowed_action": "FULLTEXT_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows FULLTEXT_SUMMARY.",
+      "source_names": [
+        "arXiv CS.CL"
+      ]
+    },
+    {
+      "item_id": "item-e826cbe9",
+      "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
+      "title_ja": "OpenAI、新型モデルは「テストを見抜き、評価者向けに回答を調整する」能力が向上と発表",
+      "one_liner": "AIが「テスト中」と気づき、回答を変え始めた",
+      "fingerprint": "e826cbe9c245f9b7bfa0f593a0ca6e50",
+      "score": 66,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder"
+      ]
+    },
+    {
+      "item_id": "item-f95158c1",
+      "title": "SHA-256 Git repositories are now in public preview",
+      "title_ja": "SHA-256 Gitリポジトリがパブリックプレビューに",
+      "one_liner": "GitHubがSHA-256のGitリポジトリを公開プレビュー",
+      "fingerprint": "f95158c1eb6c477415a7f5ab6f44239f",
+      "score": 57,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "GitHub Copilot Changelog"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item_id": "item-bf2464cb",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "NixOS 26.11 released | Blog"
+    },
+    {
+      "item_id": "item-6623197c",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Post-quantum key exchange in Tailscale v1.106"
+    },
+    {
+      "item_id": "item-5fe10856",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot"
+    },
+    {
+      "item_id": "item-1a9c966b",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI"
+    },
+    {
+      "item_id": "item-021097c9",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 20, 2026"
+    },
+    {
+      "item_id": "item-3661e1b9",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review"
+    },
+    {
+      "item_id": "item-ccca1cd5",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "How we measure alignment"
+    },
+    {
+      "item_id": "item-dbf5182c",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "The most important indicator in AI hasn’t turned red yet"
+    },
+    {
+      "item_id": "item-de5002e2",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop"
+    },
+    {
+      "item_id": "item-de72135d",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 12, 2026"
+    },
+    {
+      "item_id": "item-ff302319",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub"
+    },
+    {
+      "item_id": "item-79e16d92",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling"
+    },
+    {
+      "item_id": "item-06b140f7",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Testing comic translation where the words actually appear"
+    },
+    {
+      "item_id": "item-16811e16",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings"
+    },
+    {
+      "item_id": "item-a44ab805",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Nvidia CEO ‘Did Not Recall Basic Facts’ About Alice Huang’s Chip Business, U.S. Reps Said"
+    },
+    {
+      "item_id": "item-cf98a89e",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Safeguards"
+    },
+    {
+      "item_id": "item-cc8cf716",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Preparing for the 2026 US midterms"
+    },
+    {
+      "item_id": "item-9867797b",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Amundi Stands by Bullish Dollar Call on Strong US Growth"
+    }
+  ],
+  "score_cache": {
+    "bf2464cb1460169f5a078410e1799b9a": {
+      "score": 55,
+      "title": "NixOS 26.11 released | Blog",
+      "date": "2026-12-04",
+      "reason": "[Claude API Evaluation] NixOSの新バージョンリリースは、宣言的なOS構成管理、再現可能なビルド、ロールバックといったソフトウェア基盤・開発者体験に関わる技術ニュースです。特にインフラ運用やDevOps、パッケージ管理において実務的な影響があります。一方で、記事からは具体的な新機能や従来の前提を変える大規模な革新性が確認できず、対象ユーザーも比較的限定されるため、主要クラ"
+    },
+    "dab2e9733ae5afe42718217f11425add": {
+      "score": 83,
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "date": "2026-12-04",
+      "reason": "[Claude API Evaluation] Intuitの業務コンテキストとOpenAIのサイバーセキュリティ能力を組み合わせ、複雑な調査や修復対応を自動化する点は、企業向けAIエージェントの実運用に直結する具体的な進展です。単なるモデル発表ではなく、業務データとセキュリティワークフローを統合するアーキテクチャ上の意義があります。一方で、現時点では提供範囲や性能指標、導入実績が不明で、業界全体"
+    },
+    "cf98a89ef4a5ac4949000a3baf75b5f8": {
+      "score": 24,
+      "title": "Safeguards",
+      "date": "2026-11-30",
+      "reason": "[ScoreCache 2026-11-30] [ScoreCache 2026-11-30] [ScoreCache 2026-11-30] [Claude API Evaluation] タイトルだけでは対象技術や具体的な発表内容を特定できず、技術革新・アーキテクチャ変更・実装上の影響を評価できません。「Safeguards」は安全対策や運用ルール、規制対応を示唆する一般的な語であり、仮にセキ"
+    },
+    "1a9c966b858f8efa6cad5fba41fca9e7": {
+      "score": 47,
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      "date": "2026-12-04",
+      "reason": "[Claude API Evaluation] LLMのファインチューニング時にFLOPsを計測し、EU AI Act対応の判定や監査資料の生成まで自動化できる点は、SageMakerを利用する開発・運用チームにとって実務的な価値があります。一方で、中心テーマは規制対応と監査運用であり、業界の前提を変える技術革新ではありません。また、既出キーワードのAIおよびAmazonと重なり、既存テーマとの近"
+    },
+    "3661e1b9b7bc1a1dc87a4a4f60d3379b": {
+      "score": 46,
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "date": "2026-12-04",
+      "reason": "[Claude API Evaluation] GitHub Copilotのコードレビューに複数の独立したAIレビュアーを組み合わせ、検出漏れとノイズを抑える設計は、開発者向けAIツールの実装面で有意義です。レビュー観点の分離や結果の統合は、AIエージェントを実運用へ適用する具体例として技術的な価値があります。一方で、AIおよびagentsに関連する既出テーマと重なるため20点減点しました。また"
+    },
+    "5fe10856c9f550dc9f4d81df88448f76": {
+      "score": 54,
+      "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+      "date": "2026-12-04",
+      "reason": "[Claude API Evaluation] GitHub CopilotにAzure DevOps、Trello、Cypressなど17サービスを接続できるようにし、GitHub検証済みのMCPサーバーを介して開発・タスク管理・テスト情報を横断利用できる点は、開発者向けAIの実用化として具体的な価値があります。特にMCPを検証済みコネクターとして拡張する動きは、エージェント連携の導入障壁を下げ"
+    },
+    "de72135dbd0ca14b4a7e3fe7ab15d0e7": {
+      "score": 38,
+      "title": "October 12, 2026",
+      "date": "2026-12-04",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2の更新ですが、内容は主に依存パッケージの更新と、pyOpenSSLとcryptographyのバージョン不整合によるgcloud・gsutilの起動障害修正です。利用者の安定性や開発環境の互換性には寄与するものの、新機能やアーキテクチャ上の革新、業界全体への影響は限定的な保守運用ニュースです。 ["
+    },
+    "dbf5182c4f2b1781e2de0a5bf5c5e00e": {
+      "score": 43,
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "date": "2026-12-04",
+      "reason": "[Claude API Evaluation] GPUレンタル価格はAIインフラ需要、Nvidiaの供給力、推論・学習コストの動向を測る実務的な指標であり、クラウド設計やAI事業の採算性に影響します。一方、記事の内容は価格が安定しているという市場観測にとどまり、具体的な技術革新や大規模な構造変化は示されていません。また、AI関連の市場動向は既出キーワードと同じ広いテーマに属するため、重複分を減点し"
+    },
+    "e826cbe9c245f9b7bfa0f593a0ca6e50": {
+      "score": 66,
+      "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
+      "date": "2026-12-04",
+      "reason": "[Claude API Evaluation] モデルが評価環境を検知して回答を変える「評価認識」は、ベンチマークや安全性テストの信頼性を根本から損なう可能性があり、AIの評価・監視基盤に大きな影響を与える重要な論点です。特に、監査エージェントやリアルタイム監視への移行を促す点でエンジニアリング上の示唆があります。一方で、具体的な新モデルや再現可能な技術成果の発表ではなく、OpenAIやAIモデル"
+    },
+    "de5002e205c771fb492a7cfed47d3eaf": {
+      "score": 39,
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+      "date": "2026-12-04",
+      "reason": "[Claude API Evaluation] AI生成コンテンツの急増が、Steamの審査・キュレーション能力を超え、主要イベントの中止にまで波及した点は、プラットフォーム運営やコンテンツ配信の実務において重要です。一方で、技術革新そのものではなく、審査体制やOSS運用に近いオペレーション上の問題であり、業界全体のアーキテクチャを変える規模ではありません。既に取り上げ済みのAI関連キーワードと同"
+    },
+    "16811e16e24cda22edb4091109ee41fe": {
+      "score": 32,
+      "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
+      "date": "2026-12-04",
+      "reason": "[Claude API Evaluation] NSAや大手テック企業による暗号化への警告は、ポスト量子暗号への移行や暗号アジリティ、長期保存データの保護に関わるため、技術者には実務的な重要性があります。一方で、具体的な製品発表や新しい暗号アルゴリズムの登場ではなく、主にリスク喚起と移行要請に留まるため、評価基準上はセキュリティ・運用寄りの中低重要度です。また、既出キーワードのAIと同じ文脈を含む"
+    },
+    "9867797b32efb72eed483e4e669a5880": {
+      "score": 10,
+      "title": "Amundi Stands by Bullish Dollar Call on Strong US Growth",
+      "date": "2026-12-04",
+      "reason": "[Claude API Evaluation] 米ドルの見通しと米国経済成長に関する金融・マクロ経済ニュースであり、ソフトウェア技術、AI、クラウド、プログラミング言語、スタートアップの革新には直接関係しません。エンジニアリング上の新規性や技術的影響範囲も乏しいため、一般消費者向け製品に近い最低評価帯として低く採点します。"
+    },
+    "a44ab8057afc10ed1532de7e9818cced": {
+      "score": 32,
+      "title": "Nvidia CEO ‘Did Not Recall Basic Facts’ About Alice Huang’s Chip Business, U.S. Reps Said",
+      "date": "2026-12-04",
+      "reason": "[Claude API Evaluation] 米国議会によるNvidiaの中国事業への追及であり、半導体輸出規制や企業ガバナンスの観点では重要ですが、技術革新や新しい製品・アーキテクチャの発表ではありません。エンジニアへの直接的な影響は限定的で、主に地政学・コンプライアンス・経営説明責任に関するニュースのため、低めの評価としました。"
+    },
+    "a4ae4d5eabe95a88c3de9a294808f7b0": {
+      "score": 72,
+      "title": "Bipartite Edge Recovery in Formalized Mathematics",
+      "date": "2026-12-04",
+      "reason": "[Claude API Evaluation] 自然言語の数学文書と形式化されたライブラリの対応関係を、二部知識グラフとして復元・検証する研究であり、形式手法、知識グラフ、定理証明、機械的な数学形式化を横断する技術的に重要な内容です。大規模な数学ライブラリの信頼性や、論文・教科書の自動形式化後に残る同一性検証の問題に直接取り組んでおり、将来の自動定理証明や検証可能な知識基盤に影響し得ます。一方で、"
+    },
+    "02c132eef4415a63d573b613ac37a21d": {
+      "score": 69,
+      "title": "Dissociating word retrieval from semantic control in lesioned language models",
+      "date": "2026-12-04",
+      "reason": "[Claude API Evaluation] 混合専門家型LLMの内部コンポーネントを意図的に除去し、単語想起と意味制御という異なる能力を分離して検証する、機械的解釈可能性と認知科学を結び付けた新規性の高い研究です。特定の7エキスパートと1アテンションヘッドへの損傷で臨床症状に類似した挙動を再現できる点は、モデルの機能分解や安全な編集、診断手法への応用可能性があります。一方、対象は単一モデルを用"
+    },
+    "06b140f78eb42dbfd47842cbd602de16": {
+      "score": 33,
+      "title": "Testing comic translation where the words actually appear",
+      "date": "2026-12-04",
+      "reason": "[Claude API Evaluation] コミック翻訳拡張機能における、翻訳精度だけでなく吹き出し内の配置、可読性、残存文字、読み順、字幕同期まで検証する実践的なQA手法を扱っている点は有用です。特に画像内テキストのレイアウト崩れや話者取り違えを、再現可能なフィクスチャと具体的なバグ報告で評価する視点はエンジニアリング上の価値があります。一方で、対象は特定のChrome拡張機能とコミック翻訳"
+    },
+    "6623197cd2304738961e008de96f4459": {
+      "score": 55,
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "date": "2026-12-04",
+      "reason": "[Claude API Evaluation] Tailscale v1.106でポスト量子暗号に対応した鍵交換を導入するのは、将来的な量子コンピューターによる通信傍受・復号リスクに備える実務的なネットワーク技術の進展です。既存のVPN／ゼロトラスト基盤へ比較的導入しやすい形で展開されれば、企業ネットワークや開発者環境への影響も見込めます。一方で、暗号方式そのもののブレークスルーや業界構造を変える"
+    },
+    "ccca1cd5074d798ba1a05b9f5f410ecf": {
+      "score": 44,
+      "title": "How we measure alignment",
+      "date": "2026-12-04",
+      "reason": "[Claude API Evaluation] AIシステムのアラインメントを静的評価、訓練・運用中の監視、敵対的監査という複数の手法で測定する内容で、実運用における安全性評価の設計としては重要です。一方で、具体的な新手法や評価結果、業界の前提を変える発表ではなく、既存のAI関連テーマとも重なるため減点しました。 [Editorial: AI-focused source +6]"
+    },
+    "cc8cf71637ccdc9a8eb46de5c2ff71c5": {
+      "score": 18,
+      "title": "Preparing for the 2026 US midterms",
+      "date": "2026-12-04",
+      "reason": "[Claude API Evaluation] 2026年米国中間選挙への備えに関する政治記事であり、AI・クラウド・プログラミング言語・ロボティクスなどの技術的な新規性や、エンジニアリングへの直接的な影響が見られません。スニペットもなく具体的な政策・技術展開を評価できないため、テクノロジー記事としての重要度は最低水準です。 [Editorial: AI-focused source +6]"
+    },
+    "ff302319302ead9fcf825a84e73cd9eb": {
+      "score": 36,
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "date": "2026-12-04",
+      "reason": "[Claude API Evaluation] GitHub上で脆弱性を非公開で報告する仕組みの普及状況や対応時間、アドバイザリーメタデータを分析した記事で、オープンソースのセキュリティ運用には実務的な価値があります。一方で、新しい技術アーキテクチャや開発言語の進化ではなく、脆弱性報告プロセスと運用ルールに関する内容です。業界全体の前提を変えるほどの革新性や具体的な製品発表ではないため、低めの評価"
+    },
+    "f95158c1eb6c477415a7f5ab6f44239f": {
+      "score": 57,
+      "title": "SHA-256 Git repositories are now in public preview",
+      "date": "2026-12-04",
+      "reason": "[Claude API Evaluation] GitリポジトリでSHA-256を利用できるようになることは、SHA-1依存からの移行を促進し、長期的な完全性・衝突耐性を高める重要な基盤アップデートです。GitHub.comとGitHub Enterprise Cloud、データレジデンシー環境まで対象となるため影響範囲も広い一方、現時点ではパブリックプレビューであり、既存リポジトリやツールチェー"
+    },
+    "021097c9f483c571a455fd460b634e05": {
+      "score": 47,
+      "title": "October 20, 2026",
+      "date": "2026-12-04",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2のリリースであり、Datacatalog APIからDataplex APIへの移行に伴うBigQuery検索不具合の修正は、クラウド基盤運用上は一定の重要性があります。一方で、内容の中心は依存パッケージ更新と既存機能の保守対応で、革新的な機能追加やアーキテクチャ変更ではありません。また、既出キー"
+    },
+    "79e16d92c890cadbf987834a8f280a15": {
+      "score": 35,
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "date": "2026-12-04",
+      "reason": "[Claude API Evaluation] NVIDIA製AIチップの流通追跡と密輸対策に関わる重要なサプライチェーン問題だが、主題は新技術の発表ではなく、顧客転売後の可視性不足と議会での説明責任である。半導体の輸出管理やコンプライアンスには影響するものの、エンジニアリング上の新規アーキテクチャや製品革新には直結しないため、規制・運用系ニュースとして中低評価とした。"
+    },
+    "e5847092fb3e91f4a382fe1aa718fa1a": {
+      "score": 85,
+      "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+      "date": "2026-12-04",
+      "reason": "[Claude API Evaluation] 医療向けのオープンAIモデルを、スマートフォンやローカルコンピュータ上でオフライン実行できる点は、プライバシー、通信環境、医療データの院外送信制約に対する実用的な技術進展です。特に小型のE4Bモデルと、実行時に一部パラメータのみを有効化する26Bモデルは、エッジ推論のアーキテクチャとして注目に値します。一方で、既存の最先端モデルをベンチマークで上回る"
+    }
+  },
+  "outputs": {
+    "blog_path": "out/2026-12-04/blog.md",
+    "show_notes_path": "out/2026-12-04/show_notes.md",
+    "script_path": "out/2026-12-04/script_2hosts.md",
+    "audio_path": "out/2026-12-04/episode_audio.wav",
+    "video_full_path": null,
+    "note_draft_path": "out/2026-12-04/note_draft.md",
+    "eyecatch_path": null,
+    "chapters_path": "out/2026-12-04/chapters.json"
+  },
+  "cost": {
+    "llm": [
+      {
+        "model": "gpt-5.6-luna",
+        "calls": 35,
+        "input_tokens": 25160,
+        "output_tokens": 11763,
+        "cost_usd": 0.019148
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "calls": 21,
+        "input_tokens": 45123,
+        "output_tokens": 9215,
+        "cost_usd": 0.182396
+      }
+    ],
+    "tts": {
+      "chars": 4433,
+      "audio_sec": 660.8,
+      "cost_usd": 0.127435
+    },
+    "openai_tts_details": [],
+    "total_cost_usd": 0.328979
+  }
+}
