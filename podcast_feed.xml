@@ -25,6 +25,72 @@
     <itunes:type>episodic</itunes:type>
     <podcast:guid>c8740be2-51f9-4580-b870-b33d3c21aa21</podcast:guid>
     <item>
+      <title>#246 組織全体でのAWS QuickとKiroの利用状況と導入状況を監視する ほか</title>
+      <description>Tech News Radio Show Notes - #246 (2026-12-05)
+
+エピソード情報
+• エピソード: #246
+• 日付: 2026-12-05
+• 尺: 約 12 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• Monitor AWS Quick and Kiro usage and adoption across your organization (https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/)
+• Tinybrowser: A browser running directly in the browser (https://tinybrowser.ericc.ch/)
+• Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs (https://arxiv.org/abs/2612.04365)
+
+注目の深掘り
+• Sierra completes 3 months of work in 2 days with Codex (https://openai.com/business/customer-stories/sierra-internal-ai-codex)
+
+小ネタ・その他
+• Expanding AI access for California’s public servants (https://openai.com/index/expanding-ai-access-california-government)
+• Knowledge compression and reuse in AI and human contributions to mathematics (https://arxiv.org/abs/2612.04372)</description>
+      <enclosure url="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-05/episode_audio.mp3" length="11943596" type="audio/mpeg" />
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">Studio Machikita-2026-12-05</guid>
+      <itunes:duration>12:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>組織全体でのAWS QuickとKiroの利用状況と導入状況を監視する ほか</itunes:title>
+      <itunes:episode>246</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>Tech News Radio Show Notes - #246 (2026-12-05)
+
+エピソード情報
+• エピソード: #246
+• 日付: 2026-12-05
+• 尺: 約 12 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• Monitor AWS Quick and Kiro usage and adoption across your organization (https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/)
+• Tinybrowser: A browser running directly in the browser (https://tinybrowser.ericc.ch/)
+• Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs (https://arxiv.org/abs/2612.04365)
+
+注目の深掘り
+• Sierra completes 3 months of work in 2 days with Codex (https://openai.com/business/customer-stories/sierra-internal-ai-codex)
+
+小ネタ・その他
+• Expanding AI access for California’s public servants (https://openai.com/index/expanding-ai-access-california-government)
+• Knowledge compression and reuse in AI and human contributions to mathematics (https://arxiv.org/abs/2612.04372)</itunes:summary>
+      <link>https://technewsradio.tokyo/episodes/2026-12-05/index.html</link>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="オープニング" />
+        <psc:chapter start="00:00:21.970" title="Monitor AWS Quick and Kiro usage and adoption across your organization" href="https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/" />
+        <psc:chapter start="00:02:14.600" title="Tinybrowser: A browser running directly in the browser" href="https://tinybrowser.ericc.ch/" />
+        <psc:chapter start="00:04:01.500" title="Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs" href="https://arxiv.org/abs/2612.04365" />
+        <psc:chapter start="00:06:01.340" title="Sierra completes 3 months of work in 2 days with Codex" href="https://openai.com/business/customer-stories/sierra-internal-ai-codex" />
+        <psc:chapter start="00:08:08.930" title="Expanding AI access for California’s public servants" href="https://openai.com/index/expanding-ai-access-california-government" />
+        <psc:chapter start="00:09:58.990" title="Knowledge compression and reuse in AI and human contributions to mathematics" href="https://arxiv.org/abs/2612.04372" />
+        <psc:chapter start="00:11:55.210" title="エンディング" />
+      </psc:chapters>
+    </item>
+    <item>
       <title>#245 Google、スマホやローカルPCでオフライン動作するオープンな医療AI「MedGemma 2」を公開 ほか</title>
       <description>Tech News Radio Show Notes - #245 (2026-12-04)
 

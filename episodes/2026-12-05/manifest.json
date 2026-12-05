@@ -1,0 +1,379 @@
+{
+  "date": "2026-12-05",
+  "episode_date_local": "2026-12-05",
+  "content_snapshot_date": "2026-12-05",
+  "show_length_sec": 746,
+  "audio_size": 11943596,
+  "generated_at": "2026-12-05T02:30:31.674709+00:00",
+  "is_mock": false,
+  "picks": [
+    {
+      "item_id": "item-7aace0d6",
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "title_ja": "組織全体でのAWS QuickとKiroの利用状況と導入状況を監視する",
+      "one_liner": "AWS QuickとKiroの利用状況を一元把握",
+      "fingerprint": "7aace0d6f5649cb68f1cc296126487e5",
+      "score": 66,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "AWS Machine Learning"
+      ]
+    },
+    {
+      "item_id": "item-ae2c2a87",
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "title_ja": "Tinybrowser:ブラウザ上で直接動作するブラウザ",
+      "one_liner": "ブラウザの中で動くブラウザ「Tinybrowser」が登場",
+      "fingerprint": "ae2c2a87cd1115d402d329ae43bfd9ad",
+      "score": 65,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Hacker News Top"
+      ]
+    },
+    {
+      "item_id": "item-c1f702d6",
+      "title": "Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs",
+      "title_ja": "鉛を金に変える:記号的に生成された演繹データがLLMに与える意外な効果",
+      "one_liner": "プログラム生成の演繹データがLLMに効く",
+      "fingerprint": "c1f702d6f3c50b7b3562bb1ce95e41ef",
+      "score": 55,
+      "allowed_action": "FULLTEXT_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows FULLTEXT_SUMMARY.",
+      "source_names": [
+        "arXiv CS.CL"
+      ]
+    },
+    {
+      "item_id": "item-7ba8f1f0",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "title_ja": "Sierra、Codexで3か月分の作業をわずか2日で完了",
+      "one_liner": "Sierra、Codexで3か月分の作業を2日で完了",
+      "fingerprint": "7ba8f1f097c51006e0501d9f9de9cef8",
+      "score": 54,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "item_id": "item-74ee243c",
+      "title": "Expanding AI access for California’s public servants",
+      "title_ja": "カリフォルニア州の公務員にAIの利用機会を拡大",
+      "one_liner": "カリフォルニア州の公務員にChatGPT Enterprise",
+      "fingerprint": "74ee243c5d41155054c5ea4b1b51572c",
+      "score": 49,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "item_id": "item-cbb2a060",
+      "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+      "title_ja": "数学におけるAIと人間の貢献に見る知識の圧縮と再利用",
+      "one_liner": "AIの数学成果が再利用される度合いを測る",
+      "fingerprint": "cbb2a060e564bce5a3a52c77798b435a",
+      "score": 48,
+      "allowed_action": "FULLTEXT_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows FULLTEXT_SUMMARY.",
+      "source_names": [
+        "arXiv CS.AI"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item_id": "item-41282ccc",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "math/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf at main · openai/math"
+    },
+    {
+      "item_id": "item-3f6eebbe",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets"
+    },
+    {
+      "item_id": "item-021097c9",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 20, 2026"
+    },
+    {
+      "item_id": "item-3661e1b9",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review"
+    },
+    {
+      "item_id": "item-1a9c966b",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI"
+    },
+    {
+      "item_id": "item-63fd8435",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Exclusive: AlphaSense Readies for 2027 IPO With $700 Million Credit Facility"
+    },
+    {
+      "item_id": "item-cbfd9dec",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent"
+    },
+    {
+      "item_id": "item-724b45b1",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Using SEEK job ads as B2B sales leads: which Australian companies are hiring for the role you sell to"
+    },
+    {
+      "item_id": "item-cadf6eb0",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B"
+    },
+    {
+      "item_id": "item-1edd1089",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "New GitHub Apps and OAuth apps require expiring user tokens"
+    },
+    {
+      "item_id": "item-eb4b3119",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Nvidia Evaluates 50 to 100 Investments Per Year, Huang Says"
+    },
+    {
+      "item_id": "item-6273264b",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Billing contact email verification is now available"
+    },
+    {
+      "item_id": "item-de72135d",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 12, 2026"
+    },
+    {
+      "item_id": "item-ff302319",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub"
+    },
+    {
+      "item_id": "item-6a0039ef",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues"
+    },
+    {
+      "item_id": "item-cf98a89e",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Safeguards"
+    },
+    {
+      "item_id": "item-cc8cf716",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Preparing for the 2026 US midterms"
+    },
+    {
+      "item_id": "item-7a2f44f4",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Uncrustables Is the Nvidia of Snacks"
+    }
+  ],
+  "score_cache": {
+    "41282ccc19031f0cdb3451f5dec86016": {
+      "score": 47,
+      "title": "math/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf at main · openai/math",
+      "date": "2026-12-05",
+      "reason": "[Claude API Evaluation] Agent Platform WorkbenchのVM・コンテナイメージからGemini CLIを廃止し、Antigravity CLIへ移行する変更は、開発環境や運用手順に影響する実務的なアップデートです。ただし、既存ツールの削除と代替CLIへの切り替えが中心で、アーキテクチャや業界全体を変える革新性は限定的です。また、「Gemini」や「Agen"
+    },
+    "74ee243c5d41155054c5ea4b1b51572c": {
+      "score": 49,
+      "title": "Expanding AI access for California’s public servants",
+      "date": "2026-12-05",
+      "reason": "[Claude API Evaluation] カリフォルニア州・地方自治体の公務員がChatGPT Enterpriseを低コストで導入できる施策であり、行政における生成AIの大規模な利用拡大という点では実務的な影響があります。一方で、新しいモデルやアーキテクチャの発表ではなく、既存サービスの料金優遇と導入促進が中心です。さらに、AIおよびOpenAI関連の話題は直近の放送で既出のため、重複分と"
+    },
+    "cf98a89ef4a5ac4949000a3baf75b5f8": {
+      "score": 24,
+      "title": "Safeguards",
+      "date": "2026-12-05",
+      "reason": "[Claude API Evaluation] タイトルが「Safeguards」のみで、対象技術・具体的な施策・影響範囲が不明なため、ニュースとしての新規性や技術的インパクトを評価できません。一般に安全対策や運用ルールに関する内容であれば、革新的な技術発表よりも実務・ガバナンス寄りと考え、低めに評価します。 [Editorial: AI-focused source +6]"
+    },
+    "7aace0d6f5649cb68f1cc296126487e5": {
+      "score": 66,
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "date": "2026-12-05",
+      "reason": "[Claude API Evaluation] AWS QuickとKiroの利用状況を組織横断で可視化し、利用者・利用量・エージェント稼働時間をネイティブなデータセットで分析できる点は、クラウド運用やAI開発ツールのガバナンスに有用です。自然言語での分析、アクセス制御、組織固有データとの統合も実務的な具体性があります。一方で、新しい基盤技術やモデルの発表ではなく、既存サービスの利用分析・管理機能"
+    },
+    "3661e1b9b7bc1a1dc87a4a4f60d3379b": {
+      "score": 46,
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "date": "2026-12-05",
+      "reason": "[Claude API Evaluation] GitHub Copilotのコードレビューに複数の独立したAIレビュアーを組み合わせ、検出漏れと誤検知の削減を狙う実装・アーキテクチャの紹介であり、開発者体験や自動コードレビューの品質向上に直結する点は評価できます。一方で、基盤モデルや開発環境そのものを大きく変える発表ではなく、既出キーワードであるAI・agentsに関連する話題で、既存のAIエー"
+    },
+    "6273264b73ea25219746adb23bc86c3e": {
+      "score": 33,
+      "title": "Billing contact email verification is now available",
+      "date": "2026-12-05",
+      "reason": "[Claude API Evaluation] 組織・エンタープライズアカウント向けに請求先メールアドレスのアクセス確認を追加する運用・セキュリティ機能です。請求情報の不正変更や管理者権限の誤用を抑制する実務上の価値はありますが、アーキテクチャや開発者体験、技術基盤を大きく変えるものではなく、対象も限定的です。 [Editorial: AI-focused source +6]"
+    },
+    "de72135dbd0ca14b4a7e3fe7ab15d0e7": {
+      "score": 29,
+      "title": "October 12, 2026",
+      "date": "2026-12-05",
+      "reason": "[Claude API Evaluation] Agent Platform Workbenchの更新ですが、内容は依存パッケージの更新と、pyOpenSSLとcryptographyのバージョン不整合によるgcloud・gsutilの起動障害の修正に限られます。開発環境の安定性には有用なものの、技術革新やアーキテクチャの転換を示すものではなく、運用上の保守リリースという性質が強いため低評価です。"
+    },
+    "6a0039ef47a19ba70c8bf5315acb01fb": {
+      "score": 26,
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "date": "2026-12-05",
+      "reason": "[Claude API Evaluation] NvidiaのSEC提出遅延と経営陣の統制・企業文化に関する問題であり、企業ガバナンスや開示の信頼性には影響しますが、AIや半導体アーキテクチャなどの技術革新ではありません。エンジニア視点でも、開発基盤や製品性能への直接的な新情報はなく、主に法務・監査・経営管理寄りのニュースのため低めに評価します。"
+    },
+    "3f6eebbe9cf7fd9d40b08b64e544ca38": {
+      "score": 47,
+      "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
+      "date": "2026-12-05",
+      "reason": "[Claude API Evaluation] AIへの巨額投資という市場トレンドは注目に値しますが、具体的なモデル、アーキテクチャ、製品、技術的ブレークスルーを扱った記事ではなく、主題は富裕層の資産配分と投資意向です。エンジニアリングへの直接的な影響や実装上の新規性は限定的なため、中低評価としました。AI関連の一般的な動向を扱う記事であり、既出のAIトピックと同じ角度と判断した場合は減点対象にな"
+    },
+    "cbfd9dec213c76cf432a4fcaaa0e5367": {
+      "score": 41,
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "date": "2026-12-05",
+      "reason": "[Claude API Evaluation] カリフォルニア州の顧客対応規制であり、技術革新そのものではなく、法律・運用ルール寄りのニュースです。大企業には15分以内の有人対応、または折り返し予約を義務付けるため、チャットボット導入企業のサポートアーキテクチャやエスカレーション設計、有人オペレーター確保に影響します。一方で、AIモデルや新しい開発基盤を生み出す話ではなく、エンジニアにとってはコン"
+    },
+    "7a2f44f41a4cf1d2ffb92284fe4296dc": {
+      "score": 4,
+      "title": "Uncrustables Is the Nvidia of Snacks",
+      "date": "2026-12-05",
+      "reason": "[Claude API Evaluation] Nvidiaの議会証言をきっかけにしたスナック食品の比喩的な話題であり、AIや半導体技術そのものの新発表、アーキテクチャの進化、ソフトウェア開発への影響はありません。エンジニア視点での技術的な新規性・実装情報・業界への波及効果がほぼないため、最低評価に近いスコアです。"
+    },
+    "eb4b311986bc329d3424ab77d1da6153": {
+      "score": 36,
+      "title": "Nvidia Evaluates 50 to 100 Investments Per Year, Huang Says",
+      "date": "2026-12-05",
+      "reason": "[Claude API Evaluation] Nvidiaが年間50〜100件の投資を検討し、CEO自ら案件に関与するという点は、AI半導体・スタートアップ投資の動向を把握するうえで有用です。ただし、具体的な投資先や新技術、製品、アーキテクチャの発表ではなく、主に企業の投資方針に関する説明にとどまります。さらに、議会インタビューでのCEO発言という既出キーワード「says」に近い切り口のため減点"
+    },
+    "63fd843553c3eef555804bb125a7a83d": {
+      "score": 42,
+      "title": "Exclusive: AlphaSense Readies for 2027 IPO With $700 Million Credit Facility",
+      "date": "2026-12-05",
+      "reason": "[Claude API Evaluation] AIスタートアップが大型の信用枠を確保し、2027年のIPO準備を進めている点は、企業の成長規模や市場のAI投資熱を示すニュースとして一定の重要性があります。一方で、技術革新、モデル性能、アーキテクチャ、開発者体験の具体的な進展ではなく、主題は資金調達と上場準備です。エンジニアへの直接的な影響は限定的で、既出のAI関連トピックとの重複も考慮し、中程度"
+    },
+    "cbb2a060e564bce5a3a52c77798b435a": {
+      "score": 48,
+      "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+      "date": "2026-12-05",
+      "reason": "[Claude API Evaluation] AIエージェントが生成する数学的成果を、形式数学の依存関係や共有ライブラリを用いてどれだけ圧縮・再利用できるか測定する研究で、AIによる科学的知識の蓄積を定量評価する点に新規性があります。ソフトウェア工学の観点でも、定理・定義・補題を再利用可能なモジュールとして扱う発想は、知識ベースや形式検証基盤の設計に示唆的です。一方で、現時点では基礎研究の分析・"
+    },
+    "c1f702d6f3c50b7b3562bb1ce95e41ef": {
+      "score": 55,
+      "title": "Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs",
+      "date": "2026-12-05",
+      "reason": "[Claude API Evaluation] LLMの推論能力を、自然言語で生成された合成データではなく、プログラムが構成した正確な多段階演繹データで改善できるかを検証する研究で、学習データ設計や推論ベンチマークに影響し得る新規性があります。一方、現時点ではarXivの新規論文であり、実運用への効果や再現性、スケール時の有効性は未確立です。また、既に取り上げ済みのAI・モデル・言語関連トピックと"
+    },
+    "724b45b1516662f9ec7c3cd74f9d7804": {
+      "score": 41,
+      "title": "Using SEEK job ads as B2B sales leads: which Australian companies are hiring for the role you sell to",
+      "date": "2026-12-05",
+      "reason": "[Claude API Evaluation] SEEKの求人情報をスクレイピングし、企業単位で集約してCRMやスプレッドシートへ連携する、実務的なB2B営業自動化の手法です。Apify、Python、Make、Zapier、n8n、MCP連携まで具体的な実装例があり、開発者にとって再利用性はあります。一方で、既存のスクレイピングとワークフロー自動化の組み合わせであり、アーキテクチャや主要技術を変"
+    },
+    "ae2c2a87cd1115d402d329ae43bfd9ad": {
+      "score": 65,
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "date": "2026-12-05",
+      "reason": "[Claude API Evaluation] ブラウザ上で別のブラウザを動作させるTinybrowserは、WebAssemblyや仮想化、サンドボックス、互換性レイヤーといった技術を組み合わせた可能性があり、Webアプリケーションの実行環境に新しい選択肢を示す点でエンジニア向けの新規性があります。一方で、記事タイトルだけでは実装方式や性能、実用性、既存技術との差分が不明であり、業界の前提を変え"
+    },
+    "7ba8f1f097c51006e0501d9f9de9cef8": {
+      "score": 54,
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "date": "2026-12-05",
+      "reason": "[Claude API Evaluation] Codexを活用して、社内AIプラットフォームの開発・スケール作業を大幅に短縮した事例であり、AIコーディング支援の実務的な効果を示す点は注目に値します。開発者の生産性や社内ツール構築の進め方に影響する一方、単一企業の導入事例であり、技術仕様や再現性、業界全体を変える新規アーキテクチャが示されたわけではありません。AIおよび関連エージェントの話題は直"
+    },
+    "cc8cf71637ccdc9a8eb46de5c2ff71c5": {
+      "score": 18,
+      "title": "Preparing for the 2026 US midterms",
+      "date": "2026-12-04",
+      "reason": "[ScoreCache 2026-12-04] [Claude API Evaluation] 2026年米国中間選挙への備えに関する政治記事であり、AI・クラウド・プログラミング言語・ロボティクスなどの技術的な新規性や、エンジニアリングへの直接的な影響が見られません。スニペットもなく具体的な政策・技術展開を評価できないため、テクノロジー記事としての重要度は最低水準です。 [Editorial: "
+    },
+    "1a9c966b858f8efa6cad5fba41fca9e7": {
+      "score": 43,
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      "date": "2026-12-05",
+      "reason": "[Claude API Evaluation] EU AI Act対応という規制・コンプライアンス寄りの内容であり、業界の前提を変える技術革新ではないため、基本スコアは低めです。一方、Amazon SageMaker AI上でLLMファインチューニング時のFLOPsを追跡し、設定フラグだけで適合状況を判定、監査用文書まで生成できる点は、実務導入に直結する具体性があります。ただし、既出のAI関連トピ"
+    },
+    "ff302319302ead9fcf825a84e73cd9eb": {
+      "score": 28,
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "date": "2026-12-05",
+      "reason": "[Claude API Evaluation] GitHub上で脆弱性を非公開報告する仕組みの普及や対応時間、アドバイザリーメタデータの変化は、OSSのセキュリティ運用に実務的な影響があります。一方で、既存技術を根本的に変える発表ではなく、脆弱性報告プロセスの改善に関する運用寄りの話題です。さらに、既出キーワードの「repositories」と同じOSSリポジトリ運用の文脈を含むため減点しました。"
+    },
+    "1edd108928dc3f849db8fadc4b1ca8bd": {
+      "score": 38,
+      "title": "New GitHub Apps and OAuth apps require expiring user tokens",
+      "date": "2026-12-05",
+      "reason": "[Claude API Evaluation] GitHub AppsとOAuthアプリで有効期限付きユーザートークンが必須になるため、認証フローやトークン更新処理を実装・運用している開発者には影響があります。セキュリティ強化としては重要ですが、対象は新規登録アプリに限られ、既存トークンには影響しないため、業界全体の技術トレンドを変える発表ではありません。規制・運用ルール寄りの変更として、低評価帯"
+    },
+    "021097c9f483c571a455fd460b634e05": {
+      "score": 47,
+      "title": "October 20, 2026",
+      "date": "2026-12-05",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2というクラウド開発基盤の更新であり、BigQuery連携やDatacatalog APIからDataplex APIへの移行は、データ基盤の互換性・運用に関わる実務上の重要な変更です。一方で、主な内容は依存パッケージ更新と検索不具合の修正で、革新的な機能追加や業界構造を変える発表ではありません。既"
+    },
+    "cadf6eb0a2e1cb0b66f9ef5601653435": {
+      "score": 41,
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "date": "2026-12-05",
+      "reason": "[Claude API Evaluation] OpenAIの年換算売上高が500億ドル規模に達している点は、AI企業の事業規模や市場の収益性を判断するうえで重要です。一方で、技術的な新機能やアーキテクチャの発表ではなく、四半期の停滞や請求上の問題、広告収益の改善見込みに関する業績ニュースにとどまります。既出キーワードのOpenAI、models、saysに関連する話題でもあるため、明確な技術的続"
+    }
+  },
+  "outputs": {
+    "blog_path": "out/2026-12-05/blog.md",
+    "show_notes_path": "out/2026-12-05/show_notes.md",
+    "script_path": "out/2026-12-05/script_2hosts.md",
+    "audio_path": "out/2026-12-05/episode_audio.wav",
+    "video_full_path": null,
+    "note_draft_path": "out/2026-12-05/note_draft.md",
+    "eyecatch_path": null,
+    "chapters_path": "out/2026-12-05/chapters.json"
+  },
+  "cost": {
+    "llm": [
+      {
+        "model": "gpt-5.6-luna",
+        "calls": 35,
+        "input_tokens": 26835,
+        "output_tokens": 11377,
+        "cost_usd": 0.019019
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "calls": 21,
+        "input_tokens": 47585,
+        "output_tokens": 9626,
+        "cost_usd": 0.19143
+      },
+      {
+        "model": "gpt-6-luna",
+        "calls": 5,
+        "input_tokens": 69819,
+        "output_tokens": 1336,
+        "cost_usd": 0.00765
+      }
+    ],
+    "tts": {
+      "chars": 4688,
+      "audio_sec": 719.9,
+      "cost_usd": 0.138805
+    },
+    "openai_tts_details": [],
+    "total_cost_usd": 0.416904
+  }
+}

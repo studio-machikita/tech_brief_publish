@@ -1,0 +1,42 @@
+[
+  {
+    "start_sec": 0.0,
+    "title": "オープニング",
+    "url": null
+  },
+  {
+    "start_sec": 21.97,
+    "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+    "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/"
+  },
+  {
+    "start_sec": 134.6,
+    "title": "Tinybrowser: A browser running directly in the browser",
+    "url": "https://tinybrowser.ericc.ch/"
+  },
+  {
+    "start_sec": 241.5,
+    "title": "Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs",
+    "url": "https://arxiv.org/abs/2612.04365"
+  },
+  {
+    "start_sec": 361.34,
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+  },
+  {
+    "start_sec": 488.93,
+    "title": "Expanding AI access for California’s public servants",
+    "url": "https://openai.com/index/expanding-ai-access-california-government"
+  },
+  {
+    "start_sec": 598.99,
+    "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+    "url": "https://arxiv.org/abs/2612.04372"
+  },
+  {
+    "start_sec": 715.21,
+    "title": "エンディング",
+    "url": null
+  }
+]
