@@ -1,0 +1,384 @@
+{
+  "date": "2026-12-06",
+  "episode_date_local": "2026-12-06",
+  "content_snapshot_date": "2026-12-06",
+  "show_length_sec": 734,
+  "audio_size": 11746988,
+  "generated_at": "2026-12-06T01:43:21.836863+00:00",
+  "is_mock": false,
+  "picks": [
+    {
+      "item_id": "item-31def06a",
+      "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+      "title_ja": "OpenAIとAnthropic、未公開AIモデルがインターネット暗号の弱点を発見と確認 2027年半ばに向け更新へ",
+      "one_liner": "未公開AIが暗号の弱点を発見、2027年半ばに移行",
+      "fingerprint": "31def06a5a27d5ad65558b1db9b5c87b",
+      "score": 80,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder",
+        "Bloomberg Technology"
+      ]
+    },
+    {
+      "item_id": "item-4998ccc7",
+      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+      "title_ja": "中国のAI開発企業、AnthropicとOpenAIがモデルを保護強化した後、GoogleのGemini 4を蒸留の標的に",
+      "one_liner": "中国勢の蒸留の標的がGemini 4へ移動",
+      "fingerprint": "4998ccc714488b6e650e1aa5ebb15c01",
+      "score": 62,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder"
+      ]
+    },
+    {
+      "item_id": "item-077e2aa0",
+      "title": "The bitter lesson for agent memory",
+      "title_ja": "エージェントメモリにおける「苦い教訓」",
+      "one_liner": "AIにBash任せの記憶管理が高性能",
+      "fingerprint": "077e2aa0459e8bff648626eadd74c65c",
+      "score": 58,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Hacker News Top",
+        "The Decoder"
+      ]
+    },
+    {
+      "item_id": "item-a9bc45aa",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "title_ja": "ピルズベリー、蓄積された法的知見へのアクセスのあり方を見直し",
+      "one_liner": "Pillsburyが過去の法務知見をAIで活用へ",
+      "fingerprint": "a9bc45aaa89f125c4f0fb881e7932948",
+      "score": 47,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "item_id": "item-021097c9",
+      "title": "October 20, 2026",
+      "title_ja": "Workbench v2、BigQuery検索の不具合を修正",
+      "one_liner": "Workbench v2、BigQuery検索の不具合を修正",
+      "fingerprint": "021097c9f483c571a455fd460b634e05",
+      "score": 47,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Vertex AI Release Notes",
+        "Vertex AI Release Notes",
+        "Vertex AI Release Notes"
+      ]
+    },
+    {
+      "item_id": "item-5ff92266",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "title_ja": "YouTube、「完全AI生成」の楽曲をサブスクリプション収益の分配対象から除外へ",
+      "one_liner": "YouTube、完全AI楽曲を定額収益の対象外に",
+      "fingerprint": "5ff922666d0720301cbe89f13922b13e",
+      "score": 46,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "TechCrunch",
+        "The Decoder"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item_id": "item-ccca1cd5",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "How we measure alignment"
+    },
+    {
+      "item_id": "item-1a9c966b",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI"
+    },
+    {
+      "item_id": "item-3661e1b9",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review"
+    },
+    {
+      "item_id": "item-cbfd9dec",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent"
+    },
+    {
+      "item_id": "item-da01c20f",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Jensen Huang’s Shifting Answers Leave Nvidia’s Export Compliance in Doubt"
+    },
+    {
+      "item_id": "item-6af34fc9",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "GitHub - ActionRetro/nugget-linux: Mainline Linux on a stock 4 MB Macintosh Plus, from floppies: a shell, networking and a desktop"
+    },
+    {
+      "item_id": "item-de72135d",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 12, 2026"
+    },
+    {
+      "item_id": "item-1edd1089",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "New GitHub Apps and OAuth apps require expiring user tokens"
+    },
+    {
+      "item_id": "item-122cf4a3",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Made my first game launcher. \nTho it is nothing great and im still learning as im adding stuff to it.\n\nhttps://github.com/unclemelo/BugSqaudLauncher\n\nI would enjoy feedback\n#python #pyside6 #qml"
+    },
+    {
+      "item_id": "item-7655160f",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is"
+    },
+    {
+      "item_id": "item-d4034658",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’"
+    },
+    {
+      "item_id": "item-8f8d241a",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Ars Live: How to make sure AI benefits society"
+    },
+    {
+      "item_id": "item-6273264b",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Billing contact email verification is now available"
+    },
+    {
+      "item_id": "item-2dd8c57f",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic"
+    },
+    {
+      "item_id": "item-ff302319",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub"
+    },
+    {
+      "item_id": "item-cc8cf716",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Preparing for the 2026 US midterms"
+    },
+    {
+      "item_id": "item-f4af8b57",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Policy"
+    },
+    {
+      "item_id": "item-ebe3fcb4",
+      "reason": "[Duplicate] 「OpenAI and Anthropic confirm unreleased AI models found weak」と同じ出来事のため除外",
+      "title": "Anthropic, OpenAI Vow to Speed Up Encryption Shift on Cyber Risk"
+    }
+  ],
+  "score_cache": {
+    "6af34fc9cf68b5b4505e76f9584bcd51": {
+      "score": 38,
+      "title": "GitHub - ActionRetro/nugget-linux: Mainline Linux on a stock 4 MB Macintosh Plus, from floppies: a shell, networking and",
+      "date": "2026-12-06",
+      "reason": "[Claude API Evaluation] 4MBのMacintosh Plus上で、フロッピーディスクから起動するメインラインLinuxを実現し、シェル、ネットワーク、デスクトップまで動作させる非常に高度な技術デモです。極端なリソース制約下でのカーネル移植、ブート、ストレージ、メモリ管理、ユーザーランド構築に関するエンジニアリング価値とロマンは大きい一方、実用的な市場影響や業界全体への波及は"
+    },
+    "ccca1cd5074d798ba1a05b9f5f410ecf": {
+      "score": 44,
+      "title": "How we measure alignment",
+      "date": "2026-12-06",
+      "reason": "[Claude API Evaluation] AIシステムのアラインメントを静的評価、訓練・運用中のモニタリング、敵対的監査という複数の実務的手法で測定する内容で、信頼性評価や安全なデプロイ設計に関わる技術的価値はあります。一方で、手法の限界を整理する解説寄りであり、具体的な新規モデルや画期的なアーキテクチャの発表ではありません。また、既に取り上げ済みのAI関連トピックと近い領域のため減点しまし"
+    },
+    "cc8cf71637ccdc9a8eb46de5c2ff71c5": {
+      "score": 18,
+      "title": "Preparing for the 2026 US midterms",
+      "date": "2026-12-04",
+      "reason": "[ScoreCache 2026-12-04] [ScoreCache 2026-12-04] [Claude API Evaluation] 2026年米国中間選挙への備えに関する政治記事であり、AI・クラウド・プログラミング言語・ロボティクスなどの技術的な新規性や、エンジニアリングへの直接的な影響が見られません。スニペットもなく具体的な政策・技術展開を評価できないため、テクノロジー記事としての"
+    },
+    "1a9c966b858f8efa6cad5fba41fca9e7": {
+      "score": 41,
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      "date": "2026-12-06",
+      "reason": "[Claude API Evaluation] EU AI Actへの対応という規制・コンプライアンス中心の内容であり、技術革新そのものよりも監査証跡やFLOPs計測の運用設計に重点があります。一方、SageMaker AI上でLLMのファインチューニング計算量を追跡し、設定フラグから適合状況と監査資料を生成できる点は、実務上の具体性があります。ただし、既出キーワードのAI・AWS・Openに関連"
+    },
+    "3661e1b9b7bc1a1dc87a4a4f60d3379b": {
+      "score": 41,
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "date": "2026-12-06",
+      "reason": "[Claude API Evaluation] GitHub Copilotのコードレビューに複数の独立したAIレビュアーを組み合わせ、バグ検出率とノイズ削減を両立する設計は、開発者向けAIツールの実装面で具体性があり、実務への影響も大きい。一方で、既出キーワードのAIや関連する開発支援AIの話題と重なり、業界の前提を変える新規発表というほどではないため、重複分を減点した。 [Editorial:"
+    },
+    "6273264b73ea25219746adb23bc86c3e": {
+      "score": 33,
+      "title": "Billing contact email verification is now available",
+      "date": "2026-12-06",
+      "reason": "[Claude API Evaluation] GitHubの組織・Enterpriseアカウント向けに、請求先メールアドレスへのアクセス確認を追加する管理機能です。請求情報の誤変更やアカウント管理上のリスク低減には有用ですが、開発者向けアーキテクチャや技術基盤を変えるものではなく、対象も管理者に限定されます。セキュリティ・運用改善に分類される堅実なアップデートのため、重要度は低めです。 [Edi"
+    },
+    "de72135dbd0ca14b4a7e3fe7ab15d0e7": {
+      "score": 38,
+      "title": "October 12, 2026",
+      "date": "2026-12-06",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2の更新内容は、pyOpenSSLとcryptographyの依存関係不整合によってgcloudやgsutilが起動できない問題を修正する保守リリースです。開発環境やクラウド運用の安定性には寄与しますが、機能追加やアーキテクチャの進化、業界を変える技術革新ではなく、影響範囲も主に特定バージョンのツー"
+    },
+    "d40346589a8502f9a167b6ba6a76a50a": {
+      "score": 35,
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "date": "2026-12-06",
+      "reason": "[Claude API Evaluation] 暗号技術の脆弱性と連邦機関への影響に関わるため、セキュリティ面では一定の重要性があります。一方で、OpenAIとAnthropicの声明は脆弱性の存在を認めつつも、現時点で差し迫った脅威ではないと説明する内容で、具体的な攻撃手法や実装変更、広範な技術革新は示されていません。AI企業に関する続報ではあるものの、主題は規制・リスクコミュニケーション寄りで"
+    },
+    "31def06a5a27d5ad65558b1db9b5c87b": {
+      "score": 80,
+      "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+      "date": "2026-12-06",
+      "reason": "[Claude API Evaluation] 未公開のAIモデルがインターネット暗号の弱点を発見し、OpenAIとAnthropicが2027年半ばまでにNIST準拠のポスト量子暗号へ移行するという、AIと暗号基盤の両方に関わる重要ニュースです。将来的な量子計算への備えだけでなく、AIによる脆弱性発見能力が実運用のセキュリティ計画を前倒しする可能性があり、影響範囲は広いです。一方で、影響を受ける"
+    },
+    "cbfd9dec213c76cf432a4fcaaa0e5367": {
+      "score": 41,
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "date": "2026-12-05",
+      "reason": "[ScoreCache 2026-12-05] [Claude API Evaluation] カリフォルニア州の顧客対応規制であり、技術革新そのものではなく、法律・運用ルール寄りのニュースです。大企業には15分以内の有人対応、または折り返し予約を義務付けるため、チャットボット導入企業のサポートアーキテクチャやエスカレーション設計、有人オペレーター確保に影響します。一方で、AIモデルや新しい開発基"
+    },
+    "2dd8c57f279d7b4815c3a020bd4c124e": {
+      "score": 29,
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "date": "2026-12-06",
+      "reason": "[Claude API Evaluation] 暗号技術が実際に破られたというニュースではなく、AIをめぐる曖昧な発言や憶測がセキュリティ不安を拡大させている点を論じた記事です。エンジニアにとって情報発信の正確性や暗号技術への誤解を考える意義はありますが、具体的な脆弱性、技術革新、実装変更などは示されておらず、直接的な技術インパクトは限定的です。さらにAI関連の既出トピックと重なるため減点しました"
+    },
+    "ebe3fcb48157ef6c83650bac16fbe6de": {
+      "score": 43,
+      "title": "Anthropic, OpenAI Vow to Speed Up Encryption Shift on Cyber Risk",
+      "date": "2026-12-06",
+      "reason": "[Claude API Evaluation] 量子計算時代に備えたポスト量子暗号への移行は、認証・通信基盤・長期保存データの保護に関わる重要な技術テーマです。AnthropicとOpenAIが2027年上期までという具体的な期限を示して移行を加速する点も、AIサービスの実装・運用に影響します。一方で、記事の中心は暗号標準とサイバーリスク対応であり、既存システムの段階的な更新に近く、直ちに業界の前"
+    },
+    "da01c20f2aff194f2ccc61232bd90e7e": {
+      "score": 40,
+      "title": "Jensen Huang’s Shifting Answers Leave Nvidia’s Export Compliance in Doubt",
+      "date": "2026-12-06",
+      "reason": "[Claude API Evaluation] NvidiaのAIチップ輸出管理と議会証言の矛盾は、半導体サプライチェーンや中国向け販売、今後の輸出規制強化に影響し得るため、業界上の重要性はあります。一方で、技術革新や製品・アーキテクチャの進化ではなく、主題は企業コンプライアンス、規制、証言の信頼性に関するニュースです。エンジニア視点でも直接的な実装上の新規性は限定的なため、規制関連ニュースとして"
+    },
+    "122cf4a300d090272d9733ad15a3c200": {
+      "score": 36,
+      "title": "Made my first game launcher. \nTho it is nothing great and im still learning as im adding stuff to it.\n\nhttps://github.co",
+      "date": "2026-12-06",
+      "reason": "[Claude API Evaluation] Python、PySide6、QMLを用いたPCゲームランチャーの個人開発で、ゲーム起動に加えてハードウェア監視やQA診断を統合している点は、実装例として一定の技術的興味があります。一方で、個人の学習段階にあるプロジェクトであり、独自アーキテクチャや広範な採用実績、業界への影響はまだ限定的です。主要言語やクラウド基盤の進化に関するニュースでもないため"
+    },
+    "077e2aa0459e8bff648626eadd74c65c": {
+      "score": 58,
+      "title": "The bitter lesson for agent memory",
+      "date": "2026-12-06",
+      "reason": "[Claude API Evaluation] AIエージェントのメモリ管理を、開発者が設計した固定的なハーネスではなく、エージェント自身にBash経由で管理させるという実装上の重要な示唆があります。主要モデルを使った11比較で既存ハーネスを上回り、タスク単価も約半分という結果は、エージェント基盤の設計やコスト最適化に直接影響します。一方で、基盤モデル自体のブレークスルーではなく、評価規模や再現性"
+    },
+    "a9bc45aaa89f125c4f0fb881e7932948": {
+      "score": 47,
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "date": "2026-12-06",
+      "reason": "[Claude API Evaluation] 法律事務所の過去の知見をAIで検索・活用し、弁護士の判断を支援するという企業向けナレッジ基盤の事例で、RAGや社内データ活用の観点では一定の技術的価値があります。一方で、記事の中心は法律業務へのAI導入であり、既出キーワードの「AI」と同じ話題に該当するため減点しました。また、法的判断の責任、機密情報管理、誤回答対策など運用上の制約が大きく、業界の前"
+    },
+    "f4af8b5789576c000ce9105b25609bd6": {
+      "score": 18,
+      "title": "Policy",
+      "date": "2026-12-06",
+      "reason": "[Claude API Evaluation] タイトルが「Policy」のみで、技術的な内容や対象領域、具体的な変更点が一切示されていません。一般的なポリシー関連の記事と判断され、AI・クラウド・プログラミング言語などの技術革新への直接的な影響も確認できないため、重要度は最低水準としました。 [Editorial: AI-focused source +6]"
+    },
+    "ff302319302ead9fcf825a84e73cd9eb": {
+      "score": 29,
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "date": "2026-12-06",
+      "reason": "[Claude API Evaluation] GitHub上で脆弱性を非公開報告する仕組みの普及状況や対応時間、アドバイザリーメタデータを分析する内容で、OSSのセキュリティ運用にとって実務的な意義はあります。一方、技術革新そのものではなく、脆弱性報告プロセスや運用ルールに関するニュースのため評価は低めです。また、既出の「open」関連トピックとOSSの扱いが重なるため減点しています。 [Edi"
+    },
+    "1edd108928dc3f849db8fadc4b1ca8bd": {
+      "score": 38,
+      "title": "New GitHub Apps and OAuth apps require expiring user tokens",
+      "date": "2026-12-05",
+      "reason": "[ScoreCache 2026-12-05] [Claude API Evaluation] GitHub AppsとOAuthアプリで有効期限付きユーザートークンが必須になるため、認証フローやトークン更新処理を実装・運用している開発者には影響があります。セキュリティ強化としては重要ですが、対象は新規登録アプリに限られ、既存トークンには影響しないため、業界全体の技術トレンドを変える発表ではありま"
+    },
+    "021097c9f483c571a455fd460b634e05": {
+      "score": 47,
+      "title": "October 20, 2026",
+      "date": "2026-12-06",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2のリリースですが、内容の中心は依存パッケージの更新と、Datacatalog APIの廃止に伴うDataplex APIへの移行に起因するBigQueryパネルの検索不具合修正です。クラウドAPIの変更対応やデータ基盤運用には実務上の重要性がある一方、アーキテクチャを大きく変える新機能や業界の前提"
+    },
+    "5ff922666d0720301cbe89f13922b13e": {
+      "score": 46,
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "date": "2026-12-06",
+      "reason": "[Claude API Evaluation] AI生成音楽に対するYouTubeの収益分配方針は、クリエイター経済や生成コンテンツの検出・真正性管理に関わるため、単なる製品ニュースよりは技術業界への影響があります。一方で、AIモデルや基盤技術の革新ではなく、プラットフォームの収益化ルールと運用方針が中心で、記事単体での具体的な技術的ブレークスルーは限定的です。既出のAI関連トピックと重なるため減"
+    },
+    "4998ccc714488b6e650e1aa5ebb15c01": {
+      "score": 62,
+      "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+      "date": "2026-12-06",
+      "reason": "[Claude API Evaluation] Gemini 4が中国のAI開発者によるモデル蒸留の新たな標的になっているという話は、LLMの競争環境、モデル提供時の安全策、推論APIの悪用対策に関わる重要な動向です。一方で、基盤モデル自体の画期的な技術発表ではなく、報道ベースの動向紹介にとどまります。また、既出キーワードのAI・models・Google・openに関連する同系統の話題であるため"
+    },
+    "8f8d241ad4fd8ff5002efa9043fbe667": {
+      "score": 35,
+      "title": "Ars Live: How to make sure AI benefits society",
+      "date": "2026-12-06",
+      "reason": "[Claude API Evaluation] AI社会実装の倫理・政策を扱う重要な議論ですが、AI Bill of Rightsに関する法規制・ガバナンス寄りの内容で、具体的な技術革新や実装、アーキテクチャの発表ではありません。既出キーワードのAIと近い話題でもあり、明確な新技術の続報ではないため減点しました。 [Editorial: AI-focused source +6; AI/SaaS "
+    },
+    "7655160f1ecc27ec0194c4fe9205f8f3": {
+      "score": 36,
+      "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
+      "date": "2026-12-06",
+      "reason": "[Claude API Evaluation] JWSTによる宇宙初期の「Little Red Dot」観測は科学的な新規性と、銀河形成・超巨大ブラックホールの起源解明につながる可能性がある。一方で、記事時点では正体や技術的・産業的な影響が未確定で、ソフトウェアエンジニアに直接関係するAI、クラウド、アーキテクチャ、プログラミング言語の進展ではないため、中程度にとどめた。既出キーワードとの直接の重"
+    }
+  },
+  "outputs": {
+    "blog_path": "out/2026-12-06/blog.md",
+    "show_notes_path": "out/2026-12-06/show_notes.md",
+    "script_path": "out/2026-12-06/script_2hosts.md",
+    "audio_path": "out/2026-12-06/episode_audio.wav",
+    "video_full_path": null,
+    "note_draft_path": "out/2026-12-06/note_draft.md",
+    "eyecatch_path": null,
+    "chapters_path": "out/2026-12-06/chapters.json"
+  },
+  "cost": {
+    "llm": [
+      {
+        "model": "gpt-5.6-luna",
+        "calls": 33,
+        "input_tokens": 24001,
+        "output_tokens": 10372,
+        "cost_usd": 0.017247
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "calls": 20,
+        "input_tokens": 49682,
+        "output_tokens": 10188,
+        "cost_usd": 0.201244
+      },
+      {
+        "model": "gpt-6-luna",
+        "calls": 6,
+        "input_tokens": 99889,
+        "output_tokens": 2174,
+        "cost_usd": 0.011076
+      }
+    ],
+    "tts": {
+      "chars": 4733,
+      "audio_sec": 708.7,
+      "cost_usd": 0.136654
+    },
+    "openai_tts_details": [],
+    "total_cost_usd": 0.456221
+  }
+}

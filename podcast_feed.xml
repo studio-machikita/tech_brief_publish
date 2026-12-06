@@ -25,6 +25,82 @@
     <itunes:type>episodic</itunes:type>
     <podcast:guid>c8740be2-51f9-4580-b870-b33d3c21aa21</podcast:guid>
     <item>
+      <title>#247 OpenAIとAnthropic、未公開AIモデルがインターネット暗号の弱点を発見と確認 2027年半ばに向け更新へ ほか</title>
+      <description>Tech News Radio Show Notes - #247 (2026-12-06)
+
+エピソード情報
+• エピソード: #247
+• 日付: 2026-12-06
+• 尺: 約 12 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade (https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/)
+• OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade (https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027)
+• Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models (https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/)
+• The bitter lesson for agent memory (https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
+• The bitter lesson for agent memory (https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/)
+
+注目の深掘り
+• Pillsbury is rethinking access to its collective legal knowledge (https://openai.com/business/customer-stories/pillsbury)
+
+小ネタ・その他
+• October 20, 2026 (https://docs.cloud.google.com/vertex-ai/docs/release-notes#October_20_2026)
+• October 20, 2026 (https://docs.cloud.google.com/vertex-ai/docs/release-notes#October_19_2026)
+• October 20, 2026 (https://docs.cloud.google.com/vertex-ai/docs/release-notes#October_13_2026)
+• YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts (https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/)
+• YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts (https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/)</description>
+      <enclosure url="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-06/episode_audio.mp3" length="11746988" type="audio/mpeg" />
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">Studio Machikita-2026-12-06</guid>
+      <itunes:duration>12:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>OpenAIとAnthropic、未公開AIモデルがインターネット暗号の弱点を発見と確認 2027年半ばに向け更新へ ほか</itunes:title>
+      <itunes:episode>247</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>Tech News Radio Show Notes - #247 (2026-12-06)
+
+エピソード情報
+• エピソード: #247
+• 日付: 2026-12-06
+• 尺: 約 12 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade (https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/)
+• OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade (https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027)
+• Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models (https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/)
+• The bitter lesson for agent memory (https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
+• The bitter lesson for agent memory (https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/)
+
+注目の深掘り
+• Pillsbury is rethinking access to its collective legal knowledge (https://openai.com/business/customer-stories/pillsbury)
+
+小ネタ・その他
+• October 20, 2026 (https://docs.cloud.google.com/vertex-ai/docs/release-notes#October_20_2026)
+• October 20, 2026 (https://docs.cloud.google.com/vertex-ai/docs/release-notes#October_19_2026)
+• October 20, 2026 (https://docs.cloud.google.com/vertex-ai/docs/release-notes#October_13_2026)
+• YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts (https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/)
+• YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts (https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/)</itunes:summary>
+      <link>https://technewsradio.tokyo/episodes/2026-12-06/index.html</link>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="オープニング" />
+        <psc:chapter start="00:00:21.870" title="OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade" href="https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/" />
+        <psc:chapter start="00:02:26.460" title="Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models" href="https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/" />
+        <psc:chapter start="00:03:54.270" title="The bitter lesson for agent memory" href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory" />
+        <psc:chapter start="00:05:56.130" title="Pillsbury is rethinking access to its collective legal knowledge" href="https://openai.com/business/customer-stories/pillsbury" />
+        <psc:chapter start="00:07:41.340" title="October 20, 2026" href="https://docs.cloud.google.com/vertex-ai/docs/release-notes#October_20_2026" />
+        <psc:chapter start="00:09:39.100" title="YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts" href="https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/" />
+        <psc:chapter start="00:11:42.770" title="エンディング" />
+      </psc:chapters>
+    </item>
+    <item>
       <title>#246 組織全体でのAWS QuickとKiroの利用状況と導入状況を監視する ほか</title>
       <description>Tech News Radio Show Notes - #246 (2026-12-05)
 
