@@ -1,0 +1,379 @@
+{
+  "date": "2026-12-07",
+  "episode_date_local": "2026-12-07",
+  "content_snapshot_date": "2026-12-07",
+  "show_length_sec": 703,
+  "audio_size": 11253932,
+  "generated_at": "2026-12-07T01:57:01.600727+00:00",
+  "is_mock": false,
+  "picks": [
+    {
+      "item_id": "item-ccca1cd5",
+      "title": "How we measure alignment",
+      "title_ja": "アライメントをどう測定するか",
+      "one_liner": "AIの整合性を3つの手法で測る",
+      "fingerprint": "ccca1cd5074d798ba1a05b9f5f410ecf",
+      "score": 75,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "item_id": "item-eb1fb88b",
+      "title": "November 09, 2026",
+      "title_ja": "Colab EnterpriseでPython 3.13が利用可能に",
+      "one_liner": "Colab EnterpriseでPython 3.13が利用可能に",
+      "fingerprint": "eb1fb88be7384cae501566f4904c8902",
+      "score": 61,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Vertex AI Release Notes",
+        "Vertex AI Release Notes",
+        "Vertex AI Release Notes"
+      ]
+    },
+    {
+      "item_id": "item-9b585190",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "title_ja": "バイブコーディングのスタートアップAnything、評価額1億ドル到達から1年でAIアプリビルダーを閉鎖",
+      "one_liner": "AI開発のAnything、サービス終了",
+      "fingerprint": "9b58519073506e8726994eb0a321b46f",
+      "score": 60,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "item_id": "item-1a9c966b",
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      "title_ja": "Amazon SageMaker AIでのLLMファインチューニングにおけるEU AI法の要件への対応",
+      "one_liner": "LLM微調整のFLOPsを測り、EU AI Actに備える",
+      "fingerprint": "1a9c966b858f8efa6cad5fba41fca9e7",
+      "score": 47,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "AWS Machine Learning"
+      ]
+    },
+    {
+      "item_id": "item-49fb42d1",
+      "title": "Less news coverage pushed Claude users to seek more voting guidance",
+      "title_ja": "報道が減り、Claudeユーザーが投票に関するガイダンスをより多く求めるように",
+      "one_liner": "選挙当日、Claudeで政治の話題が約1割に",
+      "fingerprint": "49fb42d1b0375ae5d74241d7b7230516",
+      "score": 47,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder"
+      ]
+    },
+    {
+      "item_id": "item-3661e1b9",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "title_ja": "エージェントを増やして死角を減らす:GitHub Copilotコードレビューの舞台裏",
+      "one_liner": "複数のAIレビュアーで見落としを減らす",
+      "fingerprint": "3661e1b9b7bc1a1dc87a4a4f60d3379b",
+      "score": 46,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "GitHub AI and ML"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item_id": "item-cbfd9dec",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent"
+    },
+    {
+      "item_id": "item-8f8d241a",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Ars Live: How to make sure AI benefits society"
+    },
+    {
+      "item_id": "item-0b256db9",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
+    },
+    {
+      "item_id": "item-bc270bfb",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop"
+    },
+    {
+      "item_id": "item-1aad2a46",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley"
+    },
+    {
+      "item_id": "item-76801f0b",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "LG Energy Halts Global Production After Cyberattack; Shares Drop"
+    },
+    {
+      "item_id": "item-de72135d",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 12, 2026"
+    },
+    {
+      "item_id": "item-483e49e4",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "My Claude Code bot reviews my site analytics every month. Its first finding: most of the traffic was me."
+    },
+    {
+      "item_id": "item-6273264b",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Billing contact email verification is now available"
+    },
+    {
+      "item_id": "item-1edd1089",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "New GitHub Apps and OAuth apps require expiring user tokens"
+    },
+    {
+      "item_id": "item-ab7a34b6",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "A Wave of Data Leaks in Japan Comes From a Single Marketing Tool - Unseen Japan"
+    },
+    {
+      "item_id": "item-ff302319",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub"
+    },
+    {
+      "item_id": "item-121fd9ad",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "“ARR” stands for “Fraud”"
+    },
+    {
+      "item_id": "item-1854613c",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Sen. Warren Says Nvidia CEO ‘Demonstrably Lied’ to Congress, Seeks Criminal Referral"
+    },
+    {
+      "item_id": "item-f4af8b57",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Policy"
+    },
+    {
+      "item_id": "item-1a6d52a8",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing"
+    },
+    {
+      "item_id": "item-cc8cf716",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Preparing for the 2026 US midterms"
+    },
+    {
+      "item_id": "item-b815d6ec",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated"
+    }
+  ],
+  "score_cache": {
+    "121fd9ad4c83011476fc281f40585957": {
+      "score": 27,
+      "title": "“ARR” stands for “Fraud”",
+      "date": "2026-12-07",
+      "reason": "[Claude API Evaluation] ARR（年間経常収益）を「詐欺」と表現する内容は、スタートアップの事業指標や投資評価の信頼性に関する批判・論考と考えられます。エンジニアリングの新技術やアーキテクチャの進展ではなく、経営・財務指標の解釈に関する話題であり、タイトルだけでは具体的な技術的影響や新規性も確認できないため、重要度は低めです。"
+    },
+    "0b256db9720887b25af0d4d3c0d3d7b7": {
+      "score": 39,
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "date": "2026-12-07",
+      "reason": "[Claude API Evaluation] オンラインで利用される暗号方式の弱点と、NISTの耐量子暗号標準への移行をOpenAIとAnthropicが共同で支持する点は、長期的には広範なインフラに影響する重要な話題です。ただし、内容は新しい暗号アルゴリズムや実装の発表ではなく、既存標準への移行促進とリスク指摘が中心で、セキュリティ・運用寄りのニュースです。また、既出キーワードであるAI、Op"
+    },
+    "cc8cf71637ccdc9a8eb46de5c2ff71c5": {
+      "score": 12,
+      "title": "Preparing for the 2026 US midterms",
+      "date": "2026-12-07",
+      "reason": "[Claude API Evaluation] 米国中間選挙に向けた一般的な政治動向であり、ソフトウェア技術、AI、クラウド、プログラミング言語、スタートアップなどへの直接的な技術的インパクトが確認できません。スニペットもなく具体的な政策や産業への影響が不明で、エンジニア視点での新規性・実装上の価値は極めて限定的です。 [Editorial: AI-focused source +6]"
+    },
+    "1a9c966b858f8efa6cad5fba41fca9e7": {
+      "score": 47,
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      "date": "2026-12-07",
+      "reason": "[Claude API Evaluation] LLMのファインチューニング時にFLOPsを計測し、Amazon SageMaker AI上でEU AI Act対応状況と監査向け文書を自動化できる点は、実務的な価値があります。特に設定フラグだけでコンプライアンス状態を判定できる点は、MLOpsやガバナンスの運用負荷を下げます。一方で、中心テーマは規制対応と監査であり、基盤技術やモデル能力そのものの"
+    },
+    "3661e1b9b7bc1a1dc87a4a4f60d3379b": {
+      "score": 46,
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "date": "2026-12-07",
+      "reason": "[Claude API Evaluation] GitHub Copilotのコードレビューに複数の独立したAIレビュアーを組み合わせ、バグ検出率とノイズ削減を両立する設計は、開発者向けAIエージェントの実装面で具体性があり、実務への影響も大きい。一方で、AIおよびCopilot系の話題は既出キーワードと重なり、業界の前提を変える新発明というより既存のAIコード支援を高度化する続報に近いため減点し"
+    },
+    "6273264b73ea25219746adb23bc86c3e": {
+      "score": 33,
+      "title": "Billing contact email verification is now available",
+      "date": "2026-12-07",
+      "reason": "[Claude API Evaluation] GitHubの組織・エンタープライズ向けに請求連絡先メールの本人確認を追加する運用・セキュリティガードレールです。請求先の不正変更や管理上のミスを抑制できる実務的な改善ですが、アーキテクチャや開発者向け技術基盤を大きく変えるものではなく、対象も請求管理に限定されます。セキュリティおよびアカウント運用ルールに関するニュースのため、評価基準上は低めです。"
+    },
+    "de72135dbd0ca14b4a7e3fe7ab15d0e7": {
+      "score": 34,
+      "title": "October 12, 2026",
+      "date": "2026-12-07",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2の更新ですが、内容は依存パッケージの更新と、pyOpenSSLとcryptographyのバージョン不整合によるgcloud・gsutilの起動障害の修正に限定されています。クラウド開発環境の安定性には寄与するものの、新機能やアーキテクチャ上の進展ではなく、既存ツールの運用保守・互換性問題への対応"
+    },
+    "9b58519073506e8726994eb0a321b46f": {
+      "score": 60,
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "date": "2026-12-07",
+      "reason": "[Claude API Evaluation] AIを活用したアプリ開発スタートアップが、評価額1億ドル到達からわずか1年でサービス終了し、顧客にReplitへの移行を促している点は、生成AI開発ツール市場の競争激化と事業継続性を示す重要な事例です。エンジニアにとっては、AIアプリビルダーの差別化、プラットフォーム依存、顧客移行リスクを考える材料になります。一方で、新技術やアーキテクチャの発表では"
+    },
+    "1aad2a46d02108c99118e749f7a2508d": {
+      "score": 35,
+      "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+      "date": "2026-12-07",
+      "reason": "[Claude API Evaluation] AIに関する記事ではあるものの、新しいモデルや技術、製品、アーキテクチャの発表ではなく、過去の予測が外れた背景を検証する論考です。AI業界の予測を評価するうえで示唆はありますが、エンジニアリングへの直接的な影響や具体的な技術革新は限定的です。また、直近に取り上げ済みの「AI」と同じ領域・論点に該当するため、重複分を減点しています。 [Editoria"
+    },
+    "cbfd9dec213c76cf432a4fcaaa0e5367": {
+      "score": 41,
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "date": "2026-12-05",
+      "reason": "[ScoreCache 2026-12-05] [ScoreCache 2026-12-05] [Claude API Evaluation] カリフォルニア州の顧客対応規制であり、技術革新そのものではなく、法律・運用ルール寄りのニュースです。大企業には15分以内の有人対応、または折り返し予約を義務付けるため、チャットボット導入企業のサポートアーキテクチャやエスカレーション設計、有人オペレーター確"
+    },
+    "bc270bfb7386ecf7586528545aa86d49": {
+      "score": 37,
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "date": "2026-12-07",
+      "reason": "[Claude API Evaluation] AI生成音楽を約2,900万曲削除し、今後のアップロードも禁止するという具体的かつ大規模なプラットフォーム運用変更で、音楽配信サービスやクリエイターエコシステムへの影響は大きい。一方、技術革新というよりAIコンテンツの品質管理・掲載ポリシーに関するニュースであり、エンジニアリング上の新アーキテクチャや製品技術の発表ではない。既出のAI関連トピックと近"
+    },
+    "76801f0b821b9b9643440a034caa6c9d": {
+      "score": 35,
+      "title": "LG Energy Halts Global Production After Cyberattack; Shares Drop",
+      "date": "2026-12-07",
+      "reason": "[Claude API Evaluation] サイバー攻撃によって大手バッテリーメーカーの世界各地の生産が停止した点は、製造業のサプライチェーンやOT（制御系）セキュリティへの影響が大きく、企業運用上は重要な事案です。一方で、新しい技術革新やアーキテクチャの発表ではなく、攻撃手法や被害範囲などの具体情報も不足しています。セキュリティインシデントとしては注目度が高いものの、評価基準上は低評価帯に位"
+    },
+    "1854613c210c21e8ae783f5fb7f93994": {
+      "score": 18,
+      "title": "Sen. Warren Says Nvidia CEO ‘Demonstrably Lied’ to Congress, Seeks Criminal Referral",
+      "date": "2026-12-07",
+      "reason": "[Claude API Evaluation] NVIDIA CEOの議会証言をめぐる偽証調査・司法省への刑事付託は、半導体業界や企業ガバナンス上の注目度はあるものの、AI技術、ソフトウェア、アーキテクチャ自体の進展ではありません。法的・規制関連のニュースであり、エンジニアリングへの直接的な影響も限定的です。さらに、既出キーワードの「says」「legal」に関連する同系統の話題として減点しました"
+    },
+    "483e49e4d8593731c117f1e8ec205dac": {
+      "score": 34,
+      "title": "My Claude Code bot reviews my site analytics every month. Its first finding: most of the traffic was me.",
+      "date": "2026-12-07",
+      "reason": "[Claude API Evaluation] Claude Codeを定期実行し、Google AnalyticsやSearch Consoleを分析して改善提案まで行う個人向けの実践例で、AIエージェントの運用設計としては具体性があります。特に「数値を推測しない」「自分のアクセスを除外する」「変更は人間が承認する」といったプロンプト設計は、信頼性や人間の監督を考えるうえで参考になります。一方で"
+    },
+    "ab7a34b6dfd83cf0bc7e75cf13c11f45": {
+      "score": 30,
+      "title": "A Wave of Data Leaks in Japan Comes From a Single Marketing Tool - Unseen Japan",
+      "date": "2026-12-07",
+      "reason": "[Claude API Evaluation] 単一のマーケティングツールが日本国内の複数のデータ漏えいに関与していたという点で、SaaS連携、アクセス制御、委託先管理のリスクを示す重要なセキュリティ事例です。一方で、技術革新やアーキテクチャの進展ではなく、既存システムの運用・監査上の問題が中心であり、エンジニアリング業界の前提を変えるニュースではありません。"
+    },
+    "ccca1cd5074d798ba1a05b9f5f410ecf": {
+      "score": 75,
+      "title": "How we measure alignment",
+      "date": "2026-12-07",
+      "reason": "[Claude API Evaluation] AIシステムのアラインメントを静的評価、訓練・デプロイ時のモニタリング、敵対的監査という複数の手法で測定する内容で、実運用に直結する重要な技術テーマです。評価手法の限界まで整理している点は、AI安全性や品質保証の設計に有用です。一方で、画期的な新モデルや業界の前提を変える具体的な技術発表ではなく、既存手法の体系化・解説に近いため、最高評価帯には届かな"
+    },
+    "f4af8b5789576c000ce9105b25609bd6": {
+      "score": 18,
+      "title": "Policy",
+      "date": "2026-12-06",
+      "reason": "[ScoreCache 2026-12-06] [Claude API Evaluation] タイトルが「Policy」のみで、技術的な内容や対象領域、具体的な変更点が一切示されていません。一般的なポリシー関連の記事と判断され、AI・クラウド・プログラミング言語などの技術革新への直接的な影響も確認できないため、重要度は最低水準としました。 [Editorial: AI-focused sourc"
+    },
+    "ff302319302ead9fcf825a84e73cd9eb": {
+      "score": 29,
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "date": "2026-12-06",
+      "reason": "[ScoreCache 2026-12-06] [Claude API Evaluation] GitHub上で脆弱性を非公開報告する仕組みの普及状況や対応時間、アドバイザリーメタデータを分析する内容で、OSSのセキュリティ運用にとって実務的な意義はあります。一方、技術革新そのものではなく、脆弱性報告プロセスや運用ルールに関するニュースのため評価は低めです。また、既出の「open」関連トピックとO"
+    },
+    "1edd108928dc3f849db8fadc4b1ca8bd": {
+      "score": 33,
+      "title": "New GitHub Apps and OAuth apps require expiring user tokens",
+      "date": "2026-12-07",
+      "reason": "[Claude API Evaluation] GitHub AppsとOAuth Appsで新規発行されるユーザートークンが期限付きに限定されるため、認証フロー、トークン更新処理、CI/CDや長期稼働サービスの運用に影響する実務的な変更です。一方で、技術革新というよりセキュリティ強化とOSS・開発者向け運用ルールの変更に該当するため、評価は低めです。また、既出キーワードの「access」と関連す"
+    },
+    "eb1fb88be7384cae501566f4904c8902": {
+      "score": 61,
+      "title": "November 09, 2026",
+      "date": "2026-12-07",
+      "reason": "[Claude API Evaluation] Colab EnterpriseでPython 3.13を利用可能になったことで、最新のPythonランタイムを使ったデータ分析・機械学習・業務ワークロードをマネージド環境で実行できるようになります。主要プログラミング言語の新バージョン対応であり、標準ランタイムにも反映される点は実務上有用です。一方、Python 3.13自体の新機能発表ではなく、既"
+    },
+    "1a6d52a855b1a2fb2f2f9cf9f0afcd23": {
+      "score": 13,
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "date": "2026-12-07",
+      "reason": "[Claude API Evaluation] SNLによるJensen Huang氏の上院公聴会の風刺であり、技術的な新発表や実装、業界構造を変える進展は含まれていません。NVIDIAやAI半導体の話題に関連するものの、内容の中心はエンターテインメントと政治的出来事への評論で、エンジニアにとっての実務的な情報価値は限定的です。"
+    },
+    "49fb42d1b0375ae5d74241d7b7230516": {
+      "score": 47,
+      "title": "Less news coverage pushed Claude users to seek more voting guidance",
+      "date": "2026-12-07",
+      "reason": "[Claude API Evaluation] Claude利用者の政治情報ニーズと、報道量が少ない選挙案件ほどAIに投票判断を求める傾向を示す点は、AIの社会的利用や回答品質・安全設計を考えるうえで一定の意義があります。ただし、新しいモデル、アーキテクチャ、製品機能、技術的ブレークスルーではなく、主に利用動向の分析記事です。AnthropicやAI関連の既出テーマにも近いため、明確な新展開として"
+    },
+    "8f8d241ad4fd8ff5002efa9043fbe667": {
+      "score": 41,
+      "title": "Ars Live: How to make sure AI benefits society",
+      "date": "2026-12-07",
+      "reason": "[Claude API Evaluation] AIと社会的利益をテーマにした講演で、AIガバナンスやAI Bill of Rightsに関する知見は重要ですが、具体的な技術革新、製品発表、アーキテクチャ変更は含まれていません。法・政策寄りの内容であり、既出キーワードのAIや関連する規制論点とも重なるため、エンジニアにとっての直接的な技術インパクトは限定的です。 [Editorial: AI-fo"
+    },
+    "b815d6ec8a806ad68473d8a6aae95f51": {
+      "score": 6,
+      "title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
+      "date": "2026-12-07",
+      "reason": "[Claude API Evaluation] 一般消費者向けの暖房器具を比較・検証する記事であり、AI、クラウド、ソフトウェア、先端技術などのエンジニアリング上の革新性はほぼありません。技術記事としての影響範囲や新規性も限定的で、最低評価帯に該当します。"
+    }
+  },
+  "outputs": {
+    "blog_path": "out/2026-12-07/blog.md",
+    "show_notes_path": "out/2026-12-07/show_notes.md",
+    "script_path": "out/2026-12-07/script_2hosts.md",
+    "audio_path": "out/2026-12-07/episode_audio.wav",
+    "video_full_path": null,
+    "note_draft_path": "out/2026-12-07/note_draft.md",
+    "eyecatch_path": null,
+    "chapters_path": "out/2026-12-07/chapters.json"
+  },
+  "cost": {
+    "llm": [
+      {
+        "model": "gpt-5.6-luna",
+        "calls": 33,
+        "input_tokens": 23358,
+        "output_tokens": 9743,
+        "cost_usd": 0.016363
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "calls": 20,
+        "input_tokens": 49424,
+        "output_tokens": 9740,
+        "cost_usd": 0.196248
+      },
+      {
+        "model": "gpt-6-luna",
+        "calls": 6,
+        "input_tokens": 99688,
+        "output_tokens": 1635,
+        "cost_usd": 0.010786
+      }
+    ],
+    "tts": {
+      "chars": 4573,
+      "audio_sec": 678.6,
+      "cost_usd": 0.130863
+    },
+    "openai_tts_details": [],
+    "total_cost_usd": 0.46426
+  }
+}

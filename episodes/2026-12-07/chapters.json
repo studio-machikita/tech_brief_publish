@@ -1,0 +1,42 @@
+[
+  {
+    "start_sec": 0.0,
+    "title": "オープニング",
+    "url": null
+  },
+  {
+    "start_sec": 21.93,
+    "title": "How we measure alignment",
+    "url": "https://openai.com/index/how-we-measure-alignment"
+  },
+  {
+    "start_sec": 128.81,
+    "title": "November 09, 2026",
+    "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes#November_09_2026"
+  },
+  {
+    "start_sec": 236.91,
+    "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+    "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+  },
+  {
+    "start_sec": 345.35,
+    "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+    "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/"
+  },
+  {
+    "start_sec": 475.66,
+    "title": "Less news coverage pushed Claude users to seek more voting guidance",
+    "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/"
+  },
+  {
+    "start_sec": 587.38,
+    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+  },
+  {
+    "start_sec": 671.83,
+    "title": "エンディング",
+    "url": null
+  }
+]
