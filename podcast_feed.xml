@@ -25,37 +25,37 @@
     <itunes:type>episodic</itunes:type>
     <podcast:guid>c8740be2-51f9-4580-b870-b33d3c21aa21</podcast:guid>
     <item>
-      <title>#248 アライメントをどう測定するか／Colab EnterpriseでPython 3.13が利用可能に ほか</title>
+      <title>#248 Colab EnterpriseがPython 3.13に対応 ほか</title>
       <description>Tech News Radio Show Notes - #248 (2026-12-07)
 
 エピソード情報
 • エピソード: #248
 • 日付: 2026-12-07
-• 尺: 約 11 分
+• 尺: 約 12 分
 
 免責事項
 当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
 
 出典リンク一覧
 本日のトップニュース
-• How we measure alignment (https://openai.com/index/how-we-measure-alignment)
 • November 09, 2026 (https://docs.cloud.google.com/vertex-ai/docs/release-notes#November_09_2026)
 • November 09, 2026 (https://docs.cloud.google.com/vertex-ai/docs/release-notes#November_02_2026)
 • November 09, 2026 (https://docs.cloud.google.com/vertex-ai/docs/release-notes#November_01_2026)
-• Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation (https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/)
+• Quality 85 in sips is quality 95 in Pillow (https://dev.to/wisly/quality-85-in-sips-is-quality-95-in-pillow-3mo9)
+• Anonymous Lean proof of resolution of singularities (https://www.math.ias.edu/~bhatt/resolutions/index.html)
 
 注目の深掘り
 • Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI (https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/)
 
 小ネタ・その他
-• Less news coverage pushed Claude users to seek more voting guidance (https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/)
+• How we measure alignment (https://openai.com/index/how-we-measure-alignment)
 • More agents, fewer blind spots: Inside GitHub Copilot code review (https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/)</description>
-      <enclosure url="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-07/episode_audio.mp3" length="11253932" type="audio/mpeg" />
+      <enclosure url="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-07/episode_audio.mp3" length="12097964" type="audio/mpeg" />
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">Studio Machikita-2026-12-07</guid>
-      <itunes:duration>11:43</itunes:duration>
+      <itunes:duration>12:36</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
-      <itunes:title>アライメントをどう測定するか／Colab EnterpriseでPython 3.13が利用可能に ほか</itunes:title>
+      <itunes:title>Colab EnterpriseがPython 3.13に対応 ほか</itunes:title>
       <itunes:episode>248</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:summary>Tech News Radio Show Notes - #248 (2026-12-07)
@@ -63,35 +63,35 @@
 エピソード情報
 • エピソード: #248
 • 日付: 2026-12-07
-• 尺: 約 11 分
+• 尺: 約 12 分
 
 免責事項
 当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
 
 出典リンク一覧
 本日のトップニュース
-• How we measure alignment (https://openai.com/index/how-we-measure-alignment)
 • November 09, 2026 (https://docs.cloud.google.com/vertex-ai/docs/release-notes#November_09_2026)
 • November 09, 2026 (https://docs.cloud.google.com/vertex-ai/docs/release-notes#November_02_2026)
 • November 09, 2026 (https://docs.cloud.google.com/vertex-ai/docs/release-notes#November_01_2026)
-• Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation (https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/)
+• Quality 85 in sips is quality 95 in Pillow (https://dev.to/wisly/quality-85-in-sips-is-quality-95-in-pillow-3mo9)
+• Anonymous Lean proof of resolution of singularities (https://www.math.ias.edu/~bhatt/resolutions/index.html)
 
 注目の深掘り
 • Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI (https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/)
 
 小ネタ・その他
-• Less news coverage pushed Claude users to seek more voting guidance (https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/)
+• How we measure alignment (https://openai.com/index/how-we-measure-alignment)
 • More agents, fewer blind spots: Inside GitHub Copilot code review (https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/)</itunes:summary>
       <link>https://technewsradio.tokyo/episodes/2026-12-07/index.html</link>
       <psc:chapters version="1.2">
         <psc:chapter start="00:00:00.000" title="オープニング" />
-        <psc:chapter start="00:00:21.930" title="How we measure alignment" href="https://openai.com/index/how-we-measure-alignment" />
-        <psc:chapter start="00:02:08.810" title="November 09, 2026" href="https://docs.cloud.google.com/vertex-ai/docs/release-notes#November_09_2026" />
-        <psc:chapter start="00:03:56.910" title="Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation" href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/" />
-        <psc:chapter start="00:05:45.350" title="Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI" href="https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/" />
-        <psc:chapter start="00:07:55.660" title="Less news coverage pushed Claude users to seek more voting guidance" href="https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/" />
-        <psc:chapter start="00:09:47.380" title="More agents, fewer blind spots: Inside GitHub Copilot code review" href="https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/" />
-        <psc:chapter start="00:11:11.830" title="エンディング" />
+        <psc:chapter start="00:00:23.120" title="November 09, 2026" href="https://docs.cloud.google.com/vertex-ai/docs/release-notes#November_09_2026" />
+        <psc:chapter start="00:02:03.520" title="Quality 85 in sips is quality 95 in Pillow" href="https://dev.to/wisly/quality-85-in-sips-is-quality-95-in-pillow-3mo9" />
+        <psc:chapter start="00:03:58.680" title="Anonymous Lean proof of resolution of singularities" href="https://www.math.ias.edu/~bhatt/resolutions/index.html" />
+        <psc:chapter start="00:06:36.900" title="Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI" href="https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/" />
+        <psc:chapter start="00:08:44.540" title="How we measure alignment" href="https://openai.com/index/how-we-measure-alignment" />
+        <psc:chapter start="00:10:33.060" title="More agents, fewer blind spots: Inside GitHub Copilot code review" href="https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/" />
+        <psc:chapter start="00:12:05.180" title="エンディング" />
       </psc:chapters>
     </item>
     <item>
