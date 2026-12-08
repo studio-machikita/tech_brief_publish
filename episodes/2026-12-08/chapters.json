@@ -1,0 +1,42 @@
+[
+  {
+    "start_sec": 0.0,
+    "title": "オープニング",
+    "url": null
+  },
+  {
+    "start_sec": 21.54,
+    "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/"
+  },
+  {
+    "start_sec": 134.22,
+    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+  },
+  {
+    "start_sec": 268.97,
+    "title": "Instinct and DoorDash team up for agent-led deliveries",
+    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+  },
+  {
+    "start_sec": 353.23,
+    "title": "Inspection Perception and AI — Ch.03: Thermal Inspection [EN]",
+    "url": "https://dev.to/richard_minsoogo/inspection-perception-and-ai-ch03-thermal-inspection-en-313i"
+  },
+  {
+    "start_sec": 511.11,
+    "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+    "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/"
+  },
+  {
+    "start_sec": 648.45,
+    "title": "Sans AI font turns scraped web text into gibberish for AI bots",
+    "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/"
+  },
+  {
+    "start_sec": 748.95,
+    "title": "エンディング",
+    "url": null
+  }
+]

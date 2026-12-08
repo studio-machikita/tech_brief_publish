@@ -1,0 +1,379 @@
+{
+  "date": "2026-12-08",
+  "episode_date_local": "2026-12-08",
+  "content_snapshot_date": "2026-12-08",
+  "show_length_sec": 779,
+  "audio_size": 12478124,
+  "generated_at": "2026-12-08T06:51:57.281934+00:00",
+  "is_mock": false,
+  "picks": [
+    {
+      "item_id": "item-b5e73f3b",
+      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "title_ja": "SageMaker Studioで、SageMaker HyperPod EKSのトレーニング、モデルデプロイ、オブザーバビリティ機能を提供開始",
+      "one_liner": "HyperPodの学習・配備・監視がStudioで完結",
+      "fingerprint": "b5e73f3b7487707365ac9f295138f417",
+      "score": 75,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "AWS Machine Learning"
+      ]
+    },
+    {
+      "item_id": "item-874bb17e",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "title_ja": "Copilot Fusion、コーディングエージェントで首位、コストは3分の1",
+      "one_liner": "Copilot Fusionがコーディングエージェント首位に",
+      "fingerprint": "874bb17eae3d91983e3c3cd718856fc3",
+      "score": 66,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "GitHub AI and ML"
+      ]
+    },
+    {
+      "item_id": "item-25342cc1",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "title_ja": "InstinctとDoorDashが提携、エージェント主導の配達サービスを展開へ",
+      "one_liner": "InstinctとDoorDashが提携、AIが料理を注文",
+      "fingerprint": "25342cc1d33f47d48e9a78a79330d4a5",
+      "score": 54,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "item_id": "item-acb5c919",
+      "title": "Inspection Perception and AI — Ch.03: Thermal Inspection [EN]",
+      "title_ja": "検査知覚とAI 第3章:熱画像検査【英語版】",
+      "one_liner": "四足歩行ロボットによる熱画像検査を体系化",
+      "fingerprint": "acb5c919d246e2389345385e13f0f851",
+      "score": 52,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Dev.to"
+      ]
+    },
+    {
+      "item_id": "item-e48c6933",
+      "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+      "title_ja": "Amazon Bedrock AgentCoreとAmazon ElastiCacheによる多層キャッシュを活用した、高性能なドキュメント・画像検索",
+      "one_liner": "文書は1回だけ処理し、再質問はキャッシュで即答",
+      "fingerprint": "e48c693357610cc6b586ca2898c024be",
+      "score": 49,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "AWS Machine Learning"
+      ]
+    },
+    {
+      "item_id": "item-03c4bcbc",
+      "title": "Sans AI font turns scraped web text into gibberish for AI bots",
+      "title_ja": "AI対策フォント「Sans AI」、スクレイピングされたウェブ文章をAIボットには意味不明な文字列に変換",
+      "one_liner": "AIには文字化けに見えるフォントが登場",
+      "fingerprint": "03c4bcbc3b16bb8d11482aa0ce6e6a08",
+      "score": 48,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item_id": "item-360e168f",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Neural Deformable Optimizer (NeDO)"
+    },
+    {
+      "item_id": "item-a7fe7915",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 11, 2026"
+    },
+    {
+      "item_id": "item-3b268bb4",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious"
+    },
+    {
+      "item_id": "item-4395fd8a",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot"
+    },
+    {
+      "item_id": "item-13f03d5a",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up"
+    },
+    {
+      "item_id": "item-8f8d241a",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Ars Live: How to make sure AI benefits society"
+    },
+    {
+      "item_id": "item-a83519dc",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 19, 2026"
+    },
+    {
+      "item_id": "item-e74f3f93",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver"
+    },
+    {
+      "item_id": "item-f8fb1604",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Huang Says Trump Asked for 50% of Nvidia China Chip Sales"
+    },
+    {
+      "item_id": "item-0b256db9",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
+    },
+    {
+      "item_id": "item-6273264b",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Billing contact email verification is now available"
+    },
+    {
+      "item_id": "item-2dab7d10",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Exclusive: Allstate CEO says widespread tech outage was ‘necessary’ and ‘intentional’"
+    },
+    {
+      "item_id": "item-1edd1089",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "New GitHub Apps and OAuth apps require expiring user tokens"
+    },
+    {
+      "item_id": "item-cc8cf716",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Preparing for the 2026 US midterms"
+    },
+    {
+      "item_id": "item-f4af8b57",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Policy"
+    },
+    {
+      "item_id": "item-98dbab9e",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "India’s Blue-Chip Comeback May Gather Pace After RBI Rate Hike"
+    },
+    {
+      "item_id": "item-d3b04606",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "NordVPN Coupons: 75% Off + 3 Months Free"
+    },
+    {
+      "item_id": "item-49b39190",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "50% Off DoorDash Promo Code | December 2026"
+    }
+  ],
+  "score_cache": {
+    "360e168f380547aa283f1658c3a99357": {
+      "score": 43,
+      "title": "Neural Deformable Optimizer (NeDO)",
+      "date": "2026-12-08",
+      "reason": "[Claude API Evaluation] Neural Deformable Optimizer（NeDO）は、ニューラルネットワークや最適化手法に関わる先端的な研究テーマと考えられ、技術的な新規性はあります。一方で、記事本文や具体的な成果、既存手法との差分、実用化状況が示されておらず、影響範囲や業界を変える規模かは判断できません。AI関連の既出テーマと近い可能性もあるため、現時点では中上位"
+    },
+    "0b256db9720887b25af0d4d3c0d3d7b7": {
+      "score": 35,
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "date": "2026-12-08",
+      "reason": "[Claude API Evaluation] 暗号技術の弱点とNISTのポスト量子暗号標準への移行促進は、長期的にはクラウドや通信基盤に影響する重要なテーマです。一方で、記事の中心はセキュリティ上の懸念と標準採用の提言であり、直ちに新しい実装や技術革新を示す内容ではありません。さらに、直近に取り上げ済みの「encryption」と同じ暗号・アクセス保護の文脈に近いため減点しました。 [Edito"
+    },
+    "cc8cf71637ccdc9a8eb46de5c2ff71c5": {
+      "score": 22,
+      "title": "Preparing for the 2026 US midterms",
+      "date": "2026-12-08",
+      "reason": "[Claude API Evaluation] 米国中間選挙への備えを扱う政治ニュースであり、AI・クラウド・プログラミング言語・セキュリティなどソフトウェア技術への直接的な影響や具体的な技術発表がありません。エンジニア視点での新規性・実装上の重要度は低く、一般的な政治動向としての情報価値にとどまるため、低いスコアとしました。 [Editorial: AI-focused source +6]"
+    },
+    "b5e73f3b7487707365ac9f295138f417": {
+      "score": 75,
+      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "date": "2026-12-08",
+      "reason": "[Claude API Evaluation] SageMaker HyperPodとEKSの運用をSageMaker Studioに統合し、PyTorchやRayの学習ジョブ投入、モデルデプロイ、メトリクス・ログによる可観測性を単一画面で完結できる点は、ML基盤の開発者体験と運用効率を大きく改善します。Kubernetesマニフェストやkubectlを不要にすることで、データサイエンティストとプ"
+    },
+    "874bb17eae3d91983e3c3cd718856fc3": {
+      "score": 66,
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "date": "2026-12-08",
+      "reason": "[Claude API Evaluation] GitHub Copilot Fusionがタスクごとにモデル、ワークフロー、推論量を動的に選択し、コーディングエージェントのベンチマークで首位かつ約3分の1のコストを実現した点は、開発者向けAIの実用性と運用効率に直結する重要な技術発表です。特に単一モデルの性能競争ではなく、エージェント制御とコスト最適化に踏み込んでいる点を評価できます。一方で、A"
+    },
+    "6273264b73ea25219746adb23bc86c3e": {
+      "score": 33,
+      "title": "Billing contact email verification is now available",
+      "date": "2026-12-08",
+      "reason": "[Claude API Evaluation] GitHubの請求先メールアドレスを検証する管理機能であり、エンタープライズの請求情報への不正アクセスや誤設定を防ぐ実務的なガードレールです。ただし、技術アーキテクチャや開発者体験を大きく変えるものではなく、主にアカウント管理・セキュリティ運用に関する限定的なアップデートです。 [Editorial: AI-focused source +6]"
+    },
+    "a7fe7915fd65b82ac63f88c5832a5ce0": {
+      "score": 43,
+      "title": "October 11, 2026",
+      "date": "2026-12-08",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2というエージェント基盤の更新ですが、内容の中心は依存パッケージの更新と、pyOpenSSLとcryptographyのバージョン不整合によるgcloud・gsutilの起動障害修正です。開発環境の安定性には寄与するものの、アーキテクチャや機能面での大きな進化、業界への新規性は限定的です。既出キーワ"
+    },
+    "25342cc1d33f47d48e9a78a79330d4a5": {
+      "score": 54,
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "date": "2026-12-08",
+      "reason": "[Claude API Evaluation] AIエージェントを実際の注文・配送ワークフローへ接続し、外部サービスとの認証、決済、在庫確認、注文実行などの自動化を進める点は、エージェントの実用化として注目に値します。特にDoorDashのような大規模サービスとの連携は、AIが単に回答するだけでなく現実世界のタスクを完遂する方向性を示します。一方で、現時点では提携発表にとどまり、技術仕様、対応範囲"
+    },
+    "03c4bcbc3b16bb8d11482aa0ce6e6a08": {
+      "score": 48,
+      "title": "Sans AI font turns scraped web text into gibberish for AI bots",
+      "date": "2026-12-08",
+      "reason": "[Claude API Evaluation] 人間には通常どおり読める一方、文字コードをランダムに置換してAIボットやスクレイパーには判読困難にするという、AI学習データ対策として新規性のあるアイデアです。Webフォントとブラウザ拡張で実装できる手軽さも技術的に興味深い一方、スクリーンショットやOCRには無力で、アクセシビリティ・検索性・互換性にも課題があり、抜本的な防御策ではありません。AI関"
+    },
+    "3b268bb4c2667904da3e655f0cb20be0": {
+      "score": 43,
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "date": "2026-12-08",
+      "reason": "[Claude API Evaluation] ゲーム開発におけるAI支援ライティングの実例であり、開発プロセスやコンテンツの透明性という点では技術的な示唆があります。一方、主題はSteamのAI開示ルールの不十分さや運用上の問題で、規制・ポリシー寄りのニュースです。また、AI関連の話題は直近の既出キーワードに含まれるため、明確な新技術や業界構造を変える発表ではないことを考慮して減点しました。 ["
+    },
+    "d3b046066fb95b8c6f4f5e05f0b2dacd": {
+      "score": 6,
+      "title": "NordVPN Coupons: 75% Off + 3 Months Free",
+      "date": "2026-12-08",
+      "reason": "[Claude API Evaluation] NordVPNの割引クーポンに関する一般消費者向けキャンペーンであり、ソフトウェアアーキテクチャ、開発者技術、AI、クラウドなどへの技術的な新規性や業界インパクトがありません。"
+    },
+    "98dbab9e581899a696cd4e3d9112f2b5": {
+      "score": 10,
+      "title": "India’s Blue-Chip Comeback May Gather Pace After RBI Rate Hike",
+      "date": "2026-12-08",
+      "reason": "[Claude API Evaluation] インドの大型株や中央銀行の利上げに関する金融市場ニュースであり、ソフトウェア技術、AI、クラウド、プログラミング言語、先端スタートアップとは直接関係しません。エンジニアリング上の新規性や技術的影響範囲も限定的で、一般的なマクロ経済・投資動向の記事として重要度は最低水準です。"
+    },
+    "f8fb1604ce103e1a17acc1a19322ebe0": {
+      "score": 36,
+      "title": "Huang Says Trump Asked for 50% of Nvidia China Chip Sales",
+      "date": "2026-12-08",
+      "reason": "[Claude API Evaluation] Nvidiaの中国向けチップ販売を巡る米政権の取り分要求は、半導体輸出政策やGPU供給、データセンター投資に影響し得るため、業界・技術インフラへの波及はあります。一方で、技術革新や新しいアーキテクチャの発表ではなく、主題は政治・規制・企業交渉です。エンジニア視点では製品性能よりも、中国市場へのアクセス、調達計画、クラウドGPUの供給リスクを評価する材"
+    },
+    "acb5c919d246e2389345385e13f0f851": {
+      "score": 52,
+      "title": "Inspection Perception and AI — Ch.03: Thermal Inspection [EN]",
+      "date": "2026-12-08",
+      "reason": "[Claude API Evaluation] 産業用四足歩行ロボットに赤外線カメラ、エッジAI、マルチモーダルセンサー、予知保全を統合する技術領域であり、ロボティクスとAIの実用化という点では評価できます。特に放射温度計測、校正、環境補正、異常検知、LiDAR・振動・音響とのデータ融合までを体系的に整理している点は、実装設計の参考になります。一方で、特定企業による新製品、実証結果、独自アルゴリズ"
+    },
+    "2dab7d10970d0e974581b62bd7c653ec": {
+      "score": 29,
+      "title": "Exclusive: Allstate CEO says widespread tech outage was ‘necessary’ and ‘intentional’",
+      "date": "2026-12-08",
+      "reason": "[Claude API Evaluation] 大規模な技術障害とセキュリティ脅威への企業対応は、インシデント管理や可用性設計の観点で一定の重要性があります。ただし、サイバー攻撃だったかは確認されておらず、原因・影響範囲・再発防止策などの具体的な技術情報も不足しています。業界全体のアーキテクチャを変える発表ではなく、特定企業の障害対応に関する続報という位置づけのため、低めに評価します。"
+    },
+    "4395fd8afcb46c12798f80ed61ea3dc4": {
+      "score": 42,
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "date": "2026-12-08",
+      "reason": "[Claude API Evaluation] 社内業務で使うAIアシスタント「dot」が、資料の更新漏れ検知やSlack経由のIT依頼対応に活用されている点は、エンタープライズ向けエージェントの実用例として一定の価値があります。一方で、基盤技術の新規性や業界全体への影響は限定的で、個別企業の導入事例にとどまります。また、既出のAI・エージェント関連トピックと重なるため、重複分を減点しました。 ["
+    },
+    "f4af8b5789576c000ce9105b25609bd6": {
+      "score": 18,
+      "title": "Policy",
+      "date": "2026-12-06",
+      "reason": "[ScoreCache 2026-12-06] [ScoreCache 2026-12-06] [Claude API Evaluation] タイトルが「Policy」のみで、技術的な内容や対象領域、具体的な変更点が一切示されていません。一般的なポリシー関連の記事と判断され、AI・クラウド・プログラミング言語などの技術革新への直接的な影響も確認できないため、重要度は最低水準としました。 [Edi"
+    },
+    "e48c693357610cc6b586ca2898c024be": {
+      "score": 49,
+      "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCac",
+      "date": "2026-12-08",
+      "reason": "[Claude API Evaluation] ドキュメント解析や画像検索の結果を多層キャッシュに保存し、再質問時の再ダウンロード・再抽出・ビジョンモデル呼び出しを省略する設計は、レイテンシーと推論コストを大きく改善できる実践的なアーキテクチャです。Amazon Bedrock AgentCoreとElastiCacheを組み合わせた具体性もあり、クラウド開発者には有用です。一方で、既存技術の組み"
+    },
+    "1edd108928dc3f849db8fadc4b1ca8bd": {
+      "score": 24,
+      "title": "New GitHub Apps and OAuth apps require expiring user tokens",
+      "date": "2026-12-08",
+      "reason": "[Claude API Evaluation] GitHub AppsおよびOAuthアプリで発行されるユーザートークンが期限付きになるため、認証情報の漏洩リスク低減やトークン更新処理の実装に影響します。一方で、対象は2027年1月5日以降に新規登録されるアプリに限られ、既存トークンには影響しないため、技術革新としてのインパクトは限定的です。認証・アクセス管理に関する運用ルールの変更であり、評価基"
+    },
+    "a83519dcb8e30a42884e0dbd090f884d": {
+      "score": 38,
+      "title": "October 19, 2026",
+      "date": "2026-12-08",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2の更新ですが、内容は依存パッケージの更新と、Jupyter Serverのターミナル設定がDataprocプラグイン設定を上書きする不具合の修正に限定されています。開発環境の安定性やコンテナ起動時の設定適用には有用な変更である一方、アーキテクチャや主要技術を大きく変えるものではなく、影響範囲も限定"
+    },
+    "13f03d5a6f00419bfbaddb236742d7a1": {
+      "score": 41,
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "date": "2026-12-08",
+      "reason": "[Claude API Evaluation] Nvidiaと中国当局の秘密合意が、DeepSeekなどの中国AI研究機関による先端LLM開発を後押しした可能性を示す点は、半導体輸出管理やAI開発競争に関わる重要な話題です。一方で、中心テーマは規制・政策運用と報道ベースの疑惑であり、具体的な技術革新や実装の詳細は限定的です。また、AIおよびモデル関連の既出テーマと重なるため減点しました。 [Edi"
+    },
+    "e74f3f937fa978fff6c3ca2808588b9a": {
+      "score": 38,
+      "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
+      "date": "2026-12-08",
+      "reason": "[Claude API Evaluation] AIによる雇用削減が急増したという統計は社会的には注目度がありますが、技術革新や実装、アーキテクチャ上の進展を示す記事ではありません。むしろ、企業がレイオフの理由としてAIを過大に説明している可能性や、実際には景気・コスト削減が主要因である点が中心です。既出のAI関連トピックと重なるため減点し、エンジニア視点での技術的インパクトは低めと評価しました。"
+    },
+    "8f8d241ad4fd8ff5002efa9043fbe667": {
+      "score": 41,
+      "title": "Ars Live: How to make sure AI benefits society",
+      "date": "2026-12-08",
+      "reason": "[Claude API Evaluation] AI社会実装の原則やAI Bill of Rightsに関する議論は、開発者が公平性・透明性・説明責任を設計要件として考えるうえで一定の意義があります。一方で、具体的な技術、実装、製品発表ではなく、政策・社会的ガバナンス寄りの講演告知です。また、既出のAI関連トピックと近いため減点しました。 [Editorial: AI-focused source"
+    },
+    "49b391907e4a3d1b8d3ab1c25f639fcf": {
+      "score": 4,
+      "title": "50% Off DoorDash Promo Code | December 2026",
+      "date": "2026-12-08",
+      "reason": "[Claude API Evaluation] DoorDashの割引クーポンやDashPassの販促情報であり、一般消費者向けサービスの価格施策にすぎません。AI、クラウド、プログラミング言語、アーキテクチャなどソフトウェア技術への新規性・技術的影響はなく、エンジニア視点での重要度は極めて低いです。"
+    }
+  },
+  "outputs": {
+    "blog_path": "out/2026-12-08/blog.md",
+    "show_notes_path": "out/2026-12-08/show_notes.md",
+    "script_path": "out/2026-12-08/script_2hosts.md",
+    "audio_path": "out/2026-12-08/episode_audio.wav",
+    "video_full_path": null,
+    "note_draft_path": "out/2026-12-08/note_draft.md",
+    "eyecatch_path": null,
+    "chapters_path": "out/2026-12-08/chapters.json"
+  },
+  "cost": {
+    "llm": [
+      {
+        "model": "gpt-5.6-luna",
+        "calls": 35,
+        "input_tokens": 54672,
+        "output_tokens": 10977,
+        "cost_usd": 0.024107
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "calls": 21,
+        "input_tokens": 75587,
+        "output_tokens": 11200,
+        "cost_usd": 0.263174
+      },
+      {
+        "model": "gpt-6-luna",
+        "calls": 6,
+        "input_tokens": 121993,
+        "output_tokens": 1900,
+        "cost_usd": 0.013149
+      }
+    ],
+    "tts": {
+      "chars": 5154,
+      "audio_sec": 754.7,
+      "cost_usd": 0.145543
+    },
+    "openai_tts_details": [],
+    "total_cost_usd": 0.545973
+  }
+}
