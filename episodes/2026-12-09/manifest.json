@@ -1,0 +1,379 @@
+{
+  "date": "2026-12-09",
+  "episode_date_local": "2026-12-09",
+  "content_snapshot_date": "2026-12-09",
+  "show_length_sec": 701,
+  "audio_size": 11220140,
+  "generated_at": "2026-12-09T04:46:14.263781+00:00",
+  "is_mock": false,
+  "picks": [
+    {
+      "item_id": "item-ddb17482",
+      "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+      "title_ja": "Odyssey、Amazon EC2 P6-B200でリアルタイムのワールドモデル推論を実現するまでの道のり",
+      "one_liner": "ワールドモデルをB200へ移行し性能向上",
+      "fingerprint": "ddb17482d7c2d2517dd8c85c752069ef",
+      "score": 90,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "AWS Machine Learning"
+      ]
+    },
+    {
+      "item_id": "item-459ff82f",
+      "title": "DECAL: A Consistency and Decomposition Theory for Aspect-Level Alignment Evaluation of Multi-Modal Image Generation",
+      "title_ja": "DECAL:マルチモーダル画像生成におけるアスペクトレベルのアラインメント評価のための一貫性・分解理論",
+      "one_liner": "画像生成のVLM評価に理論的な裏付けを与える研究",
+      "fingerprint": "459ff82f8d23527d5d5e9dc2e9f6f0e0",
+      "score": 77,
+      "allowed_action": "FULLTEXT_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows FULLTEXT_SUMMARY.",
+      "source_names": [
+        "arXiv CS.CL"
+      ]
+    },
+    {
+      "item_id": "item-a0ee9e26",
+      "title": "GitHub - google/anneal: Formal verification for Rust programs in Lean 4",
+      "title_ja": "GitHub - google/anneal:Lean 4によるRustプログラムの形式検証",
+      "one_liner": "GoogleがRust向けの形式検証ツールを公開",
+      "fingerprint": "a0ee9e26b0b7782d91eddd7dc26ce0df",
+      "score": 72,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Hacker News Top"
+      ]
+    },
+    {
+      "item_id": "item-c88bd0e4",
+      "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+      "title_ja": "新しいAmazon Transcribe同期APIで、数秒で文字起こしを取得",
+      "one_liner": "Amazon Transcribeに同期型APIが登場",
+      "fingerprint": "c88bd0e40dbe658fc2ca77e173f53eba",
+      "score": 71,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "AWS Machine Learning"
+      ]
+    },
+    {
+      "item_id": "item-58a61fb0",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "title_ja": "パープレキシティ、CodexとDaybreakでAI検索を構築・保護",
+      "one_liner": "PerplexityがCodexとDaybreakで開発と防御を強化",
+      "fingerprint": "58a61fb01d1c916d70bcfd3281074902",
+      "score": 60,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "item_id": "item-4f3f5079",
+      "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+      "title_ja": "Anthropic、AIエージェントを構築する前に単純なコードで済まないか確認するよう企業に助言",
+      "one_liner": "AIエージェント導入前に、単純なコードで足りるか確認を",
+      "fingerprint": "4f3f50791a27f7367c93226cdfc81d9f",
+      "score": 54,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item_id": "item-13a1766f",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory"
+    },
+    {
+      "item_id": "item-397d4221",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand"
+    },
+    {
+      "item_id": "item-43591fd7",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Secure your repository in two minutes with gh secure"
+    },
+    {
+      "item_id": "item-c63cf215",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Private Lenders Push Neocloud to Drop Chinese Client Xiaohongshu"
+    },
+    {
+      "item_id": "item-af5a78be",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "California Lawmakers to Unveil Pacing Bills; NSA May Restrict Cryptography Research"
+    },
+    {
+      "item_id": "item-96f0d4be",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "AI pentesting explained: what the agent does, how scope is enforced, and what to ask a vendor"
+    },
+    {
+      "item_id": "item-b63f40bd",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Dependabot alerts now pause on inactive repositories"
+    },
+    {
+      "item_id": "item-a7fe7915",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 11, 2026"
+    },
+    {
+      "item_id": "item-a83519dc",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 19, 2026"
+    },
+    {
+      "item_id": "item-e4059941",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Dependabot self-hosted runners will require Docker 23+"
+    },
+    {
+      "item_id": "item-1096d398",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up"
+    },
+    {
+      "item_id": "item-f08c276c",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern"
+    },
+    {
+      "item_id": "item-6121ce14",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Scaling a coordinated response to critical vulnerabilities"
+    },
+    {
+      "item_id": "item-a40e9ded",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "GameStop exits its entire Bitcoin position at below purchase price"
+    },
+    {
+      "item_id": "item-91a8f9b5",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers"
+    },
+    {
+      "item_id": "item-f4af8b57",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Policy"
+    },
+    {
+      "item_id": "item-cc8cf716",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Preparing for the 2026 US midterms"
+    },
+    {
+      "item_id": "item-17c1ee93",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Best Laptops for College Students (2026): MacBooks and Beyond"
+    }
+  ],
+  "score_cache": {
+    "a0ee9e26b0b7782d91eddd7dc26ce0df": {
+      "score": 72,
+      "title": "GitHub - google/anneal: Formal verification for Rust programs in Lean 4",
+      "date": "2026-12-09",
+      "reason": "[Claude API Evaluation] Rustプログラムの形式検証をLean 4で実現するプロジェクトであり、メモリ安全性だけでなく、プログラムの仕様どおりの動作を数学的に検証できる点が注目されます。Rustと定理証明系の連携は、暗号・組み込み・安全性が重要なインフラなどで信頼性を大きく高める可能性があります。一方で、現時点では特定のGitHubプロジェクトによる技術実証に近く、広範な実"
+    },
+    "6121ce149e486e2d8a44ec148bc4371f": {
+      "score": 27,
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "date": "2026-12-09",
+      "reason": "[Claude API Evaluation] Codexを活用した脆弱性対応の自動化・協調運用はエンジニアリング上の実用性がありますが、主題はセキュリティ脆弱性とパッチ前の防御検証であり、評価基準では低評価寄りです。また、OpenAIおよびAI関連の話題は直近の既出キーワードに該当し、同一テーマの続報として明確な新規展開が示されていないため減点しました。 [Editorial: AI-focus"
+    },
+    "cc8cf71637ccdc9a8eb46de5c2ff71c5": {
+      "score": 16,
+      "title": "Preparing for the 2026 US midterms",
+      "date": "2026-12-09",
+      "reason": "[Claude API Evaluation] 米国中間選挙への準備に関する政治ニュースであり、AI・クラウド・プログラミング言語・ロボティクスなどの技術的な新規性や、ソフトウェア開発への直接的な影響が示されていません。エンジニア視点で評価できる具体的な技術要素もないため、重要度は最低水準としました。 [Editorial: AI-focused source +6]"
+    },
+    "ddb17482d7c2d2517dd8c85c752069ef": {
+      "score": 90,
+      "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+      "date": "2026-12-09",
+      "reason": "[Claude API Evaluation] リアルタイム世界モデル推論をH100からB200へ移行し、Blackwellの性能向上幅を1.6倍から2.1倍まで引き出した点は、AI基盤の実運用に直結する具体的な技術成果です。レイテンシが製品要件となる世界モデルでは、GPU世代更新だけでなく、推論最適化やAWS EC2上での実装知見にも価値があります。クラウドアーキテクチャとAIインフラの両面で影"
+    },
+    "43591fd7e516cf32da2af997ad4be33f": {
+      "score": 41,
+      "title": "Secure your repository in two minutes with gh secure",
+      "date": "2026-12-09",
+      "reason": "[Claude API Evaluation] GitHubリポジトリのセキュリティ設定をCLIで一括適用できる点は、導入の容易さや設定漏れの削減に寄与する実用的な改善です。一方で、既存のセキュリティ機能をまとめて有効化する運用支援ツールであり、アーキテクチャや開発基盤そのものを変える革新性は限定的です。主題がOSSのセキュリティ運用ルールに該当するため、評価は低めにしています。 [Editori"
+    },
+    "e4059941173c1fa0fc9615111d93e4f2": {
+      "score": 33,
+      "title": "Dependabot self-hosted runners will require Docker 23+",
+      "date": "2026-12-09",
+      "reason": "[Claude API Evaluation] Dependabotのセルフホストランナー利用者に対するDocker Engineの最低バージョン引き上げであり、対象環境ではアップグレードや互換性確認が必要になります。一方で、既存の運用要件変更にとどまり、技術革新やアーキテクチャの大幅な進化ではありません。影響範囲もDockerを利用するセルフホスト環境に限定されるため、運用・保守系のニュースとし"
+    },
+    "a7fe7915fd65b82ac63f88c5832a5ce0": {
+      "score": 35,
+      "title": "October 11, 2026",
+      "date": "2026-12-09",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2のリリースですが、主な内容は依存パッケージの更新と、pyOpenSSLとcryptographyのバージョン不整合によるgcloud・gsutilの起動障害修正であり、既存環境の安定性向上に留まります。開発・クラウド運用上の実用性はあるものの、アーキテクチャの刷新や新技術の発表ではありません。また"
+    },
+    "1096d398ecbf22ce631c00916813b1a3": {
+      "score": 30,
+      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+      "date": "2026-12-09",
+      "reason": "[Claude API Evaluation] TeslaとSpaceXの大型合併が成立しなかった理由と、両社の関係継続を扱う企業・経営ニュースであり、技術的な革新やソフトウェア開発への直接的な影響は限定的です。AIなど既出キーワードとの重複はありませんが、記事の中心は企業再編の実現可能性で、エンジニア視点ではアーキテクチャやプロダクト技術の具体的な進展も示されていないため、低めに評価します。"
+    },
+    "13a1766ffd9dd33d22228c5e438c0e28": {
+      "score": 51,
+      "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+      "date": "2026-12-09",
+      "reason": "[Claude API Evaluation] Claudeによる暗号解析の制限と、AI支援による数論の証明という二つの要素を含み、暗号技術・数学研究・AIの安全設計に関わる技術的な重要性があります。特に、モデルが従来の暗号や高度な数学研究に実用的な影響を及ぼし得る点は注目に値します。一方で、記事の中心は新しいモデルやアーキテクチャの発表ではなく、利用制限と研究成果の報告です。また、AI・Clau"
+    },
+    "397d42211aeb317c0a3392d665670554": {
+      "score": 49,
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "date": "2026-12-09",
+      "reason": "[Claude API Evaluation] AIモデル同士が人間に理解しにくい表現で会話する可能性や、危険と判断されたモデルの事前テスト・停止に言及しており、AIの解釈可能性、安全性、評価プロセスに関わる重要な話題です。一方で、具体的な技術的成果や新しい製品・制度の発表ではなく、幹部による示唆にとどまっています。また、AI・モデル関連は直近の既出キーワードと重複し、同じ論点の記事として20点減"
+    },
+    "17c1ee93be20daa27049e48889d70603": {
+      "score": 10,
+      "title": "Best Laptops for College Students (2026): MacBooks and Beyond",
+      "date": "2026-12-09",
+      "reason": "[Claude API Evaluation] 大学生向けノートPCの比較・購入ガイドであり、一般消費者向けガジェット記事に該当します。技術革新、ソフトウェアアーキテクチャ、クラウド、プログラミング言語に関する新規性やエンジニアリング上の影響は限定的で、評価基準上の最低評価帯です。既出キーワードとの重複も実質的にありません。"
+    },
+    "c63cf215c9029a7f9aaa1ae04da1a73c": {
+      "score": 41,
+      "title": "Private Lenders Push Neocloud to Drop Chinese Client Xiaohongshu",
+      "date": "2026-12-09",
+      "reason": "[Claude API Evaluation] 米国の半導体規制がネオクラウドの顧客構成やデータセンター運営に波及し、クラウド事業者の設備投資・契約・リージョン設計に影響する点は、エンジニア視点でも注目に値します。一方で、技術的な新機能やアーキテクチャの革新ではなく、規制リスクへの対応と融資側の圧力が中心です。AI関連企業ではあるものの、既存技術の進展を示す記事ではないため、規制・事業運用ニュース"
+    },
+    "af5a78bea53940b066b8b7017890bc00": {
+      "score": 37,
+      "title": "California Lawmakers to Unveil Pacing Bills; NSA May Restrict Cryptography Research",
+      "date": "2026-12-09",
+      "reason": "[Claude API Evaluation] AI開発の計算資源やフロンティアR&Dを政府が直接制限し得る制度設計であり、成立すればAI企業の開発プロセス、計算資源配分、安全性研究に大きな影響を与える可能性があります。一方で、現時点では法案提出前の段階で実現性や適用範囲が不確実で、技術革新そのものではなく規制ニュースです。さらに、直近に取り上げ済みのAI関連トピックと重なるため、評価を20点減点"
+    },
+    "459ff82f8d23527d5d5e9dc2e9f6f0e0": {
+      "score": 77,
+      "title": "DECAL: A Consistency and Decomposition Theory for Aspect-Level Alignment Evaluation of Multi-Modal Image Generation",
+      "date": "2026-12-09",
+      "reason": "[Claude API Evaluation] マルチモーダル画像生成における評価手法について、VLMジャッジの一貫性を理論的に分析し、アスペクト分解評価の有効性を説明しようとする研究で、生成AIの品質評価基盤に関わる重要度の高い内容です。単なるベンチマーク報告ではなく、評価推定量の整合性に形式的な保証を与える点は、モデル比較や研究開発の再現性向上に寄与します。一方で、現時点ではarXivの新規理"
+    },
+    "96f0d4bebbdcd085b5d31a1a0a933dc6": {
+      "score": 37,
+      "title": "AI pentesting explained: what the agent does, how scope is enforced, and what to ask a vendor",
+      "date": "2026-12-09",
+      "reason": "[Claude API Evaluation] AIエージェントを用いたペネトレーションテストについて、スコープをネットワーク層で強制する設計、間接的プロンプトインジェクション、サンドボックス化、検証可能な証跡、継続的テストなど、実運用で重要な論点を具体的に整理している点は評価できます。特に、対象サイトからエージェントが攻撃され得ることや、モデルの指示ではなくコード・ネットワーク・承認フローで安全"
+    },
+    "a40e9dede8515c82676f5eaa65d95e1c": {
+      "score": 27,
+      "title": "GameStop exits its entire Bitcoin position at below purchase price",
+      "date": "2026-12-09",
+      "reason": "[Claude API Evaluation] GameStopがビットコイン保有を購入価格以下で全て売却したという企業財務・暗号資産運用のニュースであり、Web3関連ではあるものの、新しいプロトコルや技術革新、開発者向けアーキテクチャの進展ではありません。暗号資産市場や企業の資本政策には影響し得ますが、エンジニアリングへの直接的な波及は限定的なため、低めの評価です。"
+    },
+    "58a61fb01d1c916d70bcfd3281074902": {
+      "score": 60,
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "date": "2026-12-09",
+      "reason": "[Claude API Evaluation] PerplexityがAI検索の高度化に加え、CodexやDaybreakを用いた開発・運用基盤の構築を進めている点は、AIエージェントによる複雑なタスク処理とソフトウェア開発の実践例として技術的に興味深い。一方で、中心テーマは既出のAI・モデル・エージェント領域と重なり、アーキテクチャの詳細や業界全体を変える具体的な新規性もスニペットからは限定的な"
+    },
+    "f4af8b5789576c000ce9105b25609bd6": {
+      "score": 18,
+      "title": "Policy",
+      "date": "2026-12-06",
+      "reason": "[ScoreCache 2026-12-06] [ScoreCache 2026-12-06] [ScoreCache 2026-12-06] [Claude API Evaluation] タイトルが「Policy」のみで、技術的な内容や対象領域、具体的な変更点が一切示されていません。一般的なポリシー関連の記事と判断され、AI・クラウド・プログラミング言語などの技術革新への直接的な影響も確認でき"
+    },
+    "c88bd0e40dbe658fc2ca77e173f53eba": {
+      "score": 71,
+      "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+      "date": "2026-12-09",
+      "reason": "[Claude API Evaluation] Amazon Transcribeに、音声ファイルを1回のリクエストで送信し、数秒で全文を同期レスポンスとして取得できる新APIが追加された点は、音声処理アプリケーションの実装を大幅に簡素化します。ジョブ開始・ステータス監視・ストリーミング接続が不要になり、バッチ処理相当の精度を維持できるため、業務システムやプロトタイプの開発効率とレイテンシ改善に直"
+    },
+    "b63f40bdafa20dead30b985b35c31897": {
+      "score": 36,
+      "title": "Dependabot alerts now pause on inactive repositories",
+      "date": "2026-12-09",
+      "reason": "[Claude API Evaluation] 非アクティブなリポジトリに対するDependabotアラートを一時停止し、既存アラートをコールドストレージへ移行するGitHubの運用変更です。脆弱性管理の通知コスト削減や運用効率化には影響しますが、GitHubの既存機能に関するポリシー変更であり、技術アーキテクチャや開発者体験を大きく変える革新ではありません。なお、アラートは削除されず復元可能なた"
+    },
+    "a83519dcb8e30a42884e0dbd090f884d": {
+      "score": 35,
+      "title": "October 19, 2026",
+      "date": "2026-12-09",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2の更新ですが、内容は依存パッケージの更新と、Jupyter ServerおよびDataprocプラグインの設定上書き問題の修正が中心です。開発環境の安定性には寄与するものの、アーキテクチャや主要技術の進化、新機能、業界への影響は限定的です。また、既出キーワードの「agent」と同一系統の話題である"
+    },
+    "91a8f9b54b29b6c1775108907e8ce37b": {
+      "score": 27,
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "date": "2026-12-09",
+      "reason": "[Claude API Evaluation] AIエージェントの自律的な通信や安全性に関する話題は注目度が高い一方、記事の主眼は規制要求であり、具体的な技術仕様・再現性・実証結果が不明確です。既出キーワードのAI・agents・modelsと同じ論点に当たり、重複分を減点しました。エンジニア視点では、実際に人間には解読不能な独自プロトコルが発生したのか、単なる最適化された符号化や実験上の挙動なの"
+    },
+    "4f3f50791a27f7367c93226cdfc81d9f": {
+      "score": 54,
+      "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+      "date": "2026-12-09",
+      "reason": "[Claude API Evaluation] AIエージェントを本番導入する際の評価プロセス、権限管理、セキュリティ審査、承認フローに関する実務的な指針であり、エンジニアリング上の有用性は高いです。一方で、新しいモデルやアーキテクチャの発表ではなく、まずは単純なコードで実現できるか確認すべきという堅実な運用論が中心です。また、既出キーワードの「AI」「agents」と同じ話題に該当するため、重複"
+    },
+    "f08c276c64a167dfac8cf3aa6da62b13": {
+      "score": 29,
+      "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+      "date": "2026-12-09",
+      "reason": "[Claude API Evaluation] AI社会政策やAI Bill of Rightsに関する講演告知であり、技術実装や新しいモデル、製品の発表ではありません。AIガバナンス・規制寄りの内容で、エンジニアにとっては設計方針やリスク管理の参考にはなるものの、具体的な技術革新や即時の開発影響は限定的です。さらに既出キーワードの「AI」と同じ広い話題に該当し、新たな続報や具体的成果が示されてい"
+    }
+  },
+  "outputs": {
+    "blog_path": "out/2026-12-09/blog.md",
+    "show_notes_path": "out/2026-12-09/show_notes.md",
+    "script_path": "out/2026-12-09/script_2hosts.md",
+    "audio_path": "out/2026-12-09/episode_audio.wav",
+    "video_full_path": null,
+    "note_draft_path": "out/2026-12-09/note_draft.md",
+    "eyecatch_path": null,
+    "chapters_path": "out/2026-12-09/chapters.json"
+  },
+  "cost": {
+    "llm": [
+      {
+        "model": "gpt-5.6-luna",
+        "calls": 35,
+        "input_tokens": 30974,
+        "output_tokens": 10701,
+        "cost_usd": 0.019036
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "calls": 21,
+        "input_tokens": 50151,
+        "output_tokens": 9885,
+        "cost_usd": 0.199152
+      },
+      {
+        "model": "gpt-6-luna",
+        "calls": 6,
+        "input_tokens": 87197,
+        "output_tokens": 1641,
+        "cost_usd": 0.00954
+      }
+    ],
+    "tts": {
+      "chars": 4536,
+      "audio_sec": 657.6,
+      "cost_usd": 0.126819
+    },
+    "openai_tts_details": [],
+    "total_cost_usd": 0.434547
+  }
+}

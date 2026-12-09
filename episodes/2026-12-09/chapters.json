@@ -1,0 +1,42 @@
+[
+  {
+    "start_sec": 0.0,
+    "title": "オープニング",
+    "url": null
+  },
+  {
+    "start_sec": 21.9,
+    "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+    "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/"
+  },
+  {
+    "start_sec": 149.22,
+    "title": "DECAL: A Consistency and Decomposition Theory for Aspect-Level Alignment Evaluation of Multi-Modal Image Generation",
+    "url": "https://arxiv.org/abs/2612.07999"
+  },
+  {
+    "start_sec": 259.07,
+    "title": "GitHub - google/anneal: Formal verification for Rust programs in Lean 4",
+    "url": "https://github.com/google/anneal"
+  },
+  {
+    "start_sec": 348.3,
+    "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+    "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/"
+  },
+  {
+    "start_sec": 451.09,
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+  },
+  {
+    "start_sec": 567.51,
+    "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+    "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/"
+  },
+  {
+    "start_sec": 670.56,
+    "title": "エンディング",
+    "url": null
+  }
+]
