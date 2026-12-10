@@ -1,0 +1,380 @@
+{
+  "date": "2026-12-10",
+  "episode_date_local": "2026-12-10",
+  "content_snapshot_date": "2026-12-10",
+  "show_length_sec": 707,
+  "audio_size": 11327276,
+  "generated_at": "2026-12-10T08:56:07.292194+00:00",
+  "is_mock": false,
+  "picks": [
+    {
+      "item_id": "item-8f756cf8",
+      "title": "Enable safe agentic payments through your agent with AgentCore payments",
+      "title_ja": "AgentCore paymentsで、エージェントによる安全な自律型決済を実現",
+      "one_liner": "AIエージェントが会話内で安全に購入を完了",
+      "fingerprint": "8f756cf8f18106217140a5aaf5f178c7",
+      "score": 92,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "AWS Machine Learning",
+        "AWS Machine Learning"
+      ]
+    },
+    {
+      "item_id": "item-827d80cb",
+      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+      "title_ja": "AIスタートアップ、ロボットを投入して中国の製造業支配に挑む",
+      "one_liner": "画像生成AIの企業が、ロボットで製造業に挑む",
+      "fingerprint": "827d80cb55aaf6ad70a3452f21a97797",
+      "score": 86,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Wired"
+      ]
+    },
+    {
+      "item_id": "item-9dc33467",
+      "title": "Meta brings the foundation model approach behind modern AI to brain research",
+      "title_ja": "Meta、最新AIの基盤モデル手法を脳研究に応用",
+      "one_liner": "Meta、脳研究に基盤モデルを導入",
+      "fingerprint": "9dc3346706786b01912e296b8087f246",
+      "score": 66,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder"
+      ]
+    },
+    {
+      "item_id": "item-51512798",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "title_ja": "マツダとOpenAI、「Astra」で自動車デザインを再考",
+      "one_liner": "マツダとOpenAIが車両設計にAIエージェントを試行",
+      "fingerprint": "515127989dc116d7b9753e7d3f7a8c0c",
+      "score": 66,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "item_id": "item-8d0de681",
+      "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+      "title_ja": "GitHub CopilotアプリでWord、Excel、PowerPointファイルを扱えるように",
+      "one_liner": "Copilotアプリで Office 文書も扱える",
+      "fingerprint": "8d0de681823ec8cef4c69c9620e5c246",
+      "score": 49,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "GitHub Copilot Changelog"
+      ]
+    },
+    {
+      "item_id": "item-397d4221",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "title_ja": "マイクロソフト社長「AIモデルは人間には理解できない『言語』で会話している」",
+      "one_liner": "AI同士の会話が人間に読めなくなる懸念",
+      "fingerprint": "397d42211aeb317c0a3392d665670554",
+      "score": 49,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Ars Technica AI"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item_id": "item-ab5d5ad8",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Creative coding from algoraves to quantum computing"
+    },
+    {
+      "item_id": "item-8f0a610e",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "MCP Server Won't Connect? Start It the Way the Client Does"
+    },
+    {
+      "item_id": "item-01d781c8",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
+    },
+    {
+      "item_id": "item-8880cdb5",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "OpenAI's ChatGPT text watermark is too unreliable for everyday use"
+    },
+    {
+      "item_id": "item-6e2109ce",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "AWS’ Dave Treadwell on the Memory and CPU Crunch"
+    },
+    {
+      "item_id": "item-a7fe7915",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 11, 2026"
+    },
+    {
+      "item_id": "item-4ba4c6c0",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "GitHub - apple-aiml-research/ml-simplefold"
+    },
+    {
+      "item_id": "item-b90555ff",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "GitHub - tiann/iDroid: Open an app. You&#39;re in iOS."
+    },
+    {
+      "item_id": "item-d8f30ed0",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei"
+    },
+    {
+      "item_id": "item-eca0b86d",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Supervised Machine Learning for Predicting Intimate Partner Violence from Population-Based Survey Data"
+    },
+    {
+      "item_id": "item-a83519dc",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 19, 2026"
+    },
+    {
+      "item_id": "item-a6f490fb",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "GitHub availability report: November 2026"
+    },
+    {
+      "item_id": "item-e4059941",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Dependabot self-hosted runners will require Docker 23+"
+    },
+    {
+      "item_id": "item-e344f586",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business"
+    },
+    {
+      "item_id": "item-f4af8b57",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Policy"
+    },
+    {
+      "item_id": "item-cc8cf716",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Preparing for the 2026 US midterms"
+    },
+    {
+      "item_id": "item-ba83431c",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Eisenkot Faces Knesset Confidence Vote Thursday in Bid to Replace Netanyahu"
+    },
+    {
+      "item_id": "item-531b16b9",
+      "reason": "[Duplicate] 「Enable safe agentic payments through your agent with AgentCo」と同じ出来事のため除外",
+      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay"
+    }
+  ],
+  "score_cache": {
+    "4ba4c6c04697eaba9ef34969a470821d": {
+      "score": 40,
+      "title": "GitHub - apple-aiml-research/ml-simplefold",
+      "date": "2026-12-10",
+      "reason": "[Claude API Evaluation] Appleの機械学習研究チームによるタンパク質構造予測モデルの実装公開とみられ、研究成果をコードで検証・再利用できる点はエンジニアにとって価値があります。特にモデル実装、推論性能、再現性を直接確認できる可能性があります。一方で、単一のGitHubリポジトリ公開であり、業界の前提を変える製品発表や基盤技術の大幅な転換とまでは言いにくいため、評価は中上位"
+    },
+    "01d781c82fb938dfa6dc3818bb0a0bd6": {
+      "score": 47,
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "date": "2026-12-10",
+      "reason": "[Claude API Evaluation] ChatGPTに対する会話内警告や一時的なアカウント停止など、暴力関連の有害行為を早期に検知・介入する実装は、AI安全性の運用面では具体性があります。一方で、基盤モデルやアーキテクチャの革新ではなく、既存サービスの安全機能強化が中心です。また、OpenAI・AI安全性・介入という既出キーワードと同じ方向性の話題であるため20点を減点しました。 [Ed"
+    },
+    "cc8cf71637ccdc9a8eb46de5c2ff71c5": {
+      "score": 19,
+      "title": "Preparing for the 2026 US midterms",
+      "date": "2026-12-10",
+      "reason": "[Claude API Evaluation] 米国中間選挙に向けた準備に関する政治ニュースで、記事単体ではAI、クラウド、プログラミング言語、セキュリティ技術などソフトウェア業界に直結する具体的な進展が確認できません。政策変更によって将来的に規制や技術投資へ影響する可能性はありますが、現時点でのエンジニア視点の新規性・技術的インパクトは限定的です。 [Editorial: AI-focused "
+    },
+    "8f756cf8f18106217140a5aaf5f178c7": {
+      "score": 92,
+      "title": "Enable safe agentic payments through your agent with AgentCore payments",
+      "date": "2026-12-10",
+      "reason": "[Claude API Evaluation] AIエージェントが会話内で実際の決済まで完了できるようにする、実運用に直結した重要な発表です。Stripe、PayPal、Amazon Payを単一APIで統合し、購入者の承認画面、署名付き決済委任、可観測性を組み込んでいるため、エージェントの自律性と決済時の安全性・監査性を同時に高めています。単なるモデル機能ではなく、コマース基盤やエージェント向け"
+    },
+    "a6f490fb397d0bc8104e1f1ff67738d8": {
+      "score": 33,
+      "title": "GitHub availability report: November 2026",
+      "date": "2026-12-10",
+      "reason": "[Claude API Evaluation] GitHubの2026年11月における5件の障害・性能劣化を報告する可用性レポートで、開発者基盤の信頼性やSLA、運用改善を評価するうえでは実務的な価値があります。一方で、新機能やアーキテクチャの革新、主要技術の進化を示す記事ではなく、障害報告という運用・信頼性に関する内容が中心です。そのため、エンジニアには参考になりますが、ニュースとしての技術的イ"
+    },
+    "8d0de681823ec8cef4c69c9620e5c246": {
+      "score": 49,
+      "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+      "date": "2026-12-10",
+      "reason": "[Claude API Evaluation] GitHub CopilotアプリからWord、Excel、PowerPointの作成・編集・分析まで行えるようになる点は、コーディング支援を業務全体の成果物作成へ拡張する具体的なプロダクト進化です。開発者のコンテキスト切り替えを減らし、ソフトウェア開発とドキュメント作成の連携を強化する実用性があります。一方で、基盤技術やアーキテクチャの革新というよ"
+    },
+    "a7fe7915fd65b82ac63f88c5832a5ce0": {
+      "score": 41,
+      "title": "October 11, 2026",
+      "date": "2026-12-10",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2のリリースですが、内容の中心は依存パッケージの更新と、pyOpenSSLおよびcryptographyのバージョン不整合によるgcloud・gsutilの起動障害修正です。開発環境やクラウド運用の安定性には有用な実務的修正である一方、アーキテクチャの刷新や新機能、業界の前提を変える技術革新は見られ"
+    },
+    "d8f30ed08f626fc43d3fa1ccd0d68ca9": {
+      "score": 37,
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "date": "2026-12-10",
+      "reason": "[Claude API Evaluation] AIウェアラブルへの事業方針や組織変革に関する話題で、単なる新製品発表よりは技術戦略上の示唆があります。一方、具体的なデバイス仕様、AIモデル、アーキテクチャ、実装成果は示されておらず、現時点では経営者の意向表明にとどまります。一般消費者向けウェアラブル領域であることに加え、既出キーワードの「ai」と重なるため減点し、重要度は低〜中程度と評価します。"
+    },
+    "9dc3346706786b01912e296b8087f246": {
+      "score": 66,
+      "title": "Meta brings the foundation model approach behind modern AI to brain research",
+      "date": "2026-12-10",
+      "reason": "[Claude API Evaluation] 脳研究向けに5種類の記録手法を統合するUniversal Brain Modelは、デバイスごとに分断されていたデータを基盤モデルで扱い、113,100時間の記録から専門モデルを上回る性能とデバイス横断のスケーリング則を示した点で、AI研究とニューロテクノロジーの両面で新規性が高い。一方、実用的な医療診断には未対応で、現時点では研究段階にとどまる。ま"
+    },
+    "397d42211aeb317c0a3392d665670554": {
+      "score": 49,
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "date": "2026-12-10",
+      "reason": "[Claude API Evaluation] AIモデル同士の内部的な通信や、人間には解釈しにくい表現の発生は、可観測性・評価・アラインメント設計に関わる重要な論点です。ただし、現時点では具体的な技術データや実装、実害が示されておらず、発言も試験導入や停止の可能性にとどまるため、業界の前提を変えるほどの具体性はありません。AI・モデル関連は直近放送の既出テーマにも該当するため、重複分を減点してい"
+    },
+    "827d80cb55aaf6ad70a3452f21a97797": {
+      "score": 86,
+      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+      "date": "2026-12-10",
+      "reason": "[Claude API Evaluation] 画像生成モデルで知られるBlack Forest Labsが、同技術をロボット制御や製造現場に展開しようとする動きで、AIとロボティクスの融合という点で非常に注目度が高い。製造業の自動化、欧州の産業競争力、中国依存の見直しに波及する可能性があり、エンジニア視点でも視覚認識・生成モデル・実世界制御を統合する技術テーマとして重要。ただし、現時点では具体的"
+    },
+    "ba83431cdc348537814e7a89416efb68": {
+      "score": 10,
+      "title": "Eisenkot Faces Knesset Confidence Vote Thursday in Bid to Replace Netanyahu",
+      "date": "2026-12-10",
+      "reason": "[Claude API Evaluation] イスラエル政局に関する政治ニュースであり、技術革新、ソフトウェア、クラウド、AI、ロボティクスなどとの直接的な関連がありません。エンジニア視点での技術的影響や実装上の新規性も記事からは確認できないため、一般的な政治情勢記事として最低評価に近いスコアとしました。"
+    },
+    "6e2109ce77876878744633d1f2a0bfd4": {
+      "score": 45,
+      "title": "AWS’ Dave Treadwell on the Memory and CPU Crunch",
+      "date": "2026-12-10",
+      "reason": "[Claude API Evaluation] Amazon全体のサービスをJava中心からRustへ書き換える可能性を示した点は、メモリ効率・CPU効率・大規模分散システムの運用コストに直結する重要なアーキテクチャ転換です。特にAI需要による計算資源不足を背景に、既存ソフトウェアの実装言語まで見直す動きは、クラウド事業者や大規模システム開発に波及する可能性があります。一方で、現時点ではインタビュ"
+    },
+    "eca0b86dfe4255d037769775937ec41d": {
+      "score": 36,
+      "title": "Supervised Machine Learning for Predicting Intimate Partner Violence from Population-Based Survey Data",
+      "date": "2026-12-10",
+      "reason": "[Claude API Evaluation] 人口ベースの調査データから親密なパートナー間暴力を予測する、解釈可能な教師あり機械学習パイプラインは、社会的インパクトと実務的価値があります。MICEによる欠損値処理など、データ前処理を含む具体的な技術要素も評価できます。一方で、既存手法を社会課題へ適用した研究であり、AI業界全体の前提を変える基盤技術やモデルの発明ではありません。また、既出のAI関"
+    },
+    "8f0a610e6d7f53b8f192c90046d1ee92": {
+      "score": 48,
+      "title": "MCP Server Won't Connect? Start It the Way the Client Does",
+      "date": "2026-12-10",
+      "reason": "[Claude API Evaluation] MCPのstdioサーバーがクライアント環境で接続失敗する原因を、環境変数、作業ディレクトリ、stdout汚染、設定スコープ、ハンドシェイク、ログの観点から整理し、再現用のPython診断スクリプトまで提供している点は実務的に有用です。特にMCP導入時の「端末では動くがクライアントでは動かない」問題を体系化しており、開発者のデバッグ時間を削減できます"
+    },
+    "b90555ff8a96d21106c6c02259c65b07": {
+      "score": 38,
+      "title": "GitHub - tiann/iDroid: Open an app. You&#39;re in iOS.",
+      "date": "2026-12-10",
+      "reason": "[Claude API Evaluation] iOS上でアプリを起動すると独自の実行環境に入れることを示すプロジェクトで、モバイルOSの互換レイヤーや仮想化に関わる可能性があり、技術的には興味深い。一方、スニペットだけでは実装方式、対応アプリ、実用性、完成度が判断できず、業界全体への影響範囲も不明。先端ソフトウェア技術として一定の評価はできるが、主要プラットフォームの前提を変えるほどの具体性はな"
+    },
+    "515127989dc116d7b9753e7d3f7a8c0c": {
+      "score": 66,
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "date": "2026-12-10",
+      "reason": "[Claude API Evaluation] AIエージェントを自動車設計へ適用し、衝突安全シミュレーションや空力最適化に活用する点は、製造業における設計・検証プロセスの高度化として技術的に意義があります。一方で、現時点ではMazdaとOpenAIによる探索・研究段階の取り組みであり、実用化規模や性能改善の具体的な数値は示されていません。また、AI・OpenAI・エージェントという既出キーワード"
+    },
+    "f4af8b5789576c000ce9105b25609bd6": {
+      "score": 26,
+      "title": "Policy",
+      "date": "2026-12-10",
+      "reason": "[Claude API Evaluation] タイトルが「Policy」のみで、具体的な対象、変更内容、技術的影響、実施主体が示されていません。政策・規制関連の話題は評価基準上スコアが低めであり、AIやクラウド、プログラミング言語などの技術革新との関連も確認できないため、重要度を低く評価します。 [Editorial: AI-focused source +6]"
+    },
+    "531b16b965a6bde98b721d65ad4306f5": {
+      "score": 83,
+      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+      "date": "2026-12-10",
+      "reason": "[Claude API Evaluation] Amazon Bedrock AgentCoreに決済機能が追加され、チャット内でStripe、PayPal、Amazon Payを利用した取引完了まで実装できる点は、LLMエージェントを実運用のコマースへ接続する具体的なプラットフォーム進展です。購入者の都度承認を必須とする設計も、決済の安全性と自律性のバランスを意識しています。一方で、既存のエージ"
+    },
+    "ab5d5ad826ccc5e35706803d7649f398": {
+      "score": 49,
+      "title": "Creative coding from algoraves to quantum computing",
+      "date": "2026-12-10",
+      "reason": "[Claude API Evaluation] アルゴリズミックアートやクリエイティブコーディングから量子コンピューティングまでを扱う技術者インタビューで、技術領域の広がりや学習姿勢には興味深さがあります。一方で、具体的な研究成果、製品発表、アーキテクチャ上の革新、実装手法などは示されておらず、ニュースとしての即時的な影響範囲は限定的です。量子コンピューティングという先端テーマを含むため一般的なイ"
+    },
+    "e4059941173c1fa0fc9615111d93e4f2": {
+      "score": 33,
+      "title": "Dependabot self-hosted runners will require Docker 23+",
+      "date": "2026-12-10",
+      "reason": "[Claude API Evaluation] DependabotのセルフホストRunner利用者にDocker Engine 23.0.0以上を求める互換性・運用要件の変更です。対象環境ではアップグレード計画やイメージ取得方法の確認が必要になる一方、技術革新やアーキテクチャの大幅な進展ではなく、GitHub Actions／Dependabot運用上の告知にとどまります。影響範囲は該当するセル"
+    },
+    "a83519dcb8e30a42884e0dbd090f884d": {
+      "score": 35,
+      "title": "October 19, 2026",
+      "date": "2026-12-10",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2の更新ですが、内容は依存パッケージの更新と、Jupyter Serverのターミナル設定がDataprocプラグイン設定を上書きする問題の修正が中心です。開発環境の安定性やコンテナ起動時の設定適用には有用ですが、アーキテクチャの革新や新機能、業界への大きな影響は限定的です。また、既に取り上げ済みの"
+    },
+    "e344f5867c19c1d19624a1664ce0a2d5": {
+      "score": 30,
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "date": "2026-12-10",
+      "reason": "[Claude API Evaluation] NVIDIAの輸出規制、中国市場、ネオクラウド事業に関する公式開示であり、半導体・AIインフラの供給やクラウド事業者の調達戦略には影響します。一方で、新しい技術やアーキテクチャの発表ではなく、主題は事業リスク、規制対応、販売見通しです。エンジニアにとってはインフラ選定やサプライチェーンリスクを考える材料になるものの、技術革新としての重要度は限定的です"
+    },
+    "8880cdb5db644a8a21fa62f648beb586": {
+      "score": 47,
+      "title": "OpenAI's ChatGPT text watermark is too unreliable for everyday use",
+      "date": "2026-12-10",
+      "reason": "[Claude API Evaluation] 生成AIテキストの出所検証に関する実証的な技術評価であり、改変に対する検出耐性や検出精度と文章品質のトレードオフが具体的に示されている点は重要です。一方で、既存技術の信頼性に関する検証であり、基盤モデルやアーキテクチャの画期的な進化ではありません。また、OpenAI・モデル関連の既出テーマと近く、同じ話題として20点減点しました。 [Editoria"
+    }
+  },
+  "outputs": {
+    "blog_path": "out/2026-12-10/blog.md",
+    "show_notes_path": "out/2026-12-10/show_notes.md",
+    "script_path": "out/2026-12-10/script_2hosts.md",
+    "audio_path": "out/2026-12-10/episode_audio.wav",
+    "video_full_path": null,
+    "note_draft_path": "out/2026-12-10/note_draft.md",
+    "eyecatch_path": null,
+    "chapters_path": "out/2026-12-10/chapters.json"
+  },
+  "cost": {
+    "llm": [
+      {
+        "model": "gpt-5.6-luna",
+        "calls": 36,
+        "input_tokens": 35812,
+        "output_tokens": 11329,
+        "cost_usd": 0.020757
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "calls": 21,
+        "input_tokens": 49703,
+        "output_tokens": 9948,
+        "cost_usd": 0.198886
+      },
+      {
+        "model": "gpt-6-luna",
+        "calls": 6,
+        "input_tokens": 112503,
+        "output_tokens": 1443,
+        "cost_usd": 0.011972
+      }
+    ],
+    "tts": {
+      "chars": 4515,
+      "audio_sec": 665.8,
+      "cost_usd": 0.12839
+    },
+    "openai_tts_details": [],
+    "total_cost_usd": 0.470005
+  }
+}

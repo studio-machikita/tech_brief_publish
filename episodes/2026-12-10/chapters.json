@@ -1,0 +1,42 @@
+[
+  {
+    "start_sec": 0.0,
+    "title": "オープニング",
+    "url": null
+  },
+  {
+    "start_sec": 21.36,
+    "title": "Enable safe agentic payments through your agent with AgentCore payments",
+    "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/"
+  },
+  {
+    "start_sec": 113.21,
+    "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+    "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"
+  },
+  {
+    "start_sec": 213.29,
+    "title": "Meta brings the foundation model approach behind modern AI to brain research",
+    "url": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/"
+  },
+  {
+    "start_sec": 317.72,
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+  },
+  {
+    "start_sec": 426.94,
+    "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+    "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/"
+  },
+  {
+    "start_sec": 577.57,
+    "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+    "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
+  },
+  {
+    "start_sec": 677.52,
+    "title": "エンディング",
+    "url": null
+  }
+]
