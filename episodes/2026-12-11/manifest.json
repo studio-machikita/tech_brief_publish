@@ -1,0 +1,379 @@
+{
+  "date": "2026-12-11",
+  "episode_date_local": "2026-12-11",
+  "content_snapshot_date": "2026-12-11",
+  "show_length_sec": 750,
+  "audio_size": 12012716,
+  "generated_at": "2026-12-11T10:13:10.323256+00:00",
+  "is_mock": false,
+  "picks": [
+    {
+      "item_id": "item-b042d2e5",
+      "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+      "title_ja": "Google、「Gemini Transcribe 1」と「Gemini Transcribe Live 1」を公開 低価格化と誤り削減を実現",
+      "one_liner": "Googleが安く正確な音声認識2モデルを公開",
+      "fingerprint": "b042d2e52fff59405370bfe8ad360fae",
+      "score": 83,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder"
+      ]
+    },
+    {
+      "item_id": "item-0f306d3e",
+      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+      "title_ja": "元特殊部隊員の創業者ら、軍事戦術を災害対応に活用するため2,450万ドルを調達",
+      "one_liner": "元特殊部隊の創業者が山火事対策で245万ドル調達",
+      "fingerprint": "0f306d3e4645ffc86905191908bc35a6",
+      "score": 72,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "item_id": "item-2c87d76e",
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "title_ja": "評価結果は設計上の選択による産物なのか?生成AIによる履歴書スクリーニングの監査調査から得られた教訓",
+      "one_liner": "AI採用評価の結果は設計次第で変わる",
+      "fingerprint": "2c87d76e082d928e15a544c9499facdb",
+      "score": 67,
+      "allowed_action": "FULLTEXT_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows FULLTEXT_SUMMARY.",
+      "source_names": [
+        "arXiv CS.AI"
+      ]
+    },
+    {
+      "item_id": "item-5c5b6a28",
+      "title": "Broadcom Posts Better Than Projected Q4 Growth",
+      "title_ja": "ブロードコム、第4四半期は予想を上回る成長",
+      "one_liner": "Broadcomの売上が倍増、AI向けが急成長",
+      "fingerprint": "5c5b6a281306e3c011a35157aa50f9fe",
+      "score": 60,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Information"
+      ]
+    },
+    {
+      "item_id": "item-a96b8fee",
+      "title": "C# FFI, conectando con el mundo exterior",
+      "title_ja": "C# FFI:外部の世界との接続",
+      "one_liner": "C#からCの関数を呼ぶ最小手順の解説",
+      "fingerprint": "a96b8fee9d86aa2fe6b780bd08d985c9",
+      "score": 55,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Dev.to"
+      ]
+    },
+    {
+      "item_id": "item-a2ed18ee",
+      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "title_ja": "JamfがAmazon Bedrock AgentCoreでエージェント型AIアシスタントを構築した方法",
+      "one_liner": "JamfがAWSでAIアシスタントを本番運用",
+      "fingerprint": "a2ed18ee918d5898f5657f48a11becaa",
+      "score": 54,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "AWS Machine Learning",
+        "AWS Machine Learning",
+        "AWS Machine Learning"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item_id": "item-2abeb899",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Build conversational voice agents on WebRTC with Amazon IVS"
+    },
+    {
+      "item_id": "item-47ce2d29",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Programmatic tool calling in GitHub Copilot"
+    },
+    {
+      "item_id": "item-14a986a8",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal"
+    },
+    {
+      "item_id": "item-57bb1565",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija"
+    },
+    {
+      "item_id": "item-238a2fbf",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "An update on independent evaluators"
+    },
+    {
+      "item_id": "item-a83519dc",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 19, 2026"
+    },
+    {
+      "item_id": "item-885a549d",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Investing in San Francisco"
+    },
+    {
+      "item_id": "item-d54d6ca7",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Issue statuses and repository boards preview improvements"
+    },
+    {
+      "item_id": "item-ba30a074",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "How to Make Real Pixel Art Games with AI | Mopan"
+    },
+    {
+      "item_id": "item-8a955363",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Undersea Infrastructure Is Exposed: Fincantieri"
+    },
+    {
+      "item_id": "item-a7fe7915",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 11, 2026"
+    },
+    {
+      "item_id": "item-53b5e5c4",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Honoring human rights defenders"
+    },
+    {
+      "item_id": "item-a6f490fb",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "GitHub availability report: November 2026"
+    },
+    {
+      "item_id": "item-f4af8b57",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Policy"
+    },
+    {
+      "item_id": "item-ccf7428c",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says."
+    },
+    {
+      "item_id": "item-20cee018",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "This Chinese ‘Copycat’ EV Is Banned From Europe"
+    },
+    {
+      "item_id": "item-0928b1e5",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Update on the May 2026 GitHub security incident"
+    },
+    {
+      "item_id": "item-0b8b2336",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81"
+    }
+  ],
+  "score_cache": {
+    "0b8b2336577bedd00d349849809a553c": {
+      "score": 2,
+      "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
+      "date": "2026-12-11",
+      "reason": "[Claude API Evaluation] 音楽家ドン・マクリーンの訃報であり、AI、ソフトウェア、クラウド、プログラミング言語などの技術分野との関連がありません。一般消費者向けデジタル製品の記事よりもさらに技術的 relevance が低いため、最低水準のスコアです。"
+    },
+    "885a549d9a1ea4fd445847b4c33344ac": {
+      "score": 38,
+      "title": "Investing in San Francisco",
+      "date": "2026-12-11",
+      "reason": "[Claude API Evaluation] OpenAIによる最大1億ドルの融資は、サンフランシスコの住宅供給や地域社会に影響する重要な投資ですが、AIモデルやソフトウェア技術、クラウド基盤の革新ではありません。エンジニアにとっての直接的な技術的影響は限定的で、主に企業の社会的投資・都市政策に関するニュースです。既出のOpenAI関連話題とは異なる新展開のため、キーワード重複による減点は適用し"
+    },
+    "f4af8b5789576c000ce9105b25609bd6": {
+      "score": 26,
+      "title": "Policy",
+      "date": "2026-12-10",
+      "reason": "[ScoreCache 2026-12-10] [Claude API Evaluation] タイトルが「Policy」のみで、具体的な対象、変更内容、技術的影響、実施主体が示されていません。政策・規制関連の話題は評価基準上スコアが低めであり、AIやクラウド、プログラミング言語などの技術革新との関連も確認できないため、重要度を低く評価します。 [Editorial: AI-focused sou"
+    },
+    "a2ed18ee918d5898f5657f48a11becaa": {
+      "score": 54,
+      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "date": "2026-12-11",
+      "reason": "[Claude API Evaluation] AWS上で実運用されるエージェント型AIアシスタントの構築事例であり、自然言語によるデバイス管理、マルチテナントセキュリティ、可観測性、スケーリングなど、エンジニアにとって具体的なアーキテクチャ知見があります。一方で、AI、Amazon、Agent、AgentCoreなど直近に取り上げ済みのキーワードと同じ領域・角度の記事で、新規技術の発表というより"
+    },
+    "0928b1e5c4c487a6be659a4e83bc8916": {
+      "score": 21,
+      "title": "Update on the May 2026 GitHub security incident",
+      "date": "2026-12-11",
+      "reason": "[Claude API Evaluation] GitHubのセキュリティインシデントについて、根本原因・影響範囲・再発防止策を明らかにする事後報告であり、開発者やOSS運用への実務的な重要性はあります。ただし、技術革新や新しいアーキテクチャの発表ではなく、セキュリティ運用に関するニュースのため評価は低めです。さらに、既に取り上げ済みの「GitHub」関連トピックと同一角度の続報に当たり、重複分と"
+    },
+    "d54d6ca724d59f0ff792fdee58e372cc": {
+      "score": 38,
+      "title": "Issue statuses and repository boards preview improvements",
+      "date": "2026-12-11",
+      "reason": "[Claude API Evaluation] GitHubのIssue statusesとrepository boardsに関する公開プレビュー改善で、開発チームの課題管理やリポジトリ運用の利便性向上には寄与しますが、基盤技術や開発言語を変えるほどの革新性・影響範囲は限定的です。また、既出キーワードであるGitHubに直接関連する続報ですが、明確な大規模機能刷新というよりプレビュー段階の改善で"
+    },
+    "a7fe7915fd65b82ac63f88c5832a5ce0": {
+      "score": 34,
+      "title": "October 11, 2026",
+      "date": "2026-12-11",
+      "reason": "[Claude API Evaluation] Agent Platform Workbenchという名称はAIエージェント関連ですが、今回の内容は新機能や技術革新ではなく、依存パッケージの更新とpyOpenSSL／cryptographyのバージョン不整合によるgcloud・gsutilの起動障害修正が中心です。実運用上は有用なリリースですが、影響範囲と新規性は限定的です。また、既出の「agen"
+    },
+    "14a986a8063b56c4dd20b1121e399ce0": {
+      "score": 43,
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "date": "2026-12-11",
+      "reason": "[Claude API Evaluation] AIエージェントがWhatsAppから排除されることを受け、独自アプリへ移行する動きは、エージェントの配布経路やプラットフォーム依存性を考えるうえで重要です。ただし、基盤モデルやアーキテクチャの革新ではなく、主にサービス展開とプラットフォームポリシーへの対応です。既出のAI・エージェント関連テーマと近いため新規性は限定的ですが、WhatsApp以外の"
+    },
+    "b042d2e52fff59405370bfe8ad360fae": {
+      "score": 83,
+      "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+      "date": "2026-12-11",
+      "reason": "[Claude API Evaluation] 音声認識に特化したGeminiモデルの新リリースであり、従来比で最大36%のコスト削減、低い単語誤り率、リアルタイム処理性能の向上が示されている点は、音声AIを組み込むアプリケーションや業務システムに実務的な影響があります。特にストリーミング音声認識で高いベンチマーク順位を獲得しているため、コールセンター、会議記録、音声エージェントなどの導入コスト低"
+    },
+    "ccf7428c1cd2c14738c4af92bb431fea": {
+      "score": 24,
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "date": "2026-12-11",
+      "reason": "[Claude API Evaluation] AIを組み込んだスマートグラスなどの新しいフォームファクターは技術的には興味深いものの、現時点では2027年発売予定という予告と「顧客が望んでいる」という発言にとどまり、製品仕様や実装方式、開発者向け基盤などの具体性がありません。主に一般消費者向けガジェットの話題であり、業界のアーキテクチャやソフトウェア開発を大きく変える内容ではないため低評価です。"
+    },
+    "20cee0187dd509b35898d090f5ee669f": {
+      "score": 24,
+      "title": "This Chinese ‘Copycat’ EV Is Banned From Europe",
+      "date": "2026-12-11",
+      "reason": "[Claude API Evaluation] 欧州での自動車デザインを巡る知的財産訴訟と販売禁止に関する法務・規制ニュースであり、AIやソフトウェア、クラウド、ロボティクスなどの技術革新を直接扱っていません。自動車メーカーの製品設計や競争環境には影響しますが、エンジニアリングの新規性や技術基盤への波及は限定的なため、低めに評価します。"
+    },
+    "8a955363e5f7a48a4f9f7239b3090774": {
+      "score": 37,
+      "title": "Undersea Infrastructure Is Exposed: Fincantieri",
+      "date": "2026-12-11",
+      "reason": "[Claude API Evaluation] 海底ケーブルや港湾など重要インフラの脆弱性は社会的・地政学的な影響が大きい一方、記事の中心は警告と事業方針の説明であり、具体的な製品発表や技術成果ではありません。自律システム、センサー、ソフトウェアを組み合わせた将来のハイブリッド艦隊という点はエンジニアリング上の発展性がありますが、実装方式や導入規模、技術的ブレークスルーが明確でないため、中程度の評"
+    },
+    "5c5b6a281306e3c011a35157aa50f9fe": {
+      "score": 60,
+      "title": "Broadcom Posts Better Than Projected Q4 Growth",
+      "date": "2026-12-11",
+      "reason": "[Claude API Evaluation] BroadcomのAIチップ事業が前年比245%増の222億ドルに達し、AIインフラ需要の規模と成長速度を示す重要な決算です。特に、GPU以外のカスタムASICやネットワーク半導体が大規模なAIシステムを支えている点は、データセンターのアーキテクチャやサプライチェーンに影響します。一方で、技術仕様や新製品の発表ではなく、既存のAIブームを裏付ける業績"
+    },
+    "2c87d76e082d928e15a544c9499facdb": {
+      "score": 67,
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "date": "2026-12-11",
+      "reason": "[Claude API Evaluation] 生成AIによる履歴書スクリーニングのジェンダー・人種バイアス評価について、40本の研究を横断分析し、プロンプトやデータ、評価設計などの研究者の設計 choices が結論を大きく左右し得ることを示す点は重要です。AI評価の再現性、公平性、ベンチマーク設計に影響する実務的な示唆があります。一方で、基盤モデルやアーキテクチャの技術革新ではなく、既存研究の"
+    },
+    "57bb1565ee10048da716acbcd7455c15": {
+      "score": 43,
+      "title": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+      "date": "2026-12-11",
+      "reason": "[Claude API Evaluation] モロッコ方言Darijaにおけるフランス語・アラビア文字・Arabiziのコードスイッチングを対象にした、ネイティブレビュー済みのLLM評価ベンチマークは、実利用に近い多言語性能を測る点で技術的な新規性があります。ただし、対象は60件の小規模な診断ベンチマークで、モデル自体の革新や業界全体を変える実装ではありません。また、直近に取り上げ済みのAI・L"
+    },
+    "a96b8fee9d86aa2fe6b780bd08d985c9": {
+      "score": 55,
+      "title": "C# FFI, conectando con el mundo exterior",
+      "date": "2026-12-11",
+      "reason": "[Claude API Evaluation] C#からCなどのネイティブライブラリを呼び出すFFIの基本を、LibraryImport、共有ライブラリのビルド、csprojでの配置まで具体的なコードで解説しており、.NET開発者にとって実用性があります。特にマネージドコードとネイティブコードを接続する相互運用は、性能最適化や既存Cライブラリの活用に重要です。一方で、内容は新しい技術革新や大規模な"
+    },
+    "ba30a074d9738cbcf7b14c424e973a57": {
+      "score": 38,
+      "title": "How to Make Real Pixel Art Games with AI | Mopan",
+      "date": "2026-12-11",
+      "reason": "[Claude API Evaluation] AIを活用してピクセルアートゲームを制作する開発体験を扱った記事で、クリエイティブな実例としては興味深いものの、新しいモデルや技術基盤、アーキテクチャの発表ではありません。GitHubおよびAIを軸にした内容で、既出テーマとの重複が大きいため減点しました。 [Editorial: AI-focused source +6; AI/SaaS topic"
+    },
+    "53b5e5c48903fad4311576b47b21abb5": {
+      "score": 34,
+      "title": "Honoring human rights defenders",
+      "date": "2026-12-11",
+      "reason": "[Claude API Evaluation] AIに関する内容ではあるものの、技術革新や新機能の発表ではなく、人権擁護者向けのアカウント保護・データ管理・懸念報告といった安全利用ガイダンスが中心です。セキュリティや運用ルール寄りのニュースで、既出キーワードのAIやOpenAIにも関連するため、重複分を考慮して低めに評価します。 [Editorial: AI-focused source +6; "
+    },
+    "238a2fbf2f445d77512a73b55f193937": {
+      "score": 42,
+      "title": "An update on independent evaluators",
+      "date": "2026-12-11",
+      "reason": "[Claude API Evaluation] 独立評価者に関するアップデートは、AIシステムの透明性・品質評価・第三者検証に関わる可能性があるものの、タイトルだけでは具体的な技術革新や影響範囲を判断できません。評価基盤や運用プロセスの改善であればエンジニアに一定の意義はありますが、現時点では業界の前提を変える発表とは言い難く、具体性不足を考慮して中低位にしました。 [Editorial: AI-"
+    },
+    "2abeb899b9e80eb5502a3d6aae808a8e": {
+      "score": 54,
+      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
+      "date": "2026-12-11",
+      "reason": "[Claude API Evaluation] WebRTC、Amazon IVS、Amazon Bedrock、Nova 2.5 Sonicを組み合わせ、低遅延の音声エージェントをLinux/Goサービスとして実装する具体性は高く、リアルタイム音声アプリケーションの開発者には有用です。一方で、既存サービスを組み合わせた実装ガイドであり、業界の前提を変える新技術や大規模なアーキテクチャ革新ではあり"
+    },
+    "a6f490fb397d0bc8104e1f1ff67738d8": {
+      "score": 33,
+      "title": "GitHub availability report: November 2026",
+      "date": "2026-12-11",
+      "reason": "[Claude API Evaluation] GitHubの可用性に関する月次障害報告であり、開発者にとって運用信頼性や障害傾向を把握する実務的な価値はあります。ただし、新技術やアーキテクチャの革新ではなく、障害・サービス運用に関する定期報告です。さらに既出キーワードのGitHubに該当し、同テーマの続報として新規性も限定的なため、基礎評価から減点しました。 [Editorial: AI-foc"
+    },
+    "47ce2d291a9426741b222783ce6f5cc1": {
+      "score": 49,
+      "title": "Programmatic tool calling in GitHub Copilot",
+      "date": "2026-12-11",
+      "reason": "[Claude API Evaluation] GitHub Copilotにプログラムからツールを呼び出す機能が追加され、CLI、IDE、アプリ、SDKへ展開される点は、開発者向けエージェントの拡張性や自動化に直結する実用的な進展です。一方で、現時点ではパブリックプレビューであり、既存のCopilotやエージェント関連機能の延長線上にあります。さらに、直近放送済みのGitHub、Copilot、"
+    },
+    "a83519dcb8e30a42884e0dbd090f884d": {
+      "score": 41,
+      "title": "October 19, 2026",
+      "date": "2026-12-11",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2のリリースノートですが、内容は上流依存パッケージの更新と、Jupyter Serverのターミナル設定がDataprocプラグイン設定を上書きする不具合の修正に限定されています。開発・運用上の安定性には寄与するものの、新しいアーキテクチャやAI機能、主要技術の進化を示す発表ではなく、影響範囲も限定"
+    },
+    "0f306d3e4645ffc86905191908bc35a6": {
+      "score": 72,
+      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+      "date": "2026-12-11",
+      "reason": "[Claude API Evaluation] 軍事由来の運用ノウハウと自律誘導型の投下デバイスを組み合わせ、初期消火という明確な課題に取り組むロボティクス系スタートアップの資金調達で、新規性と社会的インパクトは高いです。特に、上空から水や泡のキャニスターを高精度に投下するには、飛行制御、位置推定、対象認識、通信、耐環境性など複数の技術統合が必要です。一方で、現時点では資金調達と構想段階のニュース"
+    }
+  },
+  "outputs": {
+    "blog_path": "out/2026-12-11/blog.md",
+    "show_notes_path": "out/2026-12-11/show_notes.md",
+    "script_path": "out/2026-12-11/script_2hosts.md",
+    "audio_path": "out/2026-12-11/episode_audio.wav",
+    "video_full_path": null,
+    "note_draft_path": "out/2026-12-11/note_draft.md",
+    "eyecatch_path": null,
+    "chapters_path": "out/2026-12-11/chapters.json"
+  },
+  "cost": {
+    "llm": [
+      {
+        "model": "gpt-5.6-luna",
+        "calls": 35,
+        "input_tokens": 28433,
+        "output_tokens": 10686,
+        "cost_usd": 0.01851
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "calls": 21,
+        "input_tokens": 51444,
+        "output_tokens": 10264,
+        "cost_usd": 0.205528
+      },
+      {
+        "model": "gpt-6-luna",
+        "calls": 6,
+        "input_tokens": 109127,
+        "output_tokens": 2168,
+        "cost_usd": 0.011997
+      }
+    ],
+    "tts": {
+      "chars": 4829,
+      "audio_sec": 706.6,
+      "cost_usd": 0.136271
+    },
+    "openai_tts_details": [],
+    "total_cost_usd": 0.482305
+  }
+}

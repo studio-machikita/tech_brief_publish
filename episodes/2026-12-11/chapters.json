@@ -1,0 +1,42 @@
+[
+  {
+    "start_sec": 0.0,
+    "title": "オープニング",
+    "url": null
+  },
+  {
+    "start_sec": 22.66,
+    "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+    "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/"
+  },
+  {
+    "start_sec": 136.04,
+    "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+    "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/"
+  },
+  {
+    "start_sec": 227.16,
+    "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+    "url": "https://arxiv.org/abs/2612.15599"
+  },
+  {
+    "start_sec": 360.78,
+    "title": "Broadcom Posts Better Than Projected Q4 Growth",
+    "url": "https://www.theinformation.com/briefings/broadcom-posts-better-projected-q4-growth"
+  },
+  {
+    "start_sec": 474.76,
+    "title": "C# FFI, conectando con el mundo exterior",
+    "url": "https://dev.to/baltasarq/c-ffi-conectando-con-el-mundo-exterior-1c2h"
+  },
+  {
+    "start_sec": 617.22,
+    "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/"
+  },
+  {
+    "start_sec": 720.33,
+    "title": "エンディング",
+    "url": null
+  }
+]

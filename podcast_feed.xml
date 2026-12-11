@@ -25,6 +25,76 @@
     <itunes:type>episodic</itunes:type>
     <podcast:guid>c8740be2-51f9-4580-b870-b33d3c21aa21</podcast:guid>
     <item>
+      <title>#252 Google、「Gemini Transcribe 1」と「Gemini Transcribe Live 1」を公開 …</title>
+      <description>Tech News Radio Show Notes - #252 (2026-12-11)
+
+エピソード情報
+• エピソード: #252
+• 日付: 2026-12-11
+• 尺: 約 12 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors (https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/)
+• Ex-special forces founders raise $24.5M to bring military tactics to disasters (https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/)
+• Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening (https://arxiv.org/abs/2612.15599)
+
+注目の深掘り
+• Broadcom Posts Better Than Projected Q4 Growth (https://www.theinformation.com/briefings/broadcom-posts-better-projected-q4-growth)
+
+小ネタ・その他
+• C# FFI, conectando con el mundo exterior (https://dev.to/baltasarq/c-ffi-conectando-con-el-mundo-exterior-1c2h)
+• How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore (https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/)
+• How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore (https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/)
+• How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore (https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/)</description>
+      <enclosure url="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-11/episode_audio.mp3" length="12012716" type="audio/mpeg" />
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">Studio Machikita-2026-12-11</guid>
+      <itunes:duration>12:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>Google、「Gemini Transcribe 1」と「Gemini Transcribe Live 1」を公開 …</itunes:title>
+      <itunes:episode>252</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>Tech News Radio Show Notes - #252 (2026-12-11)
+
+エピソード情報
+• エピソード: #252
+• 日付: 2026-12-11
+• 尺: 約 12 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors (https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/)
+• Ex-special forces founders raise $24.5M to bring military tactics to disasters (https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/)
+• Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening (https://arxiv.org/abs/2612.15599)
+
+注目の深掘り
+• Broadcom Posts Better Than Projected Q4 Growth (https://www.theinformation.com/briefings/broadcom-posts-better-projected-q4-growth)
+
+小ネタ・その他
+• C# FFI, conectando con el mundo exterior (https://dev.to/baltasarq/c-ffi-conectando-con-el-mundo-exterior-1c2h)
+• How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore (https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/)
+• How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore (https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/)
+• How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore (https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/)</itunes:summary>
+      <link>https://technewsradio.tokyo/episodes/2026-12-11/index.html</link>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="オープニング" />
+        <psc:chapter start="00:00:22.660" title="Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors" href="https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/" />
+        <psc:chapter start="00:02:16.040" title="Ex-special forces founders raise $24.5M to bring military tactics to disasters" href="https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/" />
+        <psc:chapter start="00:03:47.160" title="Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening" href="https://arxiv.org/abs/2612.15599" />
+        <psc:chapter start="00:06:00.780" title="Broadcom Posts Better Than Projected Q4 Growth" href="https://www.theinformation.com/briefings/broadcom-posts-better-projected-q4-growth" />
+        <psc:chapter start="00:07:54.760" title="C# FFI, conectando con el mundo exterior" href="https://dev.to/baltasarq/c-ffi-conectando-con-el-mundo-exterior-1c2h" />
+        <psc:chapter start="00:10:17.220" title="How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore" href="https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/" />
+        <psc:chapter start="00:12:00.330" title="エンディング" />
+      </psc:chapters>
+    </item>
+    <item>
       <title>#251 AgentCore paymentsで、エージェントによる安全な自律型決済を実現 ほか</title>
       <description>Tech News Radio Show Notes - #251 (2026-12-10)
 
