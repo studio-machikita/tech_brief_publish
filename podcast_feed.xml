@@ -25,6 +25,74 @@
     <itunes:type>episodic</itunes:type>
     <podcast:guid>c8740be2-51f9-4580-b870-b33d3c21aa21</podcast:guid>
     <item>
+      <title>#253 マツダとOpenAI:エージェントが「ショックアブソーバー」部品を設計、シミュレーションで空気抵抗を9.3%低減 ほか</title>
+      <description>Tech News Radio Show Notes - #253 (2026-12-12)
+
+エピソード情報
+• エピソード: #253
+• 日付: 2026-12-12
+• 尺: 約 11 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• مازدا وأوبن إيه آي: وكيل صمّم قطعة «ماصّة للصدمة» وقلّل مقاومة الهواء 9.3% في المحاكاة (https://dev.to/manadgertech/mzd-wwbn-yh-ay-wkyl-smwm-qt-msw-llsdm-wqlwl-mqwm-lhw-93-fy-lmhk-5a95)
+• Zoox co-founder’s newest project is a shape-shifting delivery robot (https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/)
+• Introducing Claude Managed Agents for Amazon Bedrock (preview) (https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/)
+
+注目の深掘り
+• Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029 (https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/)
+
+小ネタ・その他
+• GPT-6.3 Astra in GitHub Copilot (https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/)
+• GPT-6.3 Astra in GitHub Copilot (https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/)
+• Midjourney is back with a major V9 update to its AI image generator (https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/)</description>
+      <enclosure url="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-12/episode_audio.mp3" length="11478956" type="audio/mpeg" />
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">Studio Machikita-2026-12-12</guid>
+      <itunes:duration>11:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>マツダとOpenAI:エージェントが「ショックアブソーバー」部品を設計、シミュレーションで空気抵抗を9.3%低減 ほか</itunes:title>
+      <itunes:episode>253</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>Tech News Radio Show Notes - #253 (2026-12-12)
+
+エピソード情報
+• エピソード: #253
+• 日付: 2026-12-12
+• 尺: 約 11 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• مازدا وأوبن إيه آي: وكيل صمّم قطعة «ماصّة للصدمة» وقلّل مقاومة الهواء 9.3% في المحاكاة (https://dev.to/manadgertech/mzd-wwbn-yh-ay-wkyl-smwm-qt-msw-llsdm-wqlwl-mqwm-lhw-93-fy-lmhk-5a95)
+• Zoox co-founder’s newest project is a shape-shifting delivery robot (https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/)
+• Introducing Claude Managed Agents for Amazon Bedrock (preview) (https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/)
+
+注目の深掘り
+• Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029 (https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/)
+
+小ネタ・その他
+• GPT-6.3 Astra in GitHub Copilot (https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/)
+• GPT-6.3 Astra in GitHub Copilot (https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/)
+• Midjourney is back with a major V9 update to its AI image generator (https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/)</itunes:summary>
+      <link>https://technewsradio.tokyo/episodes/2026-12-12/index.html</link>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="オープニング" />
+        <psc:chapter start="00:00:21.210" title="مازدا وأوبن إيه آي: وكيل صمّم قطعة «ماصّة للصدمة» وقلّل مقاومة الهواء 9.3% في المحاكاة" href="https://dev.to/manadgertech/mzd-wwbn-yh-ay-wkyl-smwm-qt-msw-llsdm-wqlwl-mqwm-lhw-93-fy-lmhk-5a95" />
+        <psc:chapter start="00:02:07.660" title="Zoox co-founder’s newest project is a shape-shifting delivery robot" href="https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/" />
+        <psc:chapter start="00:04:02.600" title="Introducing Claude Managed Agents for Amazon Bedrock (preview)" href="https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/" />
+        <psc:chapter start="00:05:48.130" title="Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029" href="https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/" />
+        <psc:chapter start="00:07:41.840" title="GPT-6.3 Astra in GitHub Copilot" href="https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/" />
+        <psc:chapter start="00:09:39.500" title="Midjourney is back with a major V9 update to its AI image generator" href="https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/" />
+        <psc:chapter start="00:11:26.710" title="エンディング" />
+      </psc:chapters>
+    </item>
+    <item>
       <title>#252 Google、「Gemini Transcribe 1」と「Gemini Transcribe Live 1」を公開 …</title>
       <description>Tech News Radio Show Notes - #252 (2026-12-11)
 

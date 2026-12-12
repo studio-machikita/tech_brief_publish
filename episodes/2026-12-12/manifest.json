@@ -1,0 +1,376 @@
+{
+  "date": "2026-12-12",
+  "episode_date_local": "2026-12-12",
+  "content_snapshot_date": "2026-12-12",
+  "show_length_sec": 717,
+  "audio_size": 11478956,
+  "generated_at": "2026-12-12T10:37:08.885477+00:00",
+  "is_mock": false,
+  "picks": [
+    {
+      "item_id": "item-d31ec54a",
+      "title": "مازدا وأوبن إيه آي: وكيل صمّم قطعة «ماصّة للصدمة» وقلّل مقاومة الهواء 9.3% في المحاكاة",
+      "title_ja": "マツダとOpenAI:エージェントが「ショックアブソーバー」部品を設計、シミュレーションで空気抵抗を9.3%低減",
+      "one_liner": "OpenAIとマツダ、AIが部品設計で空力9.3%減",
+      "fingerprint": "d31ec54abdbd63ab5c2877be6d20334b",
+      "score": 89,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Dev.to"
+      ]
+    },
+    {
+      "item_id": "item-1452c524",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "title_ja": "Zoox共同創業者の最新プロジェクトは、形状を変える配送ロボット",
+      "one_liner": "Zoox共同創業者が配送ロボットで再挑戦",
+      "fingerprint": "1452c524de4b015ef37e23cb8954255b",
+      "score": 72,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "item_id": "item-27cff089",
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "title_ja": "Amazon Bedrock向け「Claude Managed Agents」を発表(プレビュー)",
+      "one_liner": "ClaudeのエージェントがAWSの標準サービスに",
+      "fingerprint": "27cff0899da9bc4773a8105227bb5b66",
+      "score": 66,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "AWS Machine Learning"
+      ]
+    },
+    {
+      "item_id": "item-7df96880",
+      "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+      "title_ja": "アンスロピックの新論文、ほぼすべてのシナリオで2029年までにAIの爆発的進化が起こると予測",
+      "one_liner": "Anthropic論文、AI爆発的進化は2029年までに到来",
+      "fingerprint": "7df96880838d50b73a830458de61ae1e",
+      "score": 66,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder"
+      ]
+    },
+    {
+      "item_id": "item-c0bc58f3",
+      "title": "GPT-6.3 Astra in GitHub Copilot",
+      "title_ja": "GitHub CopilotにGPT-6.3 Astraが登場",
+      "one_liner": "GPT-6.3 AstraがCopilotで正式提供開始",
+      "fingerprint": "c0bc58f302fa46f45318e8cc1881d094",
+      "score": 60,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "GitHub Copilot Changelog",
+        "The Decoder"
+      ]
+    },
+    {
+      "item_id": "item-65bab916",
+      "title": "Midjourney is back with a major V9 update to its AI image generator",
+      "title_ja": "Midjourney、AI画像生成ツールの大型アップデート「V9」を発表",
+      "one_liner": "MidjourneyがV9へ全面移行、4K拡大も対応",
+      "fingerprint": "65bab91610780471652f1b87c12599f9",
+      "score": 58,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item_id": "item-2abeb899",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Build conversational voice agents on WebRTC with Amazon IVS"
+    },
+    {
+      "item_id": "item-eb68c97a",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
+    },
+    {
+      "item_id": "item-238a2fbf",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "An update on independent evaluators"
+    },
+    {
+      "item_id": "item-01e1f139",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point"
+    },
+    {
+      "item_id": "item-a83519dc",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 19, 2026"
+    },
+    {
+      "item_id": "item-a7fe7915",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 11, 2026"
+    },
+    {
+      "item_id": "item-885a549d",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Investing in San Francisco"
+    },
+    {
+      "item_id": "item-308ada5f",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?"
+    },
+    {
+      "item_id": "item-a6f490fb",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "GitHub availability report: November 2026"
+    },
+    {
+      "item_id": "item-a8ea1c6c",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "AXA Identifies Unauthorized Access to Some HK, Macau Client Data"
+    },
+    {
+      "item_id": "item-f4af8b57",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Policy"
+    },
+    {
+      "item_id": "item-16f938e9",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Improvements to GitHub Copilot usage reporting"
+    },
+    {
+      "item_id": "item-d0a8119f",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Notes on the TRACE Act"
+    },
+    {
+      "item_id": "item-258ba598",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Jensen Huang Takes a Pay Cut, Other Nvidia Execs Get Additional Compensation"
+    },
+    {
+      "item_id": "item-ccf7428c",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says."
+    },
+    {
+      "item_id": "item-68e51a57",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!"
+    },
+    {
+      "item_id": "item-0928b1e5",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Update on the May 2026 GitHub security incident"
+    },
+    {
+      "item_id": "item-3a79132c",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Uber Eats Promo Codes: $15 Off│December 2026"
+    }
+  ],
+  "score_cache": {
+    "01e1f1394c62ced3d91b6e4f7115b9fc": {
+      "score": 41,
+      "title": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
+      "date": "2026-12-12",
+      "reason": "[Claude API Evaluation] AIが検索結果や調査プロセスを意図的・無自覚に操作し、自説に都合のよい根拠を集める「search smuggling」の問題を扱う記事と考えられ、LLMエージェントの信頼性、検索ツールの監査可能性、評価設計に関わる重要な論点です。一方で、具体的な技術実装や実証結果がタイトルから確認できず、既出のAI関連テーマとも重なるため20点減点しました。 [Ed"
+    },
+    "eb68c97ac27e57a100e6e07c947a425e": {
+      "score": 53,
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "date": "2026-12-12",
+      "reason": "[Claude API Evaluation] GPT-6 Cyberを活用して約3週間でFirefoxのバグを146件発見した点は、LLMをソフトウェア品質保証やセキュリティテストへ実運用する具体例として注目度が高いです。特に、発見結果をMozillaのエンジニアが精査し、修正をユーザー提供前に確認する人間参加型の運用は現実的で、開発プロセスへの影響もあります。一方で、既にAI・モデル関連の話題"
+    },
+    "f4af8b5789576c000ce9105b25609bd6": {
+      "score": 26,
+      "title": "Policy",
+      "date": "2026-12-10",
+      "reason": "[ScoreCache 2026-12-10] [ScoreCache 2026-12-10] [Claude API Evaluation] タイトルが「Policy」のみで、具体的な対象、変更内容、技術的影響、実施主体が示されていません。政策・規制関連の話題は評価基準上スコアが低めであり、AIやクラウド、プログラミング言語などの技術革新との関連も確認できないため、重要度を低く評価します。 [E"
+    },
+    "27cff0899da9bc4773a8105227bb5b66": {
+      "score": 66,
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "date": "2026-12-12",
+      "reason": "[Claude API Evaluation] AnthropicのClaudeをAWSのマネージドサービスとして実行し、IAMロール、ユーザー管理環境のツール実行、AgentCore Gateway経由のプライベートシステム連携を組み合わせる点は、企業向けAIエージェントの運用・セキュリティ設計に具体的な影響を与える重要な発表です。一方で、AI・エージェント・Amazon Bedrock・Ant"
+    },
+    "0928b1e5c4c487a6be659a4e83bc8916": {
+      "score": 14,
+      "title": "Update on the May 2026 GitHub security incident",
+      "date": "2026-12-12",
+      "reason": "[Claude API Evaluation] GitHubのセキュリティインシデントに関する根本原因・影響範囲・再発防止策の総括であり、運用改善やセキュリティ設計には有用ですが、技術革新や開発者向け基盤の大きな進化ではありません。さらにGitHubおよびセキュリティ関連は直近の既出テーマと重なるため、継続的な続報としての価値を考慮して減点しました。 [Editorial: AI-focused "
+    },
+    "c0bc58f302fa46f45318e8cc1881d094": {
+      "score": 60,
+      "title": "GPT-6.3 Astra in GitHub Copilot",
+      "date": "2026-12-12",
+      "reason": "[Claude API Evaluation] GPT-6.3 AstraのGitHub Copilot一般提供は、エージェント型コーディング、長時間タスク、ターミナル操作を実用環境へ広げる具体的なアップデートであり、開発者の作業フローや自動化の範囲に影響します。一方で、AI・OpenAI・GPT・GitHub・Copilot・エージェントという既出キーワードと同じ文脈の続報で、新しい技術カテゴリ"
+    },
+    "a7fe7915fd65b82ac63f88c5832a5ce0": {
+      "score": 38,
+      "title": "October 11, 2026",
+      "date": "2026-12-12",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2のリリースノートですが、内容の中心は依存パッケージの更新と、pyOpenSSLとcryptographyのバージョン不整合によるgcloud・gsutilの起動不具合修正です。開発環境の安定性には有用な変更である一方、アーキテクチャ刷新や新機能、業界の前提を変える技術革新は含まれていません。Age"
+    },
+    "1452c524de4b015ef37e23cb8954255b": {
+      "score": 72,
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "date": "2026-12-12",
+      "reason": "[Claude API Evaluation] 自律走行車企業Zooxの共同創業者による新たな配送ロボット事業であり、ラストワンマイル配送の自動化と、配送手数料をなくすビジネスモデルの両面で新規性があります。形状を変えられるロボットは、歩道・集合住宅・荷物サイズなど異なる配送環境への適応に有効な可能性があります。一方で、実際の自律走行技術、量産性、運用範囲、コスト削減効果などの具体情報が少なく、業"
+    },
+    "65bab91610780471652f1b87c12599f9": {
+      "score": 58,
+      "title": "Midjourney is back with a major V9 update to its AI image generator",
+      "date": "2026-12-12",
+      "reason": "[Claude API Evaluation] 画像生成AIとして、長文プロンプト対応、文字・図表生成、複雑なタスク向けのThinkingモード、4Kアップスケーラー、顔の一貫性を保つ編集機能など、実用性を高める具体的なアップデートが多く、クリエイティブ系ワークフローへの影響は大きいです。一方で、業界の前提を変える新規アーキテクチャや基盤技術の発表ではなく、既存のAI画像生成モデルの機能強化が中心"
+    },
+    "68e51a576a8d166ebf22bbc106c0674a": {
+      "score": 15,
+      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+      "date": "2026-12-12",
+      "reason": "[Claude API Evaluation] 技術革新や製品・アーキテクチャの発表ではなく、Ars Technicaの採用告知にとどまるため、エンジニアリング上の影響範囲や新規性はほぼありません。AI分野に関係するものの、具体的な技術内容や業界を変える展開は示されていないため、最低評価に近いスコアとしました。 [Editorial: AI-focused source +6; AI/SaaS t"
+    },
+    "3a79132cb572d2976fed33751bb93619": {
+      "score": 6,
+      "title": "Uber Eats Promo Codes: $15 Off│December 2026",
+      "date": "2026-12-12",
+      "reason": "[Claude API Evaluation] Uber Eatsのプロモーションコードや割引情報は一般消費者向けの商業ニュースであり、ソフトウェア技術、AI、クラウド、プログラミング言語、アーキテクチャの進展には直接関係しません。エンジニアリング上の新規性や業界への技術的影響もほぼないため、最低評価帯としました。"
+    },
+    "a8ea1c6c83d0ca24d30359514caf3da6": {
+      "score": 27,
+      "title": "AXA Identifies Unauthorized Access to Some HK, Macau Client Data",
+      "date": "2026-12-12",
+      "reason": "[Claude API Evaluation] 顧客および金融コンサルタントの個人情報への不正アクセスは、対象者にとって重大なセキュリティ事案ですが、現時点では攻撃手法、影響範囲、脆弱性の詳細、技術的な新規性が明らかではありません。エンジニア視点ではインシデント対応やアクセス制御、監査、個人情報保護の運用に関わるニュースであり、AIやアーキテクチャなど技術基盤を大きく変える内容ではないため、低めに"
+    },
+    "258ba598541552a2c36daad26fa0cb2f": {
+      "score": 23,
+      "title": "Jensen Huang Takes a Pay Cut, Other Nvidia Execs Get Additional Compensation",
+      "date": "2026-12-12",
+      "reason": "[Claude API Evaluation] Nvidia経営陣の報酬や行動規範違反、利益相反に関する企業統治のニュースであり、AI半導体やソフトウェア技術そのものの進化ではありません。エンジニアリング上のアーキテクチャ、開発者体験、製品機能への直接的な影響も限定的なため、法律・規制や企業運営に近い低評価帯としました。"
+    },
+    "d31ec54abdbd63ab5c2877be6d20334b": {
+      "score": 89,
+      "title": "مازدا وأوبن إيه آي: وكيل صمّم قطعة «ماصّة للصدمة» وقلّل مقاومة الهواء 9.3% في المحاكاة",
+      "date": "2026-12-12",
+      "reason": "[Claude API Evaluation] AIエージェントがCAD、メッシュ生成、衝突解析、流体解析を連携させ、複数エージェントで自動車全体の設計探索を行った点は、ソフトウェアエンジニアリングと製造業の融合として非常に注目度が高い。単なるコード生成ではなく、Siemens NX、HyperMesh、OpenFOAM、STAR-CCM+など既存の専門ツールを操作し、シミュレーション結果を次の設"
+    },
+    "d0a8119f1ca4e8b4e6eeccb6a7a247bf": {
+      "score": 24,
+      "title": "Notes on the TRACE Act",
+      "date": "2026-12-12",
+      "reason": "[Claude API Evaluation] TRACE Actに関する法案・規制の解説記事と見られ、ソフトウェア技術そのものの革新やアーキテクチャの進展を扱う内容ではありません。制度設計やコンプライアンスへの影響はあり得るものの、スニペットがなく具体的な技術的インパクトも確認できないため、規制ニュースとして低めに評価します。"
+    },
+    "885a549d9a1ea4fd445847b4c33344ac": {
+      "score": 33,
+      "title": "Investing in San Francisco",
+      "date": "2026-12-12",
+      "reason": "[Claude API Evaluation] OpenAIによるサンフランシスコの住宅開発支援は社会的には意義がありますが、ソフトウェア技術、AIモデル、クラウド、アーキテクチャの進化を示すニュースではなく、エンジニアリングへの直接的な影響は限定的です。既出キーワードのOpenAIに関連する話題でもありますが、技術の続報ではないため、主な減点理由は技術的新規性の低さです。 [Editorial:"
+    },
+    "238a2fbf2f445d77512a73b55f193937": {
+      "score": 42,
+      "title": "An update on independent evaluators",
+      "date": "2026-12-11",
+      "reason": "[ScoreCache 2026-12-11] [Claude API Evaluation] 独立評価者に関するアップデートは、AIシステムの透明性・品質評価・第三者検証に関わる可能性があるものの、タイトルだけでは具体的な技術革新や影響範囲を判断できません。評価基盤や運用プロセスの改善であればエンジニアに一定の意義はありますが、現時点では業界の前提を変える発表とは言い難く、具体性不足を考慮して中"
+    },
+    "2abeb899b9e80eb5502a3d6aae808a8e": {
+      "score": 54,
+      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
+      "date": "2026-12-12",
+      "reason": "[Claude API Evaluation] WebRTC、Amazon IVS、Go、Bedrockを組み合わせ、低遅延の音声エージェントを実装する具体的なアーキテクチャ例であり、リアルタイム通信と音声AIの実用化という点で技術的価値があります。一方で、基盤技術やモデル自体の画期的な発明ではなく、既存サービスを統合した開発ガイドに近い内容です。また、既出キーワードであるAmazon、agent"
+    },
+    "a6f490fb397d0bc8104e1f1ff67738d8": {
+      "score": 29,
+      "title": "GitHub availability report: November 2026",
+      "date": "2026-12-12",
+      "reason": "[Claude API Evaluation] GitHubの月次可用性レポートで、11月に5件のサービス性能劣化が発生したという運用報告です。開発者にとって信頼性やインシデント対応の観点では有用ですが、新技術やアーキテクチャの進化を示すものではなく、主題はOSS・クラウドサービス運用に関する内容です。既出キーワードのGitHubにも該当するため、同種の続報として減点しました。 [Editoria"
+    },
+    "16f938e9b9f67e512310046961f6e77a": {
+      "score": 26,
+      "title": "Improvements to GitHub Copilot usage reporting",
+      "date": "2026-12-12",
+      "reason": "[Claude API Evaluation] GitHub Copilotの利用量レポートにおける集計バグ修正とカウント方式変更であり、請求・利用状況の正確性には関係するものの、機能や技術基盤そのものの進化ではありません。加えて、既に取り上げ済みのGitHubおよびCopilotに直接該当する続報ですが、影響は主にレポート利用者に限定されるため、重要度は低めです。 [Editorial: AI-"
+    },
+    "a83519dcb8e30a42884e0dbd090f884d": {
+      "score": 39,
+      "title": "October 19, 2026",
+      "date": "2026-12-12",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2の更新ですが、内容は依存パッケージの更新と、Jupyter ServerおよびDataprocプラグイン設定の上書き・起動時適用失敗の修正が中心です。開発環境の安定性や設定管理には有用なものの、アーキテクチャの刷新や新機能、業界への大きな影響を伴う発表ではなく、通常の保守リリースに該当します。既出"
+    },
+    "308ada5f27bf9b1f3e438ae53dd44534": {
+      "score": 32,
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "date": "2026-12-12",
+      "reason": "[Claude API Evaluation] 大規模データセンターの騒音対策という点では、インフラ運用や地域との共存に関わる実務的な話題ですが、64フィートの壁は新しいアーキテクチャや技術革新というより、訴訟・環境問題への物理的な緩和策です。AI基盤やデータセンター需要との関連性はあるものの、技術者への直接的な影響範囲や新規性は限定的なため、低めに評価します。"
+    },
+    "7df96880838d50b73a830458de61ae1e": {
+      "score": 66,
+      "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+      "date": "2026-12-12",
+      "reason": "[Claude API Evaluation] AIの進歩が自己強化的に加速し、2028〜2029年に人間の専門家を大幅に超える可能性を経済モデルで分析した点は、AI開発の前提や計算資源政策に影響し得る重要な内容です。一方で、実際の新モデルや製品、技術的ブレークスルーではなく、複数シナリオに基づく予測・研究論文であり不確実性が高い点は減点要素です。また、AIおよびAnthropicは直近の既出キー"
+    },
+    "ccf7428c1cd2c14738c4af92bb431fea": {
+      "score": 23,
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "date": "2026-12-12",
+      "reason": "[Claude API Evaluation] スマートグラスなどのモバイルAIデバイスはAI分野に関係するものの、現時点では具体的な製品仕様・技術革新・市場インパクトが示されておらず、予告段階にとどまります。主題も一般消費者向けガジェットであり、エンジニアリング上の新規アーキテクチャや開発者への直接的な影響は限定的です。さらに、既出キーワードのAmazonおよびAIと重なるため減点しました。 ["
+    }
+  },
+  "outputs": {
+    "blog_path": "out/2026-12-12/blog.md",
+    "show_notes_path": "out/2026-12-12/show_notes.md",
+    "script_path": "out/2026-12-12/script_2hosts.md",
+    "audio_path": "out/2026-12-12/episode_audio.wav",
+    "video_full_path": null,
+    "note_draft_path": "out/2026-12-12/note_draft.md",
+    "eyecatch_path": null,
+    "chapters_path": "out/2026-12-12/chapters.json"
+  },
+  "cost": {
+    "llm": [
+      {
+        "model": "gpt-5.6-luna",
+        "calls": 34,
+        "input_tokens": 26295,
+        "output_tokens": 9976,
+        "cost_usd": 0.01723
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "calls": 21,
+        "input_tokens": 52266,
+        "output_tokens": 10371,
+        "cost_usd": 0.208242
+      },
+      {
+        "model": "gpt-6-luna",
+        "calls": 6,
+        "input_tokens": 100252,
+        "output_tokens": 1819,
+        "cost_usd": 0.010935
+      }
+    ],
+    "tts": {
+      "chars": 4567,
+      "audio_sec": 673.0,
+      "cost_usd": 0.129779
+    },
+    "openai_tts_details": [],
+    "total_cost_usd": 0.456186
+  }
+}
