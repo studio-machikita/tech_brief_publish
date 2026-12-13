@@ -25,6 +25,72 @@
     <itunes:type>episodic</itunes:type>
     <podcast:guid>c8740be2-51f9-4580-b870-b33d3c21aa21</podcast:guid>
     <item>
+      <title>#254 Molmo 3、コンパクトな視覚モデルにオープンソースの3D空間認識能力を実現 ほか</title>
+      <description>Tech News Radio Show Notes - #254 (2026-12-13)
+
+エピソード情報
+• エピソード: #254
+• 日付: 2026-12-13
+• 尺: 約 11 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• Molmo 3 brings open-source 3D spatial understanding to compact vision models (https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/)
+• Safe C and Safe C++: memory safety checked at compile time (https://safe-c-project.github.io/)
+• Build conversational voice agents on WebRTC with Amazon IVS (https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/)
+
+注目の深掘り
+• Introducing GPT‑6.3 Astra (https://openai.com/index/introducing-gpt-6-3-astra)
+
+小ネタ・その他
+• Samsung Eyes $226 Million Investment in Rebellions, Yonhap Says (https://www.bloomberg.com/news/articles/2026-12-13/samsung-eyes-226-million-investment-in-rebellions-yonhap-says)
+• Fixing the 5 Most Common Hibernate 6 &amp; Spring Boot 3 Migration Errors (https://dev.to/alphasolutionsw/fixing-the-5-most-common-hibernate-6-spring-boot-3-migration-errors-1j32)</description>
+      <enclosure url="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-13/episode_audio.mp3" length="11398700" type="audio/mpeg" />
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">Studio Machikita-2026-12-13</guid>
+      <itunes:duration>11:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>Molmo 3、コンパクトな視覚モデルにオープンソースの3D空間認識能力を実現 ほか</itunes:title>
+      <itunes:episode>254</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>Tech News Radio Show Notes - #254 (2026-12-13)
+
+エピソード情報
+• エピソード: #254
+• 日付: 2026-12-13
+• 尺: 約 11 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• Molmo 3 brings open-source 3D spatial understanding to compact vision models (https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/)
+• Safe C and Safe C++: memory safety checked at compile time (https://safe-c-project.github.io/)
+• Build conversational voice agents on WebRTC with Amazon IVS (https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/)
+
+注目の深掘り
+• Introducing GPT‑6.3 Astra (https://openai.com/index/introducing-gpt-6-3-astra)
+
+小ネタ・その他
+• Samsung Eyes $226 Million Investment in Rebellions, Yonhap Says (https://www.bloomberg.com/news/articles/2026-12-13/samsung-eyes-226-million-investment-in-rebellions-yonhap-says)
+• Fixing the 5 Most Common Hibernate 6 &amp; Spring Boot 3 Migration Errors (https://dev.to/alphasolutionsw/fixing-the-5-most-common-hibernate-6-spring-boot-3-migration-errors-1j32)</itunes:summary>
+      <link>https://technewsradio.tokyo/episodes/2026-12-13/index.html</link>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="オープニング" />
+        <psc:chapter start="00:00:22.180" title="Molmo 3 brings open-source 3D spatial understanding to compact vision models" href="https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/" />
+        <psc:chapter start="00:02:01.570" title="Safe C and Safe C++: memory safety checked at compile time" href="https://safe-c-project.github.io/" />
+        <psc:chapter start="00:03:46.160" title="Build conversational voice agents on WebRTC with Amazon IVS" href="https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/" />
+        <psc:chapter start="00:05:28.970" title="Introducing GPT‑6.3 Astra" href="https://openai.com/index/introducing-gpt-6-3-astra" />
+        <psc:chapter start="00:07:19.640" title="Samsung Eyes $226 Million Investment in Rebellions, Yonhap Says" href="https://www.bloomberg.com/news/articles/2026-12-13/samsung-eyes-226-million-investment-in-rebellions-yonhap-says" />
+        <psc:chapter start="00:09:12.900" title="Fixing the 5 Most Common Hibernate 6 &amp; Spring Boot 3 Migration Errors" href="https://dev.to/alphasolutionsw/fixing-the-5-most-common-hibernate-6-spring-boot-3-migration-errors-1j32" />
+        <psc:chapter start="00:11:21.830" title="エンディング" />
+      </psc:chapters>
+    </item>
+    <item>
       <title>#253 マツダとOpenAI:エージェントが「ショックアブソーバー」部品を設計、シミュレーションで空気抵抗を9.3%低減 ほか</title>
       <description>Tech News Radio Show Notes - #253 (2026-12-12)
 

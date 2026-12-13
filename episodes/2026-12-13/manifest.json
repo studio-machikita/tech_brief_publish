@@ -1,0 +1,383 @@
+{
+  "date": "2026-12-13",
+  "episode_date_local": "2026-12-13",
+  "content_snapshot_date": "2026-12-13",
+  "show_length_sec": 712,
+  "audio_size": 11398700,
+  "generated_at": "2026-12-13T08:35:09.322767+00:00",
+  "is_mock": false,
+  "picks": [
+    {
+      "item_id": "item-c122f843",
+      "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+      "title_ja": "Molmo 3、コンパクトな視覚モデルにオープンソースの3D空間認識能力を実現",
+      "one_liner": "Ai2が3D空間を理解する小型視覚モデルを公開",
+      "fingerprint": "c122f843e34148775ece05a1f797d5c8",
+      "score": 92,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder"
+      ]
+    },
+    {
+      "item_id": "item-ca9e4198",
+      "title": "Safe C and Safe C++: memory safety checked at compile time",
+      "title_ja": "Safe CとSafe C++:コンパイル時にメモリ安全性を検証",
+      "one_liner": "C/C++をコンパイル時にメモリ安全へ",
+      "fingerprint": "ca9e419806cb467605246ed12dd0b96f",
+      "score": 79,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Hacker News Top"
+      ]
+    },
+    {
+      "item_id": "item-2abeb899",
+      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
+      "title_ja": "Amazon IVSとWebRTCで会話型音声エージェントを構築する",
+      "one_liner": "IVSとNova 2.5 Sonicで音声エージェントを構築",
+      "fingerprint": "2abeb899b9e80eb5502a3d6aae808a8e",
+      "score": 58,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "AWS Machine Learning"
+      ]
+    },
+    {
+      "item_id": "item-f526adf4",
+      "title": "Introducing GPT‑6.3 Astra",
+      "title_ja": "GPT-6.3 Astraを発表",
+      "one_liner": "OpenAIが新フラッグシップGPT-6.3 Astraを発表",
+      "fingerprint": "f526adf4ab143c58eab93212b2f5f20b",
+      "score": 55,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "item_id": "item-6b0819b1",
+      "title": "Samsung Eyes $226 Million Investment in Rebellions, Yonhap Says",
+      "title_ja": "サムスン、リベリオンズに約2億2600万ドルの投資を検討=聯合ニュース",
+      "one_liner": "SamsungがRebellionsに約3000億ウォン出資を検討",
+      "fingerprint": "6b0819b1cb3f4268ef4f7fbcd0a8c8a7",
+      "score": 55,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Bloomberg Technology"
+      ]
+    },
+    {
+      "item_id": "item-0bc3dbb5",
+      "title": "Fixing the 5 Most Common Hibernate 6 & Spring Boot 3 Migration Errors",
+      "title_ja": "Hibernate 6とSpring Boot 3移行時に頻発する5大エラーの解決法",
+      "one_liner": "Boot 3移行で頻出するHibernate 6の5つの落とし穴",
+      "fingerprint": "0bc3dbb5161a59346bad5a2e6ededded",
+      "score": 55,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Dev.to"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item_id": "item-eb68c97a",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
+    },
+    {
+      "item_id": "item-a772e8ce",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Decision models in GitHub Copilot"
+    },
+    {
+      "item_id": "item-10e663ea",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Britain's AI safety watchdog laid out its first playbook for frontier models"
+    },
+    {
+      "item_id": "item-86dec17a",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore"
+    },
+    {
+      "item_id": "item-3487bdb2",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "GPU Cloud Provider Nscale Pauses Work On Data Center for Anthropic"
+    },
+    {
+      "item_id": "item-238a2fbf",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "An update on independent evaluators"
+    },
+    {
+      "item_id": "item-48b9e9cb",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Google may have paused its work with data labeling startup Mercor"
+    },
+    {
+      "item_id": "item-a83519dc",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 19, 2026"
+    },
+    {
+      "item_id": "item-a7fe7915",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 11, 2026"
+    },
+    {
+      "item_id": "item-6cb8b667",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’"
+    },
+    {
+      "item_id": "item-ccf7428c",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says."
+    },
+    {
+      "item_id": "item-f4af8b57",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Policy"
+    },
+    {
+      "item_id": "item-c97ad498",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party"
+    },
+    {
+      "item_id": "item-a6f490fb",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "GitHub availability report: November 2026"
+    },
+    {
+      "item_id": "item-68e51a57",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!"
+    },
+    {
+      "item_id": "item-0928b1e5",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Update on the May 2026 GitHub security incident"
+    },
+    {
+      "item_id": "item-16f938e9",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Improvements to GitHub Copilot usage reporting"
+    },
+    {
+      "item_id": "item-735904eb",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Oxford Handbooks – OUP"
+    }
+  ],
+  "score_cache": {
+    "735904ebe17690af9a068f54d8a0c37e": {
+      "score": 6,
+      "title": "Oxford Handbooks – OUP",
+      "date": "2026-12-13",
+      "reason": "[Claude API Evaluation] タイトルとスニペットからは、Oxford University Pressの学術書・ハンドブックに関する情報と推測され、AI、クラウド、プログラミング言語、ロボティクスなどソフトウェア技術の具体的な進展は確認できません。エンジニアリング上の新規性や業界への影響範囲を評価できる材料もないため、重要度は最低水準としました。"
+    },
+    "f526adf4ab143c58eab93212b2f5f20b": {
+      "score": 55,
+      "title": "Introducing GPT‑6.3 Astra",
+      "date": "2026-12-13",
+      "reason": "[Claude API Evaluation] 新しいGPT系フラッグシップモデルの発表であり、AI開発やソフトウェアエンジニアの生産性に大きな影響を与える可能性があります。一方で、性能向上幅、対応機能、API仕様、料金などの具体情報がなく、現時点では実質的な技術革新の規模を判断できません。また、既に取り上げ済みの「model」「openai」系トピックと同じ角度の続報に近いため、重複分として減点"
+    },
+    "f4af8b5789576c000ce9105b25609bd6": {
+      "score": 26,
+      "title": "Policy",
+      "date": "2026-12-10",
+      "reason": "[ScoreCache 2026-12-10] [ScoreCache 2026-12-10] [ScoreCache 2026-12-10] [Claude API Evaluation] タイトルが「Policy」のみで、具体的な対象、変更内容、技術的影響、実施主体が示されていません。政策・規制関連の話題は評価基準上スコアが低めであり、AIやクラウド、プログラミング言語などの技術革新との関連も"
+    },
+    "2abeb899b9e80eb5502a3d6aae808a8e": {
+      "score": 58,
+      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
+      "date": "2026-12-13",
+      "reason": "[Claude API Evaluation] WebRTC、Amazon IVS、Go、Bedrock上のNova 2.5 Sonicを組み合わせ、低遅延の音声エージェントを実装する具体的なアーキテクチャ紹介であり、リアルタイム音声インターフェース開発には有用です。一方で、既存サービスを組み合わせた実装例で、業界の前提を変える新技術ではありません。また、AI・エージェント・Bedrock関連は直"
+    },
+    "0928b1e5c4c487a6be659a4e83bc8916": {
+      "score": 16,
+      "title": "Update on the May 2026 GitHub security incident",
+      "date": "2026-12-13",
+      "reason": "[Claude API Evaluation] GitHubのセキュリティインシデントに関する事後報告で、根本原因や影響範囲、再発防止策はエンジニアにとって実務上の参考になります。一方、主題はセキュリティインシデントと運用改善であり、新技術やアーキテクチャの革新性は限定的です。また、既出キーワードであるGitHubに直接関連し、同じセキュリティ事案の続報という角度のため減点しました。 [Edito"
+    },
+    "a772e8ce4c09ff96494ecd399f943bfe": {
+      "score": 49,
+      "title": "Decision models in GitHub Copilot",
+      "date": "2026-12-13",
+      "reason": "[Claude API Evaluation] GitHub Copilotの意思決定モデルをSDKおよび各クライアントからプログラム経由で利用できるようにする機能で、開発者がモデルの判断処理をアプリケーションや開発ワークフローへ組み込める点は技術的に有用です。特にCopilotの拡張性や自動化、エージェント的な開発体験に影響します。一方で、対象はパブリックプレビューであり、記事単体では具体的な性"
+    },
+    "a7fe7915fd65b82ac63f88c5832a5ce0": {
+      "score": 34,
+      "title": "October 11, 2026",
+      "date": "2026-12-13",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2のリリースノートですが、内容の中心は依存パッケージの更新と、pyOpenSSLおよびcryptographyのバージョン不整合によるgcloud・gsutilの起動不具合修正であり、新機能やアーキテクチャ上の革新性は限定的です。開発環境の安定性には寄与するものの、影響範囲は主に既存利用者に限られる"
+    },
+    "c97ad498a0496096ce6517e0b62aafe1": {
+      "score": 24,
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "date": "2026-12-13",
+      "reason": "[Claude API Evaluation] Palantirのイベントを巡る文化・社会的な反発と、Pioneer Worksの謝罪に関するニュースであり、技術的な革新やソフトウェア開発への直接的な影響は限定的です。企業イメージ、組織の価値観、イベント運営上のリスクという観点では一定の示唆がありますが、法律・規制やセキュリティ運用に近い社会的論点が中心のため低評価としました。既出キーワードとの直"
+    },
+    "10e663ea900480afb4d62e9d72c0dbba": {
+      "score": 49,
+      "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+      "date": "2026-12-13",
+      "reason": "[Claude API Evaluation] 英国AI安全研究所がフロンティアAI開発者向けに、監視・研究報告・リスク文書化の技術ガイドラインを初めて体系化した点は、AI開発の運用標準や安全評価プロセスに影響し得ます。Anthropic、Google DeepMind、OpenAIからのフィードバックもあり、実務への波及性はあります。一方で、画期的なモデル技術やアーキテクチャの発表ではなく、規制"
+    },
+    "68e51a576a8d166ebf22bbc106c0674a": {
+      "score": 21,
+      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+      "date": "2026-12-13",
+      "reason": "[Claude API Evaluation] AIという語は含まれるものの、記事の内容はArs Technicaの記者募集であり、AI技術、アーキテクチャ、製品、研究成果などの具体的な進展を扱っていません。エンジニアリングへの直接的な影響や業界の前提を変える要素もないため、ニュースとしての重要度は非常に低い評価です。 [Editorial: AI-focused source +6; AI/Sa"
+    },
+    "6cb8b6675f76d108220fe95ad94ee5f0": {
+      "score": 33,
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "date": "2026-12-13",
+      "reason": "[Claude API Evaluation] AIセキュリティとサイバーリスクの高まりを、元CISA長官が指摘する点には政策・業界上の重要性があります。ただし、具体的な脆弱性、製品発表、攻撃手法、技術的対策が示されたニュースではなく、インタビュー形式の警鐘にとどまります。AI関連かつセキュリティリスクという既出テーマとの重複もあるため減点し、技術革新としての新規性は限定的と評価しました。 [Ed"
+    },
+    "6b0819b1cb3f4268ef4f7fbcd0a8c8a7": {
+      "score": 55,
+      "title": "Samsung Eyes $226 Million Investment in Rebellions, Yonhap Says",
+      "date": "2026-12-13",
+      "reason": "[Claude API Evaluation] Samsungが韓国のAI半導体設計企業Rebellionsに約3,000億ウォンを出資する可能性は、AIアクセラレータ市場と韓国の半導体エコシステムに影響し得る重要な動きです。Samsungの製造・販売基盤とRebellionsのチップ設計技術が連携すれば、NVIDIAなどが優位なAI半導体市場で新たな競争軸が生まれる可能性があります。一方、現時点"
+    },
+    "3487bdb2d0564144e94ea396499ab45e": {
+      "score": 42,
+      "title": "GPU Cloud Provider Nscale Pauses Work On Data Center for Anthropic",
+      "date": "2026-12-13",
+      "reason": "[Claude API Evaluation] AIインフラに関わるニュースであり、Anthropic向けデータセンター計画の停止は、GPUクラウド、資金調達、AI計算資源の供給計画に影響し得る点で技術業界への示唆があります。一方、主題は新しい技術やアーキテクチャではなく、金利上昇や投資環境悪化によるプロジェクト延期です。また、既に取り上げ済みのAI・Anthropic関連トピックと重なるため減点"
+    },
+    "0bc3dbb5161a59346bad5a2e6ededded": {
+      "score": 55,
+      "title": "Fixing the 5 Most Common Hibernate 6 & Spring Boot 3 Migration Errors",
+      "date": "2026-12-13",
+      "reason": "[Claude API Evaluation] Spring Boot 2から3、Hibernate 5から6への移行で実際に頻発する問題を、Jakarta名前空間、JSON型、IDシーケンス、JPQLの厳格化、LazyInitializationExceptionという具体的な論点に整理しており、既存Javaシステムのアップグレードには実用性が高い。特に本番DBのシーケンス差異やクエリ互換性など"
+    },
+    "ca9e419806cb467605246ed12dd0b96f": {
+      "score": 79,
+      "title": "Safe C and Safe C++: memory safety checked at compile time",
+      "date": "2026-12-13",
+      "reason": "[Claude API Evaluation] C/C++の既存エコシステムを維持しながら、コンパイル時にメモリ安全性を検査する取り組みは、組み込み、OS、ゲーム、金融基盤など広範なソフトウェア開発に影響し得ます。従来のC/C++の性能と資産を活かしつつ、バッファオーバーフローや解放後利用などの脆弱性を開発段階で減らせる点は、アーキテクチャおよび主要言語の進化として重要です。一方、既存コードとの互"
+    },
+    "eb68c97ac27e57a100e6e07c947a425e": {
+      "score": 53,
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "date": "2026-12-12",
+      "reason": "[ScoreCache 2026-12-12] [Claude API Evaluation] GPT-6 Cyberを活用して約3週間でFirefoxのバグを146件発見した点は、LLMをソフトウェア品質保証やセキュリティテストへ実運用する具体例として注目度が高いです。特に、発見結果をMozillaのエンジニアが精査し、修正をユーザー提供前に確認する人間参加型の運用は現実的で、開発プロセスへの影"
+    },
+    "238a2fbf2f445d77512a73b55f193937": {
+      "score": 42,
+      "title": "An update on independent evaluators",
+      "date": "2026-12-11",
+      "reason": "[ScoreCache 2026-12-11] [ScoreCache 2026-12-11] [Claude API Evaluation] 独立評価者に関するアップデートは、AIシステムの透明性・品質評価・第三者検証に関わる可能性があるものの、タイトルだけでは具体的な技術革新や影響範囲を判断できません。評価基盤や運用プロセスの改善であればエンジニアに一定の意義はありますが、現時点では業界の前提"
+    },
+    "86dec17a7e7af31ec1b82f6ed6e93497": {
+      "score": 49,
+      "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+      "date": "2026-12-13",
+      "reason": "[Claude API Evaluation] Amazon Bedrock AgentCoreにおけるエージェント障害の継続的な追跡・分類機能で、失敗に安定したIDを付与し、プロンプト・ツール・モデル変更の効果を時系列で検証できる点は、エージェント運用の可観測性と改善サイクルを高める実用的な進展です。一方で、対象は既存のAmazon Bedrockおよびエージェント基盤の機能強化であり、業界の前"
+    },
+    "a6f490fb397d0bc8104e1f1ff67738d8": {
+      "score": 24,
+      "title": "GitHub availability report: November 2026",
+      "date": "2026-12-13",
+      "reason": "[Claude API Evaluation] GitHubサービスの可用性や運用品質に関する報告で、開発者への影響はあるものの、技術革新やアーキテクチャの進化を示す記事ではありません。5件の障害発生という点は運用面で参考になりますが、スニペットだけでは原因・影響範囲・改善策が不明で具体性に乏しいです。また、既出キーワードのGitHubに該当し、同じくGitHubの運用・サービス状況を扱う続報では"
+    },
+    "16f938e9b9f67e512310046961f6e77a": {
+      "score": 15,
+      "title": "Improvements to GitHub Copilot usage reporting",
+      "date": "2026-12-13",
+      "reason": "[Claude API Evaluation] GitHub Copilotの利用量レポートに関するバグ修正と集計ルール変更であり、開発者や管理者の使用状況把握には影響しますが、技術的な新規性やアーキテクチャ上の進展は限定的です。さらに、既出のGitHub・Copilot関連トピックと同じ領域の続報であるため、重複分として減点しました。 [Editorial: AI-focused source "
+    },
+    "a83519dcb8e30a42884e0dbd090f884d": {
+      "score": 35,
+      "title": "October 19, 2026",
+      "date": "2026-12-13",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2の更新ですが、内容は依存パッケージの更新と、Jupyter Serverのターミナル設定がDataprocプラグイン設定を上書きする不具合の修正にとどまります。開発環境の安定性やコンテナ起動時の設定適用には有益な実務的変更ですが、アーキテクチャや技術トレンドを大きく変えるものではありません。また、"
+    },
+    "48b9e9cba811923395b0e94a8c773eb3": {
+      "score": 38,
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "date": "2026-12-13",
+      "reason": "[Claude API Evaluation] Googleとデータラベリング企業Mercorの協業停止は、LLM開発を支えるデータ調達・品質管理のエコシステムに関わるため、AI業界では一定の重要性があります。ただし、現時点では「停止した可能性がある」という不確実な報道にとどまり、技術仕様やサービスへの具体的な影響も明確ではありません。AIおよびスタートアップ関連の話題は既報キーワードと重なるため"
+    },
+    "c122f843e34148775ece05a1f797d5c8": {
+      "score": 92,
+      "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+      "date": "2026-12-13",
+      "reason": "[Claude API Evaluation] オープンソースのコンパクトな視覚モデルが、距離推定・面の向き・3D物体検出といったロボティクスに直結する空間理解を実現し、より大規模なAPIモデルを深度推定で上回る点は技術的インパクトが大きい。4B/8B規模でローカル実行やエッジ環境への展開が見込め、ロボット制御の基盤として利用できるため、AIおよびロボティクス分野の実装可能性を押し上げる。一方、単"
+    },
+    "ccf7428c1cd2c14738c4af92bb431fea": {
+      "score": 31,
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "date": "2026-12-13",
+      "reason": "[Claude API Evaluation] スマートグラスなど新しいAIデバイスの展開は興味深いものの、2027年発売予定という予告段階で具体的な製品仕様や技術的ブレークスルーがなく、一般消費者向けガジェット寄りです。また、既出キーワードのAmazonおよびAIに該当し、既存テーマとの重複による減点も考慮しました。 [Editorial: AI-focused source +6; AI/Sa"
+    }
+  },
+  "outputs": {
+    "blog_path": "out/2026-12-13/blog.md",
+    "show_notes_path": "out/2026-12-13/show_notes.md",
+    "script_path": "out/2026-12-13/script_2hosts.md",
+    "audio_path": "out/2026-12-13/episode_audio.wav",
+    "video_full_path": null,
+    "note_draft_path": "out/2026-12-13/note_draft.md",
+    "eyecatch_path": null,
+    "chapters_path": "out/2026-12-13/chapters.json"
+  },
+  "cost": {
+    "llm": [
+      {
+        "model": "gpt-5.6-luna",
+        "calls": 33,
+        "input_tokens": 38820,
+        "output_tokens": 10281,
+        "cost_usd": 0.020101
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "calls": 21,
+        "input_tokens": 55028,
+        "output_tokens": 10779,
+        "cost_usd": 0.217846
+      },
+      {
+        "model": "gpt-6-luna",
+        "calls": 6,
+        "input_tokens": 114337,
+        "output_tokens": 1746,
+        "cost_usd": 0.012307
+      }
+    ],
+    "tts": {
+      "chars": 4700,
+      "audio_sec": 669.1,
+      "cost_usd": 0.12906
+    },
+    "openai_tts_details": [],
+    "total_cost_usd": 0.499314
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "start_sec": 0.0,
+    "title": "オープニング",
+    "url": null
+  },
+  {
+    "start_sec": 22.18,
+    "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+    "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/"
+  },
+  {
+    "start_sec": 121.57,
+    "title": "Safe C and Safe C++: memory safety checked at compile time",
+    "url": "https://safe-c-project.github.io/"
+  },
+  {
+    "start_sec": 226.16,
+    "title": "Build conversational voice agents on WebRTC with Amazon IVS",
+    "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/"
+  },
+  {
+    "start_sec": 328.97,
+    "title": "Introducing GPT‑6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+  },
+  {
+    "start_sec": 439.64,
+    "title": "Samsung Eyes $226 Million Investment in Rebellions, Yonhap Says",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-13/samsung-eyes-226-million-investment-in-rebellions-yonhap-says"
+  },
+  {
+    "start_sec": 552.9,
+    "title": "Fixing the 5 Most Common Hibernate 6 & Spring Boot 3 Migration Errors",
+    "url": "https://dev.to/alphasolutionsw/fixing-the-5-most-common-hibernate-6-spring-boot-3-migration-errors-1j32"
+  },
+  {
+    "start_sec": 681.83,
+    "title": "エンディング",
+    "url": null
+  }
+]
