@@ -1,0 +1,42 @@
+[
+  {
+    "start_sec": 0.0,
+    "title": "オープニング",
+    "url": null
+  },
+  {
+    "start_sec": 21.61,
+    "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+    "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/"
+  },
+  {
+    "start_sec": 124.45,
+    "title": "Decision models in GitHub Copilot",
+    "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
+  },
+  {
+    "start_sec": 223.35,
+    "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+    "url": "https://arxiv.org/abs/2612.17398"
+  },
+  {
+    "start_sec": 348.56,
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+  },
+  {
+    "start_sec": 480.79,
+    "title": "Nadella Backs Startup That Competes With Microsoft’s Own Agent Controls",
+    "url": "https://www.theinformation.com/articles/nadella-backs-startup-competes-microsofts-agent-controls"
+  },
+  {
+    "start_sec": 620.44,
+    "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/"
+  },
+  {
+    "start_sec": 708.39,
+    "title": "エンディング",
+    "url": null
+  }
+]

@@ -1,0 +1,379 @@
+{
+  "date": "2026-12-14",
+  "episode_date_local": "2026-12-14",
+  "content_snapshot_date": "2026-12-14",
+  "show_length_sec": 738,
+  "audio_size": 11821868,
+  "generated_at": "2026-12-14T09:05:56.890493+00:00",
+  "is_mock": false,
+  "picks": [
+    {
+      "item_id": "item-0e21ea8d",
+      "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+      "title_ja": "NVIDIAの「Nanolize」、AIエージェントで肥大化したコードベースをゼロから再構築",
+      "one_liner": "NVIDIA、AIでコードを半分近く削減する再構築手法",
+      "fingerprint": "0e21ea8d6f75ccd37f214c8361fd068c",
+      "score": 92,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder"
+      ]
+    },
+    {
+      "item_id": "item-a772e8ce",
+      "title": "Decision models in GitHub Copilot",
+      "title_ja": "GitHub Copilotにおけるモデル選択",
+      "one_liner": "Copilotの判断モデルがSDKで使えるように",
+      "fingerprint": "a772e8ce4c09ff96494ecd399f943bfe",
+      "score": 85,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "GitHub Copilot Changelog"
+      ]
+    },
+    {
+      "item_id": "item-9fec0596",
+      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+      "title_ja": "自律的形式化における意味的忠実性の監査:AnthropicによるフェルマーのLean形式化から得られた知見",
+      "one_liner": "AIの形式化は意味まで正しいかを監査",
+      "fingerprint": "9fec059627f6371c6dc23fa7ef2a86dd",
+      "score": 77,
+      "allowed_action": "FULLTEXT_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows FULLTEXT_SUMMARY.",
+      "source_names": [
+        "arXiv CS.AI"
+      ]
+    },
+    {
+      "item_id": "item-eb68c97a",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "title_ja": "MozillaがGPT-6 Cyberを活用してFirefoxの146件のバグを発見した方法",
+      "one_liner": "MozillaがGPT-6 CyberでFirefoxのバグ146件を発見",
+      "fingerprint": "eb68c97ac27e57a100e6e07c947a425e",
+      "score": 53,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "item_id": "item-c0a65342",
+      "title": "Nadella Backs Startup That Competes With Microsoft’s Own Agent Controls",
+      "title_ja": "ナデラ氏、マイクロソフト自社のエージェント制御機能と競合するスタートアップを支援",
+      "one_liner": "AI監視のRunlayerが評価額850億円超へ急成長",
+      "fingerprint": "c0a653423b1922332101e3a1246a54e1",
+      "score": 52,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Information"
+      ]
+    },
+    {
+      "item_id": "item-86dec17a",
+      "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+      "title_ja": "Amazon Bedrock AgentCoreで継続的なインサイトによりエージェントの障害を追跡",
+      "one_liner": "AgentCoreが繰り返す失敗を自動で追跡",
+      "fingerprint": "86dec17a7e7af31ec1b82f6ed6e93497",
+      "score": 51,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "AWS Machine Learning"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item_id": "item-b76afa56",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context"
+    },
+    {
+      "item_id": "item-279229ec",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Terma Buys Satellite Maker to Tap Europe’s Military Space Push"
+    },
+    {
+      "item_id": "item-ca7e4cfc",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "People worry they'll forget how to think for themselves, Anthropic survey finds"
+    },
+    {
+      "item_id": "item-238a2fbf",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "An update on independent evaluators"
+    },
+    {
+      "item_id": "item-885a549d",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Investing in San Francisco"
+    },
+    {
+      "item_id": "item-58e8689b",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Dewarping spherical video at 30fps on a Pentium in 1994"
+    },
+    {
+      "item_id": "item-a7fe7915",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 11, 2026"
+    },
+    {
+      "item_id": "item-a83519dc",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 19, 2026"
+    },
+    {
+      "item_id": "item-6c33a90d",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "n8n vs LangGraph for AI Agents: How to Choose"
+    },
+    {
+      "item_id": "item-f4af8b57",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Policy"
+    },
+    {
+      "item_id": "item-becc2e53",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Why I am leaving Canonical"
+    },
+    {
+      "item_id": "item-16f938e9",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Improvements to GitHub Copilot usage reporting"
+    },
+    {
+      "item_id": "item-a6f490fb",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "GitHub availability report: November 2026"
+    },
+    {
+      "item_id": "item-0928b1e5",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Update on the May 2026 GitHub security incident"
+    },
+    {
+      "item_id": "item-68e51a57",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!"
+    },
+    {
+      "item_id": "item-fd8fc64f",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "The best apps to make new friends right now"
+    },
+    {
+      "item_id": "item-a7d5d9f9",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones"
+    },
+    {
+      "item_id": "item-0f2c4488",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Rocco Essential Fridge Review: Is the New Model Worth It?"
+    }
+  ],
+  "score_cache": {
+    "58e8689b0cfc649d0d946192f8608696": {
+      "score": 38,
+      "title": "Dewarping spherical video at 30fps on a Pentium in 1994",
+      "date": "2026-12-14",
+      "reason": "[Claude API Evaluation] 1994年のPentium上で球面動画のデワーピングを30fpsで実現した技術紹介で、当時のリアルタイム映像処理やCPU最適化の工夫を知る資料としては興味深い。一方、現代のAI・クラウド・主要言語の進化に直接つながる新技術ではなく、影響範囲も歴史的・限定的であるため、中程度の評価とした。既出キーワードとの重複もない。"
+    },
+    "eb68c97ac27e57a100e6e07c947a425e": {
+      "score": 53,
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "date": "2026-12-12",
+      "reason": "[ScoreCache 2026-12-12] [ScoreCache 2026-12-12] [Claude API Evaluation] GPT-6 Cyberを活用して約3週間でFirefoxのバグを146件発見した点は、LLMをソフトウェア品質保証やセキュリティテストへ実運用する具体例として注目度が高いです。特に、発見結果をMozillaのエンジニアが精査し、修正をユーザー提供前に確認す"
+    },
+    "f4af8b5789576c000ce9105b25609bd6": {
+      "score": 30,
+      "title": "Policy",
+      "date": "2026-12-14",
+      "reason": "[Claude API Evaluation] タイトルが「Policy」のみで記事内容や技術的な具体性がなく、評価可能な新規性・影響範囲を確認できません。政策・規制関連の話題と推測されるため、指定基準では低めに評価します。 [Editorial: AI-focused source +6]"
+    },
+    "86dec17a7e7af31ec1b82f6ed6e93497": {
+      "score": 51,
+      "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+      "date": "2026-12-14",
+      "reason": "[Claude API Evaluation] AIエージェントの失敗を継続的に追跡し、再発する問題を安定したIDでグルーピングできるため、プロンプト・ツール・モデル変更の効果検証や本番運用の改善に有用です。エージェントの可観測性と評価基盤に関わる実務的な機能で、技術的インパクトは中〜高程度です。一方で、Amazon Bedrock AgentCoreやAIエージェントは既出キーワードおよび既出テ"
+    },
+    "0928b1e5c4c487a6be659a4e83bc8916": {
+      "score": 18,
+      "title": "Update on the May 2026 GitHub security incident",
+      "date": "2026-12-14",
+      "reason": "[Claude API Evaluation] GitHubのセキュリティインシデントに関する事後報告で、根本原因・影響範囲・再発防止策が示される点はエンジニアにとって実務的な価値があります。一方、セキュリティおよびインシデント対応は評価基準上の低評価領域であり、既出キーワードのGitHubに該当し、同じ話題の続報として20点減点しました。業界の前提を変える技術革新ではなく、主に運用改善とリスク管"
+    },
+    "a772e8ce4c09ff96494ecd399f943bfe": {
+      "score": 85,
+      "title": "Decision models in GitHub Copilot",
+      "date": "2026-12-14",
+      "reason": "[Claude API Evaluation] GitHub Copilotの意思決定モデルをSDKおよび各クライアントからプログラム的に利用できるようにする発表で、開発者がCopilotの判断ロジックをワークフローや自動化基盤へ組み込める点は技術的な影響が大きいです。単なるチャット機能ではなく、アプリケーションから利用可能な実行・判断レイヤーの拡張であり、エージェント型開発や開発ツール連携の基盤"
+    },
+    "a7fe7915fd65b82ac63f88c5832a5ce0": {
+      "score": 38,
+      "title": "October 11, 2026",
+      "date": "2026-12-14",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2のリリースですが、内容の中心は依存パッケージの更新と、pyOpenSSLとcryptographyのバージョン不整合によるgcloud・gsutilの起動不具合修正であり、新しいアーキテクチャや機能革新ではありません。開発環境の安定性には寄与するものの、影響範囲と新規性は限定的です。また、既出キー"
+    },
+    "a7d5d9f9e0b5368fd46caaff68087bae": {
+      "score": 2,
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "date": "2026-12-14",
+      "reason": "[Claude API Evaluation] iPhoneの周年に合わせた新製品投入予測であり、スマートグラスを含むものの、現時点では具体的な技術仕様や革新的なプラットフォーム発表ではなく、一般消費者向けハードウェアのロードマップ観測に留まっています。エンジニアリング面でのアーキテクチャ変更や開発者エコシステムへの影響も不明確なため、評価基準上は最低評価帯としました。 [Editorial: g"
+    },
+    "ca7e4cfce89bc2b50ec023f1ac4d55b6": {
+      "score": 43,
+      "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+      "date": "2026-12-14",
+      "reason": "[Claude API Evaluation] 約50万人規模の調査で、AI依存による思考力低下への懸念を定量化している点は、AIプロダクトのUX設計や教育・利用ガイドラインを考えるうえで一定の示唆があります。一方で、技術的な新発表やアーキテクチャの進化ではなく、主に利用者意識に関する調査です。また、既に取り上げ済みのAI関連トピックと重なるため、重複分として減点しました。 [Editorial:"
+    },
+    "68e51a576a8d166ebf22bbc106c0674a": {
+      "score": 17,
+      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+      "date": "2026-12-14",
+      "reason": "[Claude API Evaluation] 技術革新や製品発表ではなく、Ars Technicaの採用告知に関する記事です。AI関連の職種ではあるものの、アーキテクチャ、ソフトウェア、研究成果、業界への具体的な影響は示されておらず、エンジニア視点でのニュース価値は非常に限定的です。 [Editorial: AI-focused source +6; AI/SaaS topic +5]"
+    },
+    "0f2c4488c68cdc3fa9c0542926a92f37": {
+      "score": 2,
+      "title": "Rocco Essential Fridge Review: Is the New Model Worth It?",
+      "date": "2026-12-14",
+      "reason": "[Claude API Evaluation] 一般消費者向けのスマート冷蔵庫の製品レビューであり、評価対象の中心はデザインや飲料管理機能の使い勝手です。スマート機能の精度に課題があるものの、AI・クラウド・開発者向け技術や業界構造を変える技術革新には直結せず、重要度は最低評価帯に該当します。 [Editorial: gadget topic -8]"
+    },
+    "279229ec801b9162e19559b567068e27": {
+      "score": 45,
+      "title": "Terma Buys Satellite Maker to Tap Europe’s Military Space Push",
+      "date": "2026-12-14",
+      "reason": "[Claude API Evaluation] 欧州の軍事宇宙需要を背景に、防衛企業Termaが衛星メーカーSpace Inventorを買収する動きであり、宇宙関連スタートアップの事業拡大や衛星技術の垂直統合という点では注目度があります。一方、記事の中心は企業買収と防衛市場の成長で、AI・LLM・ソフトウェアアーキテクチャなどの技術革新を直接扱うものではありません。エンジニア視点では衛星コンステ"
+    },
+    "c0a653423b1922332101e3a1246a54e1": {
+      "score": 52,
+      "title": "Nadella Backs Startup That Competes With Microsoft’s Own Agent Controls",
+      "date": "2026-12-14",
+      "reason": "[Claude API Evaluation] AIエージェントの実行監視、権限管理、データアクセス制御を提供するRunlayerの急成長と、Microsoft系の既存機能と競合し得るスタートアップへの大型投資は、エンタープライズ向けAI基盤の競争を示す点で重要です。特に年率換算売上1,000万ドル超、評価額8.5億ドルという具体的な成長実績もあります。一方で、エージェントの安全な運用・統制という"
+    },
+    "9fec059627f6371c6dc23fa7ef2a86dd": {
+      "score": 77,
+      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Th",
+      "date": "2026-12-14",
+      "reason": "[Claude API Evaluation] AIによる数学の自動形式化とLean上の大規模証明を対象に、証明が正しいだけでなく、意図した数学的内容を忠実に表現しているかを監査する研究であり、AI支援開発・形式手法・ソフトウェア検証の交差領域として技術的に重要です。特に自律エージェントやLLMが生成する中間成果物の品質保証に関わるため、将来のAIコーディングや定理証明の信頼性評価へ波及する可能性"
+    },
+    "6c33a90d3fa9a511d033bbf5e2914ae8": {
+      "score": 37,
+      "title": "n8n vs LangGraph for AI Agents: How to Choose",
+      "date": "2026-12-14",
+      "reason": "[Claude API Evaluation] n8nとLangGraphの役割を、ビジュアルな業務ワークフローとコードベースの状態fulなエージェント実行基盤として整理し、両者を組み合わせる際のAPI境界、認証、冪等性、承認、障害復旧まで具体化している点は、AIシステム設計の実務に有用です。一方で、既存製品・OSSの比較解説であり、業界の前提を変える新発表や技術革新ではありません。また、既に取り"
+    },
+    "becc2e533dbeeaed16fe258b0bf29bb7": {
+      "score": 30,
+      "title": "Why I am leaving Canonical",
+      "date": "2026-12-14",
+      "reason": "[Claude API Evaluation] CanonicalはUbuntuやLinuxエコシステムで重要な企業ですが、タイトルだけでは退職理由や技術的・事業的な新展開が不明で、具体的な影響範囲を評価しにくい記事です。OSS運営や企業文化に関する示唆はあり得るものの、アーキテクチャやプログラミング言語の進化といった直接的な技術革新ではないため、重要度は低めです。"
+    },
+    "885a549d9a1ea4fd445847b4c33344ac": {
+      "score": 39,
+      "title": "Investing in San Francisco",
+      "date": "2026-12-14",
+      "reason": "[Claude API Evaluation] OpenAIによるサンフランシスコの住宅建設向け融資は、地域社会や企業の社会的責任の観点では重要ですが、ソフトウェア技術、AIモデル、クラウド、アーキテクチャなどの技術革新を扱う記事ではありません。エンジニアへの直接的な影響や技術的な新規性が限定的なため、低めの評価としました。 [Editorial: AI-focused source +6; AI"
+    },
+    "238a2fbf2f445d77512a73b55f193937": {
+      "score": 42,
+      "title": "An update on independent evaluators",
+      "date": "2026-12-11",
+      "reason": "[ScoreCache 2026-12-11] [ScoreCache 2026-12-11] [ScoreCache 2026-12-11] [Claude API Evaluation] 独立評価者に関するアップデートは、AIシステムの透明性・品質評価・第三者検証に関わる可能性があるものの、タイトルだけでは具体的な技術革新や影響範囲を判断できません。評価基盤や運用プロセスの改善であればエンジニ"
+    },
+    "b76afa5663a00487c8b28e52b22e84ef": {
+      "score": 49,
+      "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+      "date": "2026-12-14",
+      "reason": "[Claude API Evaluation] SageMaker AIとAWS Glue Data CatalogおよびAWS Contextの統合は、モデル、特徴量グループ、評価器、データセットを既存のデータ資産と同じ権限管理・データ系列・検索基盤で扱えるようにするもので、企業におけるAIガバナンスや再利用性を高める実務的なクラウド基盤の進化です。一方で、業界の前提を変える新技術というより既存"
+    },
+    "a6f490fb397d0bc8104e1f1ff67738d8": {
+      "score": 24,
+      "title": "GitHub availability report: November 2026",
+      "date": "2026-12-14",
+      "reason": "[Claude API Evaluation] GitHubサービスで11月に5件の性能劣化インシデントが発生したという可用性報告で、SREや開発基盤の信頼性を考える上では一定の実務的価値があります。ただし、具体的な障害原因や大規模な技術革新はスニペットから確認できず、内容は運用報告にとどまります。また、直近の放送で既に「GitHub」が取り上げ済みで、同じサービスの可用性・運用に関する話題として"
+    },
+    "16f938e9b9f67e512310046961f6e77a": {
+      "score": 27,
+      "title": "Improvements to GitHub Copilot usage reporting",
+      "date": "2026-12-14",
+      "reason": "[Claude API Evaluation] GitHub Copilotの利用量レポートにおける集計バグ修正と、コードレビューのカウント方法変更は、請求・利用分析の正確性には関係するものの、技術的な新規性や影響範囲は限定的です。既に取り上げ済みのGitHubおよびCopilotと同一の話題で、明確な新展開というより運用上の改善に当たるため、重複分として減点しました。 [Editorial: A"
+    },
+    "a83519dcb8e30a42884e0dbd090f884d": {
+      "score": 38,
+      "title": "October 19, 2026",
+      "date": "2026-12-14",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2の更新ですが、内容は上流依存パッケージの更新と、Jupyter Serverのターミナル設定がDataprocプラグイン設定を上書きする不具合の修正に限られます。開発環境の安定性や設定適用の信頼性には寄与するものの、アーキテクチャの刷新や新機能、業界への広範な影響は見られません。また、既出キーワー"
+    },
+    "fd8fc64f2d2e7640578eb8cbf64b4f09": {
+      "score": 13,
+      "title": "The best apps to make new friends right now",
+      "date": "2026-12-14",
+      "reason": "[Claude API Evaluation] 友達作りアプリの比較紹介であり、一般消費者向けサービスの利用動向に関する記事です。新しい技術、アーキテクチャ、AI、クラウド、開発者向け機能などの具体的な進展は示されておらず、エンジニアリング上の影響範囲も限定的なため、重要度は最低水準と評価します。"
+    },
+    "0e21ea8d6f75ccd37f214c8361fd068c": {
+      "score": 92,
+      "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+      "date": "2026-12-14",
+      "reason": "[Claude API Evaluation] AIエージェントを使って既存のオープンソースコードベースを機能維持したまま再構築し、平均45〜59%のコード削減を実現する点は、ソフトウェア保守・リファクタリングの自動化に大きな可能性があります。テスト設計エージェントと実装エージェントをファイアウォールで分離し、テストの“攻略”を防ぐ設計も技術的に具体性があります。一方で、対象プロジェクトの範囲や長"
+    }
+  },
+  "outputs": {
+    "blog_path": "out/2026-12-14/blog.md",
+    "show_notes_path": "out/2026-12-14/show_notes.md",
+    "script_path": "out/2026-12-14/script_2hosts.md",
+    "audio_path": "out/2026-12-14/episode_audio.wav",
+    "video_full_path": null,
+    "note_draft_path": "out/2026-12-14/note_draft.md",
+    "eyecatch_path": null,
+    "chapters_path": "out/2026-12-14/chapters.json"
+  },
+  "cost": {
+    "llm": [
+      {
+        "model": "gpt-5.6-luna",
+        "calls": 34,
+        "input_tokens": 28492,
+        "output_tokens": 10086,
+        "cost_usd": 0.017802
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "calls": 21,
+        "input_tokens": 50173,
+        "output_tokens": 10336,
+        "cost_usd": 0.203706
+      },
+      {
+        "model": "gpt-6-luna",
+        "calls": 6,
+        "input_tokens": 96774,
+        "output_tokens": 1688,
+        "cost_usd": 0.010521
+      }
+    ],
+    "tts": {
+      "chars": 4827,
+      "audio_sec": 694.6,
+      "cost_usd": 0.133976
+    },
+    "openai_tts_details": [],
+    "total_cost_usd": 0.456005
+  }
+}
