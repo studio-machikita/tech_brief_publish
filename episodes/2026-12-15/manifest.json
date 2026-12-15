@@ -1,0 +1,383 @@
+{
+  "date": "2026-12-15",
+  "episode_date_local": "2026-12-15",
+  "content_snapshot_date": "2026-12-15",
+  "show_length_sec": 753,
+  "audio_size": 12062252,
+  "generated_at": "2026-12-15T15:07:03.788525+00:00",
+  "is_mock": false,
+  "picks": [
+    {
+      "item_id": "item-a0af7b64",
+      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+      "title_ja": "文化か数値か?LLMの数学的推論における文化的バイアスと数値への脆弱性の切り分け",
+      "one_liner": "数学の精度低下は文化差か数値の揺らぎか",
+      "fingerprint": "a0af7b64cd8b7b9e64aa050f8040dce8",
+      "score": 74,
+      "allowed_action": "FULLTEXT_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows FULLTEXT_SUMMARY.",
+      "source_names": [
+        "arXiv CS.AI"
+      ]
+    },
+    {
+      "item_id": "item-74556ca9",
+      "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
+      "title_ja": "Claude Enterprise、Haiku・Sonnet・Opusから最適なモデルを自動で選ぶ「モデルルーター」を導入",
+      "one_liner": "Claude Enterpriseに自動モデル選択機能が登場",
+      "fingerprint": "74556ca90c13f6920715045109ebaf36",
+      "score": 58,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder"
+      ]
+    },
+    {
+      "item_id": "item-0af82200",
+      "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+      "title_ja": "re:Invent 2026 総括:Amazon Bedrock、AgentCore、StrandsでAIコストを管理し、エージェント群をガバナンスする",
+      "one_liner": "AWS、AIエージェントの費用と運用管理を強化",
+      "fingerprint": "0af82200b1d997c3217784f66ce9b148",
+      "score": 58,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "AWS Machine Learning",
+        "AWS Machine Learning",
+        "AWS Machine Learning"
+      ]
+    },
+    {
+      "item_id": "item-ed7f4b92",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "title_ja": "AI活用が加速する中、企業間の格差も拡大している",
+      "one_liner": "2026年、企業のAI利用が倍増し格差も拡大",
+      "fingerprint": "ed7f4b9219ae7efa5edb2931c35b5d2b",
+      "score": 49,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "item_id": "item-96d11519",
+      "title": "Jensen’s Amends, Elon’s Halt and a Fond Farewell",
+      "title_ja": "ジェンセンの償い、イーロンの停止、そして惜別の辞",
+      "one_liner": "The Informationの週刊ニュースレターが最終回",
+      "fingerprint": "96d11519ee5f37c93c873d90f7b51cb3",
+      "score": 48,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Information"
+      ]
+    },
+    {
+      "item_id": "item-83848ede",
+      "title": "October 26, 2026",
+      "title_ja": "Workbenchの設定をポリシーで制御可能に",
+      "one_liner": "Workbenchの設定をポリシーで制御可能に",
+      "fingerprint": "83848ede50b4decb56c0fbae081771f2",
+      "score": 48,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Vertex AI Release Notes",
+        "Vertex AI Release Notes",
+        "Vertex AI Release Notes"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item_id": "item-aa27f376",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale"
+    },
+    {
+      "item_id": "item-12f49335",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools"
+    },
+    {
+      "item_id": "item-0686d05f",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Trigger Dependabot version updates with the REST API"
+    },
+    {
+      "item_id": "item-b9420a66",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "npm to end direct publishing with bypass-2FA tokens"
+    },
+    {
+      "item_id": "item-fcdaa13b",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Claude's new widgets hint at a future where you prompt your own phone OS"
+    },
+    {
+      "item_id": "item-01d66485",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Principles of Loop Engineering"
+    },
+    {
+      "item_id": "item-a83519dc",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 19, 2026"
+    },
+    {
+      "item_id": "item-d4600ca1",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "MetLife confirms data breach after November cyberattack"
+    },
+    {
+      "item_id": "item-9b927a5b",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”"
+    },
+    {
+      "item_id": "item-238a2fbf",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "An update on independent evaluators"
+    },
+    {
+      "item_id": "item-f4af8b57",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Policy"
+    },
+    {
+      "item_id": "item-0928b1e5",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Update on the May 2026 GitHub security incident"
+    },
+    {
+      "item_id": "item-a6f490fb",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "GitHub availability report: November 2026"
+    },
+    {
+      "item_id": "item-726dae8f",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "‘Super Intelligence’ Is in G20 Statement ‘Out of Respect’ for US"
+    },
+    {
+      "item_id": "item-68e51a57",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!"
+    },
+    {
+      "item_id": "item-f48f2556",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "The Xserve RAID Battery Module has an iBook G3 battery inside"
+    },
+    {
+      "item_id": "item-159055b6",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Decoding ROT13 and Caesar Shifts Without Writing a Loop Every Time"
+    },
+    {
+      "item_id": "item-3a998129",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Gift Ideas for Friends (2026): Wellness Tech, Kitchen Essentials"
+    }
+  ],
+  "score_cache": {
+    "01d6648576af878fdc3bf4be75f7cdc6": {
+      "score": 38,
+      "title": "Principles of Loop Engineering",
+      "date": "2026-12-15",
+      "reason": "[Claude API Evaluation] ソフトウェア開発における反復ループやフィードバック設計を扱う原則論であれば、開発プロセスやシステム設計の改善につながる可能性があります。一方、タイトルだけでは具体的な技術、実装、対象領域、業界への影響範囲が不明で、AIやクラウド基盤のような直接的な技術革新も確認できません。概念・方法論として一定の価値はあるものの、具体性と新規性の判断材料が少ないため"
+    },
+    "ed7f4b9219ae7efa5edb2931c35b5d2b": {
+      "score": 49,
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "date": "2026-12-15",
+      "reason": "[Claude API Evaluation] 企業におけるAI利用の倍増やエージェントの業界横断的な普及は、開発プロセスや業務アーキテクチャに影響する重要な動向です。一方で、具体的な製品発表・技術仕様・導入事例ではなく、概況と将来予測が中心で新規性と技術的具体性は限定的です。また、AIおよびエージェントの普及という既出キーワードと同じ角度の話題に該当するため、重複分を減点しました。 [Edito"
+    },
+    "f4af8b5789576c000ce9105b25609bd6": {
+      "score": 30,
+      "title": "Policy",
+      "date": "2026-12-14",
+      "reason": "[ScoreCache 2026-12-14] [Claude API Evaluation] タイトルが「Policy」のみで記事内容や技術的な具体性がなく、評価可能な新規性・影響範囲を確認できません。政策・規制関連の話題と推測されるため、指定基準では低めに評価します。 [Editorial: AI-focused source +6]"
+    },
+    "aa27f376fd97b8f4422b6f172f84a9ea": {
+      "score": 42,
+      "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+      "date": "2026-12-15",
+      "reason": "[Claude API Evaluation] AWS Quickをパイロットから本番環境へ拡大する際のガバナンス、既存システムとの統合、利用者 enablement、効果測定を整理した実務的な内容で、エンタープライズ運用の設計知見としては有用です。一方で、新しいアーキテクチャや基盤技術の発表ではなく、既存のAIサービスを安全かつ効果的に展開するための運用ノウハウが中心です。AWSおよびAI関連の"
+    },
+    "0928b1e5c4c487a6be659a4e83bc8916": {
+      "score": 30,
+      "title": "Update on the May 2026 GitHub security incident",
+      "date": "2026-12-15",
+      "reason": "[Claude API Evaluation] GitHubのセキュリティインシデントについて、根本原因・影響範囲・再発防止策を明らかにする事後報告であり、開発者や組織のリスク管理には重要です。一方で、主題はセキュリティ運用とインシデント対応で、技術革新やアーキテクチャの大幅な進化を扱う記事ではないため、評価基準上は低めです。既出のGitHub関連テーマに該当しますが、今回は明確な続報・レビュー結"
+    },
+    "0686d05f1789d907adfdae60415890b6": {
+      "score": 41,
+      "title": "Trigger Dependabot version updates with the REST API",
+      "date": "2026-12-15",
+      "reason": "[Claude API Evaluation] Dependabotのバージョン更新をREST APIから明示的にトリガーできるGA機能で、依存関係更新の自動化やCI/CD運用の柔軟性を高めます。ただし、既存のGitHub/Dependabotエコシステム内の運用改善であり、アーキテクチャや主要言語を変える技術革新ではありません。OSS運用ルールや開発者向け自動化に近いニュースとして基礎点を抑え、"
+    },
+    "a83519dcb8e30a42884e0dbd090f884d": {
+      "score": 35,
+      "title": "October 19, 2026",
+      "date": "2026-12-15",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2の更新ですが、内容は依存パッケージの更新と、Jupyter Serverのターミナル設定がDataprocプラグイン設定を上書きする問題の修正に限られています。開発環境の安定性やコンテナ起動時の設定適用には有用ですが、アーキテクチャの刷新や新機能、業界への大きな影響を伴う発表ではありません。また、"
+    },
+    "d4600ca1514a4de103f80ccb85bb7f16": {
+      "score": 33,
+      "title": "MetLife confirms data breach after November cyberattack",
+      "date": "2026-12-15",
+      "reason": "[Claude API Evaluation] 1億人超の顧客を抱える大手金融系企業でのデータ侵害は影響範囲が非常に大きく、認証・アクセス制御・監視・インシデント対応の実効性を検証する重要な事例です。一方で、現時点では攻撃手法や流出データ、システム上の新規技術が明らかでなく、既知のセキュリティ運用・リスク管理に関するニュースにとどまるため、技術革新としての重要度は限定的です。"
+    },
+    "74556ca90c13f6920715045109ebaf36": {
+      "score": 58,
+      "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
+      "date": "2026-12-15",
+      "reason": "[Claude API Evaluation] Claude EnterpriseにHaiku・Sonnet・Opusを自動選択するモデルルーターを導入する内容で、推論コスト、応答速度、品質のバランスを運用側で最適化できる点は、企業向けLLM基盤として実用性が高い。複数モデルを抽象化して振り分ける設計は、LLMアプリケーションのアーキテクチャにも影響する。一方で、AIおよびモデル選択に関する話題は"
+    },
+    "68e51a576a8d166ebf22bbc106c0674a": {
+      "score": 17,
+      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+      "date": "2026-12-15",
+      "reason": "[Claude API Evaluation] AI分野の記者募集に関する求人告知であり、技術革新、製品発表、アーキテクチャ変更、業界への直接的な影響はありません。エンジニアリング上の具体性や新規性がほぼなく、既出キーワードのAIにも触れていますが、技術ニュースとしての評価対象となる内容ではないため、最低水準に近いスコアとしました。 [Editorial: AI-focused source +6"
+    },
+    "3a9981295cabbe15d27995bf956fc032": {
+      "score": 6,
+      "title": "Gift Ideas for Friends (2026): Wellness Tech, Kitchen Essentials",
+      "date": "2026-12-15",
+      "reason": "[Claude API Evaluation] 一般消費者向けのウェルネス機器やキッチン用品、快適性を重視したギフト商品の紹介記事であり、AI・クラウド・プログラミング言語・先端スタートアップなどの技術革新に関する内容ではありません。エンジニアリングへの影響や業界構造を変える新規性も限定的なため、最低評価帯としました。"
+    },
+    "726dae8fa633f99fca7afc549adbcb01": {
+      "score": 18,
+      "title": "‘Super Intelligence’ Is in G20 Statement ‘Out of Respect’ for US",
+      "date": "2026-12-15",
+      "reason": "[Claude API Evaluation] G20声明でAIの呼称を政治的配慮から変更するという外交・政策上の話題であり、技術革新、製品発表、実装仕様の変更は含まれません。AIに関する記事ではあるものの、エンジニアリングへの直接的な影響や具体的な開発上の示唆は限定的です。既報のAI関連トピックと重なるため減点し、低い評価としました。"
+    },
+    "96d11519ee5f37c93c873d90f7b51cb3": {
+      "score": 48,
+      "title": "Jensen’s Amends, Elon’s Halt and a Fond Farewell",
+      "date": "2026-12-15",
+      "reason": "[Claude API Evaluation] AI、GPUクラウド、ニューロテック、AIセーフティ系スタートアップなど、技術業界の重要テーマを横断的に扱っており、特にSafe Superintelligenceの大型調達やネオクラウドの信用危機、Neuralink競合の動向はエンジニア・投資家双方に有益です。一方で、単一の新製品・アーキテクチャ・技術仕様を報じる記事ではなく、過去2年の変化を振り"
+    },
+    "a0af7b64cd8b7b9e64aa050f8040dce8": {
+      "score": 74,
+      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+      "date": "2026-12-15",
+      "reason": "[Claude API Evaluation] LLMの数学推論性能について、文化的バイアスと数値表現・ベンチマーク設計上の脆弱性を切り分けようとする研究であり、評価手法や公平性の議論に影響し得ます。モデル開発・ベンチマーク解釈の観点では技術的価値が高い一方、現時点ではarXiv上の研究発表で、業界の前提を直ちに変える実用化や大規模モデルのブレークスルーではありません。既出のLLM関連トピックとは"
+    },
+    "159055b6ad2ed0895fb3613757b2aa98": {
+      "score": 10,
+      "title": "Decoding ROT13 and Caesar Shifts Without Writing a Loop Every Time",
+      "date": "2026-12-15",
+      "reason": "[Claude API Evaluation] ROT13/Caesar暗号の仕組みやJavaScriptにおける負の剰余、ASCII範囲に限定した実装上の注意点は教育用途では有用ですが、技術革新や業界への影響はほぼありません。内容の中心は個人制作のブラウザ上の小規模ツール紹介であり、アーキテクチャ・クラウド・主要言語の進化にも該当しません。セキュリティについても新規の脆弱性や実務的な暗号技術の進"
+    },
+    "f48f25568b319e34be9e39d145e110ba": {
+      "score": 15,
+      "title": "The Xserve RAID Battery Module has an iBook G3 battery inside",
+      "date": "2026-12-15",
+      "reason": "[Claude API Evaluation] Xserve RAIDの交換用バッテリーモジュールにiBook G3のバッテリーが流用されていたという、興味深いハードウェア設計・部品再利用の話題です。ただし、対象は旧世代のApple製品に限られ、現在のソフトウェア開発、クラウド、AI、アーキテクチャへの影響や技術的波及範囲はほぼありません。エンジニアにとっては保守性や部品共通化の観点で小さな示唆が"
+    },
+    "9b927a5b205b91a542206a917ddfa319": {
+      "score": 33,
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "date": "2026-12-15",
+      "reason": "[Claude API Evaluation] OpenAIとNORADによる季節限定の教育・エンターテインメント企画で、AIを活用した体験としての話題性はありますが、基盤技術の革新、開発者向け機能、アーキテクチャ変更などは示されていません。一般消費者向けのキャンペーン色が強く、業界への影響範囲も限定的です。また、AI関連の既出トピックと近い角度であるため、重複分を考慮して低めに評価します。 [E"
+    },
+    "238a2fbf2f445d77512a73b55f193937": {
+      "score": 33,
+      "title": "An update on independent evaluators",
+      "date": "2026-12-15",
+      "reason": "[Claude API Evaluation] 独立評価者に関する更新という題名から、AIなどの技術そのものではなく、評価体制やガバナンス、第三者検証に関する話題と考えられます。透明性や安全性の向上には意義がありますが、具体的な技術革新、アーキテクチャ変更、提供機能、影響範囲がタイトルから確認できず、エンジニアにとっての直接的な実装インパクトは限定的です。既出キーワードとの重複や新規性も判断できな"
+    },
+    "0af82200b1d997c3217784f66ce9b148": {
+      "score": 58,
+      "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+      "date": "2026-12-15",
+      "reason": "[Claude API Evaluation] Amazon Bedrock、AgentCore、Strandsを中心に、AIエージェントのコスト管理、ガバナンス、企業システム連携、実行環境の選択を扱うため、クラウドアーキテクチャとエンタープライズAI運用の観点では重要度が高い記事です。一方で、既に取り上げ済みのAmazon、AI、agent、Bedrock、AgentCore、Strandsに関"
+    },
+    "a6f490fb397d0bc8104e1f1ff67738d8": {
+      "score": 26,
+      "title": "GitHub availability report: November 2026",
+      "date": "2026-12-15",
+      "reason": "[Claude API Evaluation] GitHubの可用性レポートは、サービス障害の発生状況や運用実績を確認するうえでは有用ですが、内容は月次の障害報告であり、新しい技術革新やアーキテクチャの進化を扱うものではありません。GitHub関連の話題は既出キーワードにも該当し、明確な新展開というより定期報告のため減点対象です。 [Editorial: AI-focused source +6]"
+    },
+    "b9420a662cd3c3332e3f17fd257804d0": {
+      "score": 41,
+      "title": "npm to end direct publishing with bypass-2FA tokens",
+      "date": "2026-12-15",
+      "reason": "[Claude API Evaluation] npmの直接公開における2FA回避トークンを廃止する方針は、パッケージ公開の安全性やサプライチェーン攻撃対策に関わる実務上重要な変更です。一方で、新しい技術やアーキテクチャの発明ではなく、既存の認証・運用ルールの強化が中心で、影響もnpm利用者に限定されます。そのため、セキュリティおよびOSS運用ニュースとしては一定の重要度があるものの、高評価帯には"
+    },
+    "83848ede50b4decb56c0fbae081771f2": {
+      "score": 48,
+      "title": "October 26, 2026",
+      "date": "2026-12-15",
+      "reason": "[Claude API Evaluation] Agent Platform Workbenchに対する組織ポリシーのカスタム制約がGAとなり、インスタンスの作成・更新を構成単位で許可・拒否でき、dry-runにも対応した点は、企業向けクラウド運用やガバナンスに実用的な価値があります。一方で、業界の前提を変える新機能ではなく、依存パッケージや証明書更新、既知の脆弱性修正が中心です。また、既に取り上"
+    },
+    "12f4933574bbbe7a1922754e7ef8b75f": {
+      "score": 42,
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "date": "2026-12-15",
+      "reason": "[Claude API Evaluation] AIツールを広告で無料提供するビジネスモデルと、1,000万人ではなく100万人規模のユーザー基盤、ARR 750万ドル、1,500万ドルの資金調達は、AIサービスの収益化や普及状況を示す点で注目に値します。一方で、技術的なブレークスルーや新しいアーキテクチャの発表ではなく、主眼は資金調達と事業モデルです。また、AI関連トピックは直近の放送で既出のた"
+    },
+    "fcdaa13b45f0005053986268df0f9b59": {
+      "score": 41,
+      "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
+      "date": "2026-12-15",
+      "reason": "[Claude API Evaluation] 自然言語のプロンプトからiPhone、iPad、Android向けのカスタムホーム画面ウィジェットを生成する機能は、AIをOSのUI生成・操作レイヤーへ拡張する具体的なプロダクト進化として注目度があります。一方で、現時点ではClaudeアプリ内のウィジェット生成にとどまり、OS全体の前提を変えるほどの技術的インパクトや普及範囲は確認できません。また、"
+    }
+  },
+  "outputs": {
+    "blog_path": "out/2026-12-15/blog.md",
+    "show_notes_path": "out/2026-12-15/show_notes.md",
+    "script_path": "out/2026-12-15/script_2hosts.md",
+    "audio_path": "out/2026-12-15/episode_audio.wav",
+    "video_full_path": null,
+    "note_draft_path": "out/2026-12-15/note_draft.md",
+    "eyecatch_path": null,
+    "chapters_path": "out/2026-12-15/chapters.json"
+  },
+  "cost": {
+    "llm": [
+      {
+        "model": "gpt-5.6-luna",
+        "calls": 35,
+        "input_tokens": 33063,
+        "output_tokens": 10728,
+        "cost_usd": 0.019486
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "calls": 20,
+        "input_tokens": 53384,
+        "output_tokens": 10844,
+        "cost_usd": 0.215208
+      },
+      {
+        "model": "gpt-6-luna",
+        "calls": 6,
+        "input_tokens": 97495,
+        "output_tokens": 1830,
+        "cost_usd": 0.010665
+      }
+    ],
+    "tts": {
+      "chars": 4904,
+      "audio_sec": 710.0,
+      "cost_usd": 0.136943
+    },
+    "openai_tts_details": [],
+    "total_cost_usd": 0.472301
+  }
+}

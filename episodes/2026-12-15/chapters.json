@@ -1,0 +1,42 @@
+[
+  {
+    "start_sec": 0.0,
+    "title": "オープニング",
+    "url": null
+  },
+  {
+    "start_sec": 21.48,
+    "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+    "url": "https://arxiv.org/abs/2612.19048"
+  },
+  {
+    "start_sec": 128.06,
+    "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
+    "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/"
+  },
+  {
+    "start_sec": 215.61,
+    "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+    "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/"
+  },
+  {
+    "start_sec": 329.72,
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "url": "https://openai.com/index/enterprise-ai-in-2027"
+  },
+  {
+    "start_sec": 454.58,
+    "title": "Jensen’s Amends, Elon’s Halt and a Fond Farewell",
+    "url": "https://www.theinformation.com/articles/jensens-amends-elons-halt-fond-farewell"
+  },
+  {
+    "start_sec": 612.14,
+    "title": "October 26, 2026",
+    "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes#October_26_2026"
+  },
+  {
+    "start_sec": 725.02,
+    "title": "エンディング",
+    "url": null
+  }
+]

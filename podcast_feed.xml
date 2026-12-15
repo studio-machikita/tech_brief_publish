@@ -25,6 +25,80 @@
     <itunes:type>episodic</itunes:type>
     <podcast:guid>c8740be2-51f9-4580-b870-b33d3c21aa21</podcast:guid>
     <item>
+      <title>#256 文化か数値か?LLMの数学的推論における文化的バイアスと数値への脆弱性の切り分け ほか</title>
+      <description>Tech News Radio Show Notes - #256 (2026-12-15)
+
+エピソード情報
+• エピソード: #256
+• 日付: 2026-12-15
+• 尺: 約 12 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning (https://arxiv.org/abs/2612.19048)
+• Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus (https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/)
+• re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands (https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/)
+• re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands (https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/)
+• re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands (https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/)
+
+注目の深掘り
+• AI use is accelerating. So is the gap between companies. (https://openai.com/index/enterprise-ai-in-2027)
+
+小ネタ・その他
+• Jensen’s Amends, Elon’s Halt and a Fond Farewell (https://www.theinformation.com/articles/jensens-amends-elons-halt-fond-farewell)
+• October 26, 2026 (https://docs.cloud.google.com/vertex-ai/docs/release-notes#October_26_2026)
+• October 26, 2026 (https://docs.cloud.google.com/vertex-ai/docs/release-notes#October_25_2026)
+• October 26, 2026 (https://docs.cloud.google.com/vertex-ai/docs/release-notes#October_20_2026)</description>
+      <enclosure url="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-15/episode_audio.mp3" length="12062252" type="audio/mpeg" />
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">Studio Machikita-2026-12-15</guid>
+      <itunes:duration>12:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>文化か数値か?LLMの数学的推論における文化的バイアスと数値への脆弱性の切り分け ほか</itunes:title>
+      <itunes:episode>256</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>Tech News Radio Show Notes - #256 (2026-12-15)
+
+エピソード情報
+• エピソード: #256
+• 日付: 2026-12-15
+• 尺: 約 12 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning (https://arxiv.org/abs/2612.19048)
+• Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus (https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/)
+• re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands (https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/)
+• re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands (https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/)
+• re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands (https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/)
+
+注目の深掘り
+• AI use is accelerating. So is the gap between companies. (https://openai.com/index/enterprise-ai-in-2027)
+
+小ネタ・その他
+• Jensen’s Amends, Elon’s Halt and a Fond Farewell (https://www.theinformation.com/articles/jensens-amends-elons-halt-fond-farewell)
+• October 26, 2026 (https://docs.cloud.google.com/vertex-ai/docs/release-notes#October_26_2026)
+• October 26, 2026 (https://docs.cloud.google.com/vertex-ai/docs/release-notes#October_25_2026)
+• October 26, 2026 (https://docs.cloud.google.com/vertex-ai/docs/release-notes#October_20_2026)</itunes:summary>
+      <link>https://technewsradio.tokyo/episodes/2026-12-15/index.html</link>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="オープニング" />
+        <psc:chapter start="00:00:21.480" title="Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning" href="https://arxiv.org/abs/2612.19048" />
+        <psc:chapter start="00:02:08.060" title="Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus" href="https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/" />
+        <psc:chapter start="00:03:35.610" title="re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands" href="https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/" />
+        <psc:chapter start="00:05:29.720" title="AI use is accelerating. So is the gap between companies." href="https://openai.com/index/enterprise-ai-in-2027" />
+        <psc:chapter start="00:07:34.580" title="Jensen’s Amends, Elon’s Halt and a Fond Farewell" href="https://www.theinformation.com/articles/jensens-amends-elons-halt-fond-farewell" />
+        <psc:chapter start="00:10:12.140" title="October 26, 2026" href="https://docs.cloud.google.com/vertex-ai/docs/release-notes#October_26_2026" />
+        <psc:chapter start="00:12:05.020" title="エンディング" />
+      </psc:chapters>
+    </item>
+    <item>
       <title>#255 NVIDIAの「Nanolize」、AIエージェントで肥大化したコードベースをゼロから再構築 ほか</title>
       <description>Tech News Radio Show Notes - #255 (2026-12-14)
 
