@@ -25,6 +25,74 @@
     <itunes:type>episodic</itunes:type>
     <podcast:guid>c8740be2-51f9-4580-b870-b33d3c21aa21</podcast:guid>
     <item>
+      <title>#257 Google新音楽生成モデル「Lyria 4」、ギターのリフやハミングのメロディを一曲に仕上げる ほか</title>
+      <description>Tech News Radio Show Notes - #257 (2026-12-16)
+
+エピソード情報
+• エピソード: #257
+• 日付: 2026-12-16
+• 尺: 約 12 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs (https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/)
+• November 09, 2026 (https://docs.cloud.google.com/vertex-ai/docs/release-notes#November_09_2026)
+• November 09, 2026 (https://docs.cloud.google.com/vertex-ai/docs/release-notes#November_01_2026)
+• Undertone · Offline messaging through sound (https://sparkyniner.github.io/undertone/)
+
+注目の深掘り
+• How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock (https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/)
+
+小ネタ・その他
+• The judgement bubble (https://openai.com/index/the-judgement-bubble)
+• Dynamic Weird Machine Programming (https://openai.com/index/dynamic-weird-machine-programming)</description>
+      <enclosure url="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-16/episode_audio.mp3" length="11549612" type="audio/mpeg" />
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">Studio Machikita-2026-12-16</guid>
+      <itunes:duration>12:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>Google新音楽生成モデル「Lyria 4」、ギターのリフやハミングのメロディを一曲に仕上げる ほか</itunes:title>
+      <itunes:episode>257</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>Tech News Radio Show Notes - #257 (2026-12-16)
+
+エピソード情報
+• エピソード: #257
+• 日付: 2026-12-16
+• 尺: 約 12 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs (https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/)
+• November 09, 2026 (https://docs.cloud.google.com/vertex-ai/docs/release-notes#November_09_2026)
+• November 09, 2026 (https://docs.cloud.google.com/vertex-ai/docs/release-notes#November_01_2026)
+• Undertone · Offline messaging through sound (https://sparkyniner.github.io/undertone/)
+
+注目の深掘り
+• How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock (https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/)
+
+小ネタ・その他
+• The judgement bubble (https://openai.com/index/the-judgement-bubble)
+• Dynamic Weird Machine Programming (https://openai.com/index/dynamic-weird-machine-programming)</itunes:summary>
+      <link>https://technewsradio.tokyo/episodes/2026-12-16/index.html</link>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="オープニング" />
+        <psc:chapter start="00:00:22.010" title="Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs" href="https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/" />
+        <psc:chapter start="00:02:02.850" title="November 09, 2026" href="https://docs.cloud.google.com/vertex-ai/docs/release-notes#November_09_2026" />
+        <psc:chapter start="00:04:02.540" title="Undertone · Offline messaging through sound" href="https://sparkyniner.github.io/undertone/" />
+        <psc:chapter start="00:05:46.950" title="How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock" href="https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/" />
+        <psc:chapter start="00:07:41.460" title="The judgement bubble" href="https://openai.com/index/the-judgement-bubble" />
+        <psc:chapter start="00:09:32.540" title="Dynamic Weird Machine Programming" href="https://openai.com/index/dynamic-weird-machine-programming" />
+        <psc:chapter start="00:11:31.590" title="エンディング" />
+      </psc:chapters>
+    </item>
+    <item>
       <title>#256 文化か数値か?LLMの数学的推論における文化的バイアスと数値への脆弱性の切り分け ほか</title>
       <description>Tech News Radio Show Notes - #256 (2026-12-15)
 

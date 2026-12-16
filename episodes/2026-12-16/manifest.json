@@ -1,0 +1,380 @@
+{
+  "date": "2026-12-16",
+  "episode_date_local": "2026-12-16",
+  "content_snapshot_date": "2026-12-16",
+  "show_length_sec": 721,
+  "audio_size": 11549612,
+  "generated_at": "2026-12-16T09:19:11.436490+00:00",
+  "is_mock": false,
+  "picks": [
+    {
+      "item_id": "item-42924d45",
+      "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+      "title_ja": "Google新音楽生成モデル「Lyria 4」、ギターのリフやハミングのメロディを一曲に仕上げる",
+      "one_liner": "Google、部分編集できる音楽AI「Lyria 4」公開",
+      "fingerprint": "42924d45e8ea111f0235b50d67b4db7e",
+      "score": 95,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder"
+      ]
+    },
+    {
+      "item_id": "item-eb1fb88b",
+      "title": "November 09, 2026",
+      "title_ja": "Colab EnterpriseでPython 3.13が利用可能に",
+      "one_liner": "Colab EnterpriseでPython 3.13が利用可能に",
+      "fingerprint": "eb1fb88be7384cae501566f4904c8902",
+      "score": 61,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Vertex AI Release Notes",
+        "Vertex AI Release Notes"
+      ]
+    },
+    {
+      "item_id": "item-c16d32b3",
+      "title": "Undertone · Offline messaging through sound",
+      "title_ja": "Undertone・音でつなぐオフラインメッセージング",
+      "one_liner": "音だけで端末同士が投稿を届け合う",
+      "fingerprint": "c16d32b338c16760ffe00aefaa0f2f09",
+      "score": 55,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Hacker News Top"
+      ]
+    },
+    {
+      "item_id": "item-d4b07764",
+      "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+      "title_ja": "チャーチルダウンズ、Amazon BedrockでPaddock PROをダービー規模のアクセスに対応させた方法",
+      "one_liner": "競馬AI「Paddock PRO」をダービー級の負荷に備えさせた",
+      "fingerprint": "d4b07764fce92237ce1d77b7f5a836f8",
+      "score": 54,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "AWS Machine Learning"
+      ]
+    },
+    {
+      "item_id": "item-f0b9b81c",
+      "title": "The judgement bubble",
+      "title_ja": "判断のバブル",
+      "one_liner": "超知能AIでも人の判断は残る",
+      "fingerprint": "f0b9b81cc6075bfa9b11c5915a23b0fc",
+      "score": 49,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "item_id": "item-a1fea1e7",
+      "title": "Dynamic Weird Machine Programming",
+      "title_ja": "動的ウィアードマシン・プログラミング",
+      "one_liner": "AIが突いたNGINX脆弱性、悪用は想定より確実か",
+      "fingerprint": "a1fea1e7a5ccc3ee129ef1465fb7aefa",
+      "score": 49,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "OpenAI News"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item_id": "item-78168c40",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring"
+    },
+    {
+      "item_id": "item-05bc4ea6",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks"
+    },
+    {
+      "item_id": "item-1a71118f",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust"
+    },
+    {
+      "item_id": "item-bc07a4ef",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Nscale Said to Have Discussed Google Investment, Chip Deal"
+    },
+    {
+      "item_id": "item-a83519dc",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 19, 2026"
+    },
+    {
+      "item_id": "item-18b5d421",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew"
+    },
+    {
+      "item_id": "item-19835db7",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Audit your ad accounts from Claude: 19 checks for wasted spend and broken tracking"
+    },
+    {
+      "item_id": "item-61c00941",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp"
+    },
+    {
+      "item_id": "item-1f469e14",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report"
+    },
+    {
+      "item_id": "item-49ed2eda",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Open call for guest investigators in the life sciences"
+    },
+    {
+      "item_id": "item-f911c9d0",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Inwit’s Top Investors to Pool Stakes, Plan Take-Private Offer"
+    },
+    {
+      "item_id": "item-bda2c30a",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "On-demand secret scanning expands to VS Code Chat"
+    },
+    {
+      "item_id": "item-29f73cd0",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Secret scanning adds detectors for Datadog and Siemens"
+    },
+    {
+      "item_id": "item-68e51a57",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!"
+    },
+    {
+      "item_id": "item-ccf7428c",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says."
+    },
+    {
+      "item_id": "item-0928b1e5",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Update on the May 2026 GitHub security incident"
+    },
+    {
+      "item_id": "item-3a12ea2f",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "I figured out how to handle cell phones in my classroom"
+    },
+    {
+      "item_id": "item-aafb753a",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Vimeo Promo Codes: 40% Off This December 2026"
+    }
+  ],
+  "score_cache": {
+    "3a12ea2f53b280c6a21ea1eaa580504b": {
+      "score": 4,
+      "title": "I figured out how to handle cell phones in my classroom",
+      "date": "2026-12-16",
+      "reason": "[Claude API Evaluation] 教室での携帯電話の扱い方に関する一般的な教育・運用上の話題であり、ソフトウェア技術、AI、クラウド、プログラミング言語などの技術革新とは直接関係しません。具体的な技術的内容や業界への影響も示されていないため、一般消費者向け・非技術的な記事として最低評価帯に分類します。"
+    },
+    "f0b9b81cc6075bfa9b11c5915a23b0fc": {
+      "score": 49,
+      "title": "The judgement bubble",
+      "date": "2026-12-16",
+      "reason": "[Claude API Evaluation] 超知能AIが普及しても人間の判断が必要となる理由を、助言を受けるコストや意思決定の観点から論じる記事です。AI時代の設計思想やヒューマン・イン・ザ・ループを考える材料にはなりますが、具体的な技術、製品、アーキテクチャ、研究成果の発表ではなく、概念的・論説的な内容にとどまります。既出キーワードのAIに関連しますが、既存技術の続報というより判断論の新しい"
+    },
+    "1a71118f60fbf2d5ee8cd0fdb8a2c498": {
+      "score": 43,
+      "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
+      "date": "2026-12-16",
+      "reason": "[Claude API Evaluation] Anthropicの長期的なAIガバナンスや安全性に関わる人事であり、AI業界に一定の示唆はあるものの、具体的な技術革新や製品、アーキテクチャの発表ではありません。既出のAI関連テーマと重なるため減点し、影響範囲と即時性も限定的と評価しました。 [Editorial: AI-focused source +6; AI/SaaS topic +5]"
+    },
+    "d4b07764fce92237ce1d77b7f5a836f8": {
+      "score": 54,
+      "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+      "date": "2026-12-16",
+      "reason": "[Claude API Evaluation] Amazon Bedrock上で大規模イベント向けのエージェント型AIを運用するため、スロットリング対策、プロンプト最適化、キャッシュ、ツール呼び出し、評価用の正解データやシミュレーション環境まで具体的に扱っており、実運用の設計知見として価値があります。一方で、AI・Amazon・Bedrock・エージェント関連は直近放送済みのキーワードと重複してお"
+    },
+    "05bc4ea6eabff583116b71a12aa25369": {
+      "score": 47,
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "date": "2026-12-16",
+      "reason": "[Claude API Evaluation] コーディングエージェントの実行効率をエネルギー消費という観点で定量評価し、Terminal-Bench 4.1で競合比41%削減という具体的な結果を示している点は、開発基盤やAI運用の改善に有益です。一方で、GitHub・Copilot・AIエージェントに関する既出テーマと直接重複しており、新モデルや根本的なアーキテクチャ革新ではなく分析結果の報告に"
+    },
+    "29f73cd06a1797a7257f686061a1c045": {
+      "score": 22,
+      "title": "Secret scanning adds detectors for Datadog and Siemens",
+      "date": "2026-12-16",
+      "reason": "[Claude API Evaluation] GitHubのSecret ScanningにDatadog v2アプリケーションキーとSiemensコードトークンの検出器が追加される、実務上は有用なセキュリティ運用改善です。ただし、業界の前提を変える技術革新ではなく、対象サービスを増やす限定的な機能拡張にとどまります。さらに、既出キーワードのGitHubおよびセキュリティ運用に関連する同系統の話"
+    },
+    "a83519dcb8e30a42884e0dbd090f884d": {
+      "score": 35,
+      "title": "October 19, 2026",
+      "date": "2026-12-16",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2の更新ですが、内容は依存パッケージの更新と、Jupyter Serverのターミナル設定がDataprocプラグイン設定を上書きする不具合の修正に限定されています。開発環境の安定性やコンテナ起動時の設定適用には有用な変更ですが、アーキテクチャの刷新や新機能、業界への大きな波及はありません。また、既"
+    },
+    "18b5d4218a8e37ed5f13671ce4e279db": {
+      "score": 35,
+      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+      "date": "2026-12-16",
+      "reason": "[Claude API Evaluation] Vantaの人員を16%削減するニュースは、SaaSスタートアップの急拡大後に生じる生産性・組織設計・コスト管理の問題を示す事例です。エンジニア視点では、チーム増加に伴う開発速度の低下や意思決定の複雑化を考える材料になりますが、新技術やアーキテクチャの革新、業界全体を変える具体的な発表ではありません。"
+    },
+    "42924d45e8ea111f0235b50d67b4db7e": {
+      "score": 95,
+      "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+      "date": "2026-12-16",
+      "reason": "[Claude API Evaluation] 音声・音楽生成AIの新モデルで、ギターリフやハミングなどのユーザー入力を起点に、歌詞・セクション・ステム単位をテキスト指示で編集できる点は技術的な新規性が高いです。楽曲全体を再生成せず部分編集できるため、生成品質だけでなく制作ワークフローにも影響し、クリエイター向けAIツールとしての実用性も具体的です。一方で、現時点では提供範囲が限定的で、音楽制作業"
+    },
+    "68e51a576a8d166ebf22bbc106c0674a": {
+      "score": 17,
+      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+      "date": "2026-12-16",
+      "reason": "[Claude API Evaluation] Ars TechnicaのAI担当記者募集に関する求人告知であり、AI技術、アーキテクチャ、製品、研究成果などの具体的な技術革新は含まれていません。エンジニアリングへの直接的な影響や業界の前提を変える要素もないため、ニュースとしての技術的重要度は最低水準です。 [Editorial: AI-focused source +6; AI/SaaS top"
+    },
+    "aafb753afb22f67af5b3851ddcc1a8b8": {
+      "score": 4,
+      "title": "Vimeo Promo Codes: 40% Off This December 2026",
+      "date": "2026-12-16",
+      "reason": "[Claude API Evaluation] Vimeoの会員向けプロモーションコードと割引情報に関する一般消費者向けキャンペーンであり、技術革新、ソフトウェアアーキテクチャ、開発者向け機能、業界への影響はありません。エンジニア視点での新規性や技術的な重要度が極めて低いため、最低評価帯としました。"
+    },
+    "f911c9d0415ac14c88e396f853bd0426": {
+      "score": 27,
+      "title": "Inwit’s Top Investors to Pool Stakes, Plan Take-Private Offer",
+      "date": "2026-12-16",
+      "reason": "[Claude API Evaluation] イタリア最大の通信タワー事業者に対する共同支配と非公開化提案であり、通信インフラ業界や投資・競争環境には影響しますが、ソフトウェア技術、クラウド、AI、アーキテクチャの革新を伴うニュースではありません。エンジニア視点での直接的な技術的インパクトは限定的なため、低めの評価です。"
+    },
+    "bc07a4ef3cf5b02c58a73c93cad236d0": {
+      "score": 43,
+      "title": "Nscale Said to Have Discussed Google Investment, Chip Deal",
+      "date": "2026-12-16",
+      "reason": "[Claude API Evaluation] GoogleがNscaleへの出資とTPU購入を組み合わせる可能性は、GPU依存を分散させるAIインフラ市場やクラウド事業者間の提携に影響し得るため、エンジニア視点では注目度があります。一方で、現時点では協議段階で実現性や条件が不明確で、技術仕様や正式な製品発表もありません。AI関連トピックとして既出キーワードとの重複減点も考慮し、重要度は中程度と評"
+    },
+    "19835db79fb130e829ac22b76d6f7372": {
+      "score": 33,
+      "title": "Audit your ad accounts from Claude: 19 checks for wasted spend and broken tracking",
+      "date": "2026-12-16",
+      "reason": "[Claude API Evaluation] ClaudeとMCPコネクタを通じて広告アカウントを監査し、19種類のルールベース検査と自然言語による結果説明を組み合わせる実務的な事例です。広告費の浪費、GA4との計測乖離、コンバージョン連携停止などを定期的に発見できる点は有用で、AIを業務ツールに組み込む具体性もあります。一方で、基盤技術やモデル自体の革新ではなく、既存の広告分析・ルール監査をC"
+    },
+    "c16d32b338c16760ffe00aefaa0f2f09": {
+      "score": 55,
+      "title": "Undertone · Offline messaging through sound",
+      "date": "2026-12-16",
+      "reason": "[Claude API Evaluation] インターネット接続を必要とせず、音波を通信媒体としてメッセージを送受信する発想は、災害時通信や近距離デバイス連携などに応用可能な技術的な新規性があります。既存のBluetoothや近距離無線とは異なる通信レイヤーを提供できる点は興味深い一方、通信速度、到達距離、騒音環境での信頼性、プライバシー、対応デバイスの普及度などの制約が大きく、業界の前提を変え"
+    },
+    "a1fea1e7a5ccc3ee129ef1465fb7aefa": {
+      "score": 49,
+      "title": "Dynamic Weird Machine Programming",
+      "date": "2026-12-16",
+      "reason": "[Claude API Evaluation] 動的ワイアードマシン・プログラミングを用いて、NGINXのHTTP/2脆弱性の実 exploitability を再評価する点は、AIによる脆弱性分析の実用化として技術的に興味深く、影響も広い。一方で、主題はセキュリティ脆弱性の検証であり、直ちに業界の前提を変える新製品や基盤技術の発表ではない。また、AIやモデルを活用したセキュリティ分析という既出キ"
+    },
+    "49ed2eda8a5cda9059966e614828cbe1": {
+      "score": 29,
+      "title": "Open call for guest investigators in the life sciences",
+      "date": "2026-12-16",
+      "reason": "[Claude API Evaluation] 生命科学分野の客員研究員募集に関する告知であり、研究コミュニティには意義がありますが、ソフトウェア技術、AI、クラウド、アーキテクチャなどの直接的な技術革新や業界への影響は限定的です。記事の具体的な研究内容や新技術も示されていないため、エンジニア向けニュースとしての重要度は低めです。 [Editorial: AI-focused source +6]"
+    },
+    "78168c40059e60605d71773119a3d3b9": {
+      "score": 49,
+      "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+      "date": "2026-12-16",
+      "reason": "[Claude API Evaluation] Amazon Bedrock AgentCore Policyで入力・出力のマスキング、抑制、割り込みを制御できるようになり、エージェントやツール連携におけるガバナンス実装の柔軟性が増す点は実務的に重要です。一方で、既存のGuardrailsおよびAgentCoreの機能拡張であり、業界の前提を変える新技術ではありません。さらに、直近の既出キーワード"
+    },
+    "0928b1e5c4c487a6be659a4e83bc8916": {
+      "score": 16,
+      "title": "Update on the May 2026 GitHub security incident",
+      "date": "2026-12-16",
+      "reason": "[Claude API Evaluation] GitHubのセキュリティインシデントに関する原因・影響・再発防止策の報告であり、実務上は重要ですが、技術革新や開発者向けアーキテクチャの進化ではなく、セキュリティ対応・運用改善に分類されます。さらにGitHubおよびセキュリティ関連の話題は直近の放送済みキーワードと重複しており、明確な新技術の発表ではないため減点しました。 [Editorial: "
+    },
+    "bda2c30ae800c67f084167e545fcc56e": {
+      "score": 27,
+      "title": "On-demand secret scanning expands to VS Code Chat",
+      "date": "2026-12-16",
+      "reason": "[Claude API Evaluation] VS Code ChatのCopilotセッションにもオンデマンドのシークレットスキャンが拡張された点は、開発時の認証情報漏えい防止に有用ですが、既存機能の対応範囲拡大にとどまり、アーキテクチャや業界の前提を変える革新性は限定的です。セキュリティ運用寄りの話題であり、既出キーワードであるGitHubやCopilotと同じ文脈の続報にあたるため、重複分"
+    },
+    "eb1fb88be7384cae501566f4904c8902": {
+      "score": 61,
+      "title": "November 09, 2026",
+      "date": "2026-12-16",
+      "reason": "[Claude API Evaluation] Colab EnterpriseでPython 3.13が利用可能になり、デフォルトのランタイムテンプレートも最新バージョンへ移行するため、開発環境の新機能・性能改善を取り込める実務的なアップデートです。主要プログラミング言語に関する変更として一定の重要度はありますが、Python自体の新規リリースではなく、既存ランタイムには影響せず、Colab E"
+    },
+    "61c00941e7785246b4195b11e1e0faf1": {
+      "score": 30,
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "date": "2026-12-16",
+      "reason": "[Claude API Evaluation] インドでのiOS限定アプリ提供とWhatsApp上の競合サービス排除に関するニュースで、Metaのプロダクト戦略やプラットフォーム競争には関係しますが、技術仕様・アーキテクチャ・AIモデルなどの具体的な革新は示されていません。提供地域と対応OSも限定的で、エンジニアへの直接的な影響や業界全体を変えるインパクトは小さいため、低めに評価します。"
+    },
+    "1f469e14451a1def1a37e9ea812909ad": {
+      "score": 30,
+      "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
+      "date": "2026-12-16",
+      "reason": "[Claude API Evaluation] AI安全性に関する重要な続報であり、評価報告の透明性、企業と議会の情報共有、第三者検証の実効性に関わります。ただし、技術的な新機能やアーキテクチャの進展ではなく、主題は規制・ガバナンス寄りです。また、既出キーワードのAnthropic/ClaudeおよびAI安全性に直接関連するため、重複分を減点しました。 [Editorial: AI-focused"
+    },
+    "ccf7428c1cd2c14738c4af92bb431fea": {
+      "score": 17,
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "date": "2026-12-16",
+      "reason": "[Claude API Evaluation] スマートグラスなどのモバイルAIデバイスは将来的な展開として興味深いものの、現時点では具体的な製品仕様・技術方式・提供価値が示されておらず、単なる幹部発言にとどまります。一般消費者向けガジェットという性質上、エンジニアリングへの直接的な影響も限定的です。また、既に取り上げ済みのAIおよびAmazon関連トピックと重なるため、重複分を考慮して低く評価し"
+    }
+  },
+  "outputs": {
+    "blog_path": "out/2026-12-16/blog.md",
+    "show_notes_path": "out/2026-12-16/show_notes.md",
+    "script_path": "out/2026-12-16/script_2hosts.md",
+    "audio_path": "out/2026-12-16/episode_audio.wav",
+    "video_full_path": null,
+    "note_draft_path": "out/2026-12-16/note_draft.md",
+    "eyecatch_path": null,
+    "chapters_path": "out/2026-12-16/chapters.json"
+  },
+  "cost": {
+    "llm": [
+      {
+        "model": "gpt-5.6-luna",
+        "calls": 36,
+        "input_tokens": 27414,
+        "output_tokens": 10981,
+        "cost_usd": 0.01866
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "calls": 20,
+        "input_tokens": 50050,
+        "output_tokens": 10408,
+        "cost_usd": 0.20418
+      },
+      {
+        "model": "gpt-6-luna",
+        "calls": 6,
+        "input_tokens": 92398,
+        "output_tokens": 1717,
+        "cost_usd": 0.010098
+      }
+    ],
+    "tts": {
+      "chars": 4717,
+      "audio_sec": 678.4,
+      "cost_usd": 0.130837
+    },
+    "openai_tts_details": [],
+    "total_cost_usd": 0.463775
+  }
+}
