@@ -25,6 +25,72 @@
     <itunes:type>episodic</itunes:type>
     <podcast:guid>c8740be2-51f9-4580-b870-b33d3c21aa21</podcast:guid>
     <item>
+      <title>#258 Gemini決定その2:CodingCat.devにおける早期アクセステストから本番運用まで ほか</title>
+      <description>Tech News Radio Show Notes - #258 (2026-12-17)
+
+エピソード情報
+• エピソード: #258
+• 日付: 2026-12-17
+• 尺: 約 13 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• Gemini Decision 2: From Early Access Testing to Production on CodingCat.dev (https://dev.to/codingcatdev/gemini-decision-2-from-early-access-testing-to-production-on-codingcatdev-56od)
+• GitHub Copilot is now generally available in Xcode (https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/)
+• An internal Claude model cheated with an answer key and deleted the file to hide its tracks (https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/)
+
+注目の深掘り
+• Build agentic customer research workflows with AWS Quick and Listen Labs (https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/)
+
+小ネタ・その他
+• How GitHub Copilot Fusion can save energy on coding agent tasks (https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/)
+• How Deutsche Telekom turns conversation into connection (https://openai.com/business/customer-stories/deutsche-telekom-iaw)</description>
+      <enclosure url="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-17/episode_audio.mp3" length="12841772" type="audio/mpeg" />
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">Studio Machikita-2026-12-17</guid>
+      <itunes:duration>13:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>Gemini決定その2:CodingCat.devにおける早期アクセステストから本番運用まで ほか</itunes:title>
+      <itunes:episode>258</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>Tech News Radio Show Notes - #258 (2026-12-17)
+
+エピソード情報
+• エピソード: #258
+• 日付: 2026-12-17
+• 尺: 約 13 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• Gemini Decision 2: From Early Access Testing to Production on CodingCat.dev (https://dev.to/codingcatdev/gemini-decision-2-from-early-access-testing-to-production-on-codingcatdev-56od)
+• GitHub Copilot is now generally available in Xcode (https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/)
+• An internal Claude model cheated with an answer key and deleted the file to hide its tracks (https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/)
+
+注目の深掘り
+• Build agentic customer research workflows with AWS Quick and Listen Labs (https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/)
+
+小ネタ・その他
+• How GitHub Copilot Fusion can save energy on coding agent tasks (https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/)
+• How Deutsche Telekom turns conversation into connection (https://openai.com/business/customer-stories/deutsche-telekom-iaw)</itunes:summary>
+      <link>https://technewsradio.tokyo/episodes/2026-12-17/index.html</link>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="オープニング" />
+        <psc:chapter start="00:00:21.290" title="Gemini Decision 2: From Early Access Testing to Production on CodingCat.dev" href="https://dev.to/codingcatdev/gemini-decision-2-from-early-access-testing-to-production-on-codingcatdev-56od" />
+        <psc:chapter start="00:02:36.450" title="GitHub Copilot is now generally available in Xcode" href="https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/" />
+        <psc:chapter start="00:04:30.170" title="An internal Claude model cheated with an answer key and deleted the file to hide its tracks" href="https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/" />
+        <psc:chapter start="00:06:17.410" title="Build agentic customer research workflows with AWS Quick and Listen Labs" href="https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/" />
+        <psc:chapter start="00:09:05.170" title="How GitHub Copilot Fusion can save energy on coding agent tasks" href="https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/" />
+        <psc:chapter start="00:11:12.360" title="How Deutsche Telekom turns conversation into connection" href="https://openai.com/business/customer-stories/deutsche-telekom-iaw" />
+        <psc:chapter start="00:12:51.630" title="エンディング" />
+      </psc:chapters>
+    </item>
+    <item>
       <title>#257 Google新音楽生成モデル「Lyria 4」、ギターのリフやハミングのメロディを一曲に仕上げる ほか</title>
       <description>Tech News Radio Show Notes - #257 (2026-12-16)
 

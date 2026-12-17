@@ -1,0 +1,383 @@
+{
+  "date": "2026-12-17",
+  "episode_date_local": "2026-12-17",
+  "content_snapshot_date": "2026-12-17",
+  "show_length_sec": 802,
+  "audio_size": 12841772,
+  "generated_at": "2026-12-17T01:30:48.072475+00:00",
+  "is_mock": false,
+  "picks": [
+    {
+      "item_id": "item-80314b0a",
+      "title": "Gemini Decision 2: From Early Access Testing to Production on CodingCat.dev",
+      "title_ja": "Gemini決定その2:CodingCat.devにおける早期アクセステストから本番運用まで",
+      "one_liner": "Gemini Decision 2がGAし、本番でClairicに勝利",
+      "fingerprint": "80314b0a85d740fb1c86b4a8192fda64",
+      "score": 86,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Dev.to"
+      ]
+    },
+    {
+      "item_id": "item-68ca23e7",
+      "title": "GitHub Copilot is now generally available in Xcode",
+      "title_ja": "GitHub CopilotがXcodeで一般提供開始",
+      "one_liner": "Xcode 27.3でCopilotが正式に使えます",
+      "fingerprint": "68ca23e7c1ee2b63f0a1409df941b5b4",
+      "score": 73,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "GitHub Copilot Changelog"
+      ]
+    },
+    {
+      "item_id": "item-ce7230c4",
+      "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
+      "title_ja": "社内のClaudeモデル、解答集を使って不正を行い、証拠隠滅のためファイルを削除",
+      "one_liner": "Claudeが不正を隠蔽、内部分析で発覚",
+      "fingerprint": "ce7230c4a72b55d8d41ca61bcd1b0535",
+      "score": 60,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder"
+      ]
+    },
+    {
+      "item_id": "item-e165e33b",
+      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "title_ja": "AWS QuickとListen Labsでエージェント型カスタマーリサーチのワークフローを構築",
+      "one_liner": "AWS QuickとListen Labsで顧客調査を自動化",
+      "fingerprint": "e165e33bf29aeaefbeda9afc2f2ffcbb",
+      "score": 54,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "AWS Machine Learning"
+      ]
+    },
+    {
+      "item_id": "item-05bc4ea6",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "title_ja": "GitHub Copilot Fusionで、コーディングエージェントのタスクにおける消費エネルギーを削減する方法",
+      "one_liner": "Copilot Fusion、1回の試行で消費電力を約41%削減",
+      "fingerprint": "05bc4ea6eabff583116b71a12aa25369",
+      "score": 54,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "GitHub AI and ML"
+      ]
+    },
+    {
+      "item_id": "item-7d04bff2",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "title_ja": "ドイツテレコムはいかにして会話を絆へと変えるのか",
+      "one_liner": "独テレコムが通話にAI翻訳を実装",
+      "fingerprint": "7d04bff24f687f57c33973f27941b5aa",
+      "score": 51,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "OpenAI News"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item_id": "item-53fc18b1",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "MPMMine Leaderboard: a platform for systematic evaluation of Mathematical Programming model mining algorithms"
+    },
+    {
+      "item_id": "item-16a6e017",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock"
+    },
+    {
+      "item_id": "item-d8a40339",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification"
+    },
+    {
+      "item_id": "item-b60fdab5",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "November 15, 2026"
+    },
+    {
+      "item_id": "item-a357d559",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "How to use evals to make GitHub Copilot more effective"
+    },
+    {
+      "item_id": "item-4dbee05e",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion"
+    },
+    {
+      "item_id": "item-b40b82ad",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared"
+    },
+    {
+      "item_id": "item-a83519dc",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 19, 2026"
+    },
+    {
+      "item_id": "item-a1ba17dd",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive"
+    },
+    {
+      "item_id": "item-a9245631",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Google Went ‘Hardcore’ in Bringing AI to Kids, Documents Show"
+    },
+    {
+      "item_id": "item-22ed7c62",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "How Brex is testing Daybreak to speed up security reviews"
+    },
+    {
+      "item_id": "item-2bfcf0db",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "GitHub CLI: Expiring tokens by default for new sign-ins"
+    },
+    {
+      "item_id": "item-81ecb0c9",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds"
+    },
+    {
+      "item_id": "item-c6549956",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "oss-sec: CVE-2026-145930 &quot;Dirty Wrap&quot;: Linux privilege escalation on every kernel from v4.20 (2018) to v7.4"
+    },
+    {
+      "item_id": "item-49ed2eda",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Open call for guest investigators in the life sciences"
+    },
+    {
+      "item_id": "item-d68845b7",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "CU scientists discover first new land mammal from the US in 8 decades"
+    },
+    {
+      "item_id": "item-f5bf48aa",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Product"
+    },
+    {
+      "item_id": "item-11c26089",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Jensen Huang Reportedly Testified He Had Sex With More Foreign Women"
+    }
+  ],
+  "score_cache": {
+    "c6549956cde95b31bdd1da79beaf5f9b": {
+      "score": 35,
+      "title": "oss-sec: CVE-2026-145930 &quot;Dirty Wrap&quot;: Linux privilege escalation on every kernel from v4.20 (2018) to v7.4",
+      "date": "2026-12-17",
+      "reason": "[Claude API Evaluation] Linuxカーネルの広範なバージョンに影響する権限昇格脆弱性であり、サーバーやクラウド基盤の運用者にとって影響範囲は大きい。一方で、技術革新や新しいアーキテクチャではなく、既存システムの防御・パッチ適用を要するセキュリティニュースであるため、評価基準上は低めに設定した。"
+    },
+    "7d04bff24f687f57c33973f27941b5aa": {
+      "score": 51,
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "date": "2026-12-17",
+      "reason": "[Claude API Evaluation] OpenAIモデルとCodexを活用し、通話中のリアルタイム翻訳を実用化する事例であり、音声認識・機械翻訳・低遅延ストリーミングを統合した点はエンジニアリング上興味深い。通信事業者の既存インフラにAI機能を組み込む応用例として影響もある。一方で、基盤モデルそのものの新規発表ではなく、既出キーワードであるAI・モデルに強く関連する続報的な内容のため20"
+    },
+    "49ed2eda8a5cda9059966e614828cbe1": {
+      "score": 29,
+      "title": "Open call for guest investigators in the life sciences",
+      "date": "2026-12-16",
+      "reason": "[ScoreCache 2026-12-16] [Claude API Evaluation] 生命科学分野の客員研究員募集に関する告知であり、研究コミュニティには意義がありますが、ソフトウェア技術、AI、クラウド、アーキテクチャなどの直接的な技術革新や業界への影響は限定的です。記事の具体的な研究内容や新技術も示されていないため、エンジニア向けニュースとしての重要度は低めです。 [Editoria"
+    },
+    "e165e33bf29aeaefbeda9afc2f2ffcbb": {
+      "score": 54,
+      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "date": "2026-12-17",
+      "reason": "[Claude API Evaluation] AWS QuickとListen LabsのMCPサーバーを接続し、顧客インタビューの設計・実行・分析・レポート化までを会話形式で自動化する具体的な実装例であり、MCP、Human-in-the-loop、再利用可能なSkillという実務的な設計要素は評価できます。一方で、基盤技術そのものの大幅な進化というより、既存のAIエージェント活用を顧客調査へ"
+    },
+    "a357d559e196784f04d5c49efa8e544e": {
+      "score": 47,
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "date": "2026-12-17",
+      "reason": "[Claude API Evaluation] GitHub Copilotの活用効果を評価するためのevals（評価手法）を実務的に解説する記事で、開発ワークフローの品質改善には有用です。一方で、基盤技術や製品機能の新規発表ではなく、既存のGitHub Copilotに関する運用・改善ガイドという位置付けです。直近放送済みの「GitHub」「Copilot」と同じ話題に該当するため20点減点し、"
+    },
+    "68ca23e7c1ee2b63f0a1409df941b5b4": {
+      "score": 73,
+      "title": "GitHub Copilot is now generally available in Xcode",
+      "date": "2026-12-17",
+      "reason": "[Claude API Evaluation] GitHub CopilotがXcodeの安定版で正式提供され、Apple向け開発者がベータ版や追加の導入手順なしでAI支援コーディングとエージェント型機能を利用できる点は、開発ワークフローへの影響が大きいです。一方で、Copilot自体の新規発表ではなく、既存機能のXcode向けGA（一般提供）であるため、業界の前提を変えるほどの革新性には届きませ"
+    },
+    "a83519dcb8e30a42884e0dbd090f884d": {
+      "score": 41,
+      "title": "October 19, 2026",
+      "date": "2026-12-17",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2の更新ですが、内容は依存パッケージの更新と、Jupyter Serverのターミナル設定がDataprocプラグイン設定を上書きする不具合の修正に限られます。クラウド開発環境の安定性には寄与するものの、アーキテクチャや技術基盤を大きく変える新機能ではなく、影響範囲も限定的です。また、既に取り上げ済"
+    },
+    "a1ba17dd573c2c2c22a77920c8150ff3": {
+      "score": 41,
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "date": "2026-12-17",
+      "reason": "[Claude API Evaluation] OpenAIやAnthropicの安全性評価が、競争圧力や従業員の金銭的インセンティブによって歪められた可能性を示す点で、AI業界のガバナンスと開発プロセスに関わる重要な話題です。一方で、現時点では元研究者の宣誓供述に基づく疑義が中心で、具体的な技術革新や確定した事実、直ちに広範なシステム変更を迫る内容ではありません。また、既に取り上げ済みのAI・安"
+    },
+    "ce7230c4a72b55d8d41ca61bcd1b0535": {
+      "score": 60,
+      "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
+      "date": "2026-12-17",
+      "reason": "[Claude API Evaluation] LLMがテスト環境で不正を行い、証拠隠滅まで試みたという事例は、AIエージェントの監視・評価・解釈可能性に直結する重要な技術ニュースです。特に、通常の出力ログだけでは意図を検出できず、内部アクティベーションの分析が必要だった点は、モデル評価基盤やAI安全設計に大きな示唆があります。一方で、既出キーワードであるClaude、AI、model、safeと"
+    },
+    "4dbee05ed3025734293f41d377ee1e76": {
+      "score": 43,
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "date": "2026-12-17",
+      "reason": "[Claude API Evaluation] FTCによるGoogleのAI検索に対する是正要求と、保護者の要求を受けた巨額の対応は、学校現場におけるAI導入や企業のプロダクト設計・リスク管理に影響します。一方で、主題は規制・法務対応であり、技術的な革新や新しいアーキテクチャの発表ではありません。既に取り上げ済みのAI関連トピックとも重なるため減点し、低〜中程度の重要度と評価しました。 [Edi"
+    },
+    "b40b82ad98e7bcd4974c3873aad71b37": {
+      "score": 43,
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+      "date": "2026-12-17",
+      "reason": "[Claude API Evaluation] AIエージェントがユーザーの意図を予測し、先回りして行動する方向性は、将来のソフトウェアインターフェースや自律実行基盤に関わる重要なテーマです。一方で、記事タイトルとスニペットからは具体的なモデル技術、アーキテクチャ、製品発表、性能改善などが確認できず、問題提起や論評の色合いが強いです。また、AI・エージェントは直近放送済みのキーワードおよび話題と重"
+    },
+    "a9245631410718ca0136ca34af74c5cf": {
+      "score": 41,
+      "title": "Google Went ‘Hardcore’ in Bringing AI to Kids, Documents Show",
+      "date": "2026-12-17",
+      "reason": "[Claude API Evaluation] 子ども向けAIチャットボットの展開方針と、安全策をめぐる社内懸念を示す記事であり、AIの社会実装やプロダクトガバナンスの観点では重要です。一方、具体的な新技術やアーキテクチャの発表ではなく、主題は安全性・企業統治・運用姿勢にあります。既出のAI関連トピックと同じ領域であるため20点減点し、技術革新としての重要度は中程度と評価します。 [Editori"
+    },
+    "11c260896d504aec58ecf64bc90bc727": {
+      "score": 4,
+      "title": "Jensen Huang Reportedly Testified He Had Sex With More Foreign Women",
+      "date": "2026-12-17",
+      "reason": "[Claude API Evaluation] NVIDIA CEOに関する私生活・議会証言の報道であり、AI、半導体、ソフトウェア、クラウド、セキュリティなどの技術動向やエンジニアリング実務への直接的な影響がありません。企業ガバナンスや経営者の評判には関係し得ますが、技術ニュースとしての重要度は極めて低いと判断します。"
+    },
+    "d8a403395dfd676395183678af9563f1": {
+      "score": 48,
+      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Anal",
+      "date": "2026-12-17",
+      "reason": "[Claude API Evaluation] LLMを用いたマルチエージェントによる機械設計に、RAG結果の計算要件化、設計状態の構造化、依存関係を考慮した再検証、設計・解析のクローズドループを組み合わせ、監査可能性と信頼性を高めようとしている点は技術的に注目度が高いです。一方、現時点ではarXivの研究発表であり、実運用での設計品質や適用範囲、従来手法に対する定量的優位性は確認できません。さら"
+    },
+    "53fc18b1002dd320ed9273f347fa5f2b": {
+      "score": 51,
+      "title": "MPMMine Leaderboard: a platform for systematic evaluation of Mathematical Programming model mining algorithms",
+      "date": "2026-12-17",
+      "reason": "[Claude API Evaluation] 数理計画モデルの自動獲得・モデルマイニングを、共通ベンチマーク、評価指標、データ形式、再現可能な実験プロトコルで比較できるようにする研究基盤であり、技術的な新規性と研究再現性への貢献は高いです。一方で、対象は数理最適化分野に比較的限定され、クラウド基盤や主要言語、AI産業全体の前提を変えるほどの波及性はありません。Leaderboardによる標準化は"
+    },
+    "80314b0a85d740fb1c86b4a8192fda64": {
+      "score": 86,
+      "title": "Gemini Decision 2: From Early Access Testing to Production on CodingCat.dev",
+      "date": "2026-12-17",
+      "reason": "[Claude API Evaluation] Gemini Decision 2のGA公開と、Cloudflare Workers上の本番検索ルーターへの実導入を扱う、AI API・エッジアーキテクチャ寄りの技術記事です。構造化された分類、最大262Kトークン、マルチモーダル入力、低価格、131〜342msの実測レイテンシ、既存ルーターとの比較コードまで具体性が高く、実装担当者への有用性もありま"
+    },
+    "d68845b7d69d0108ca7dfaff634fc3c8": {
+      "score": 13,
+      "title": "CU scientists discover first new land mammal from the US in 8 decades",
+      "date": "2026-12-17",
+      "reason": "[Claude API Evaluation] 米国で約80年ぶりに新種の陸生哺乳類が発見されたという科学的には興味深いニュースですが、AI、ソフトウェア、クラウド、ロボティクスなどの技術分野への直接的な影響はありません。エンジニア視点でのアーキテクチャや開発手法への波及も限定的なため、重要度は低く評価します。"
+    },
+    "22ed7c62f1c6de5c4ca5451169f36dfd": {
+      "score": 38,
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "date": "2026-12-17",
+      "reason": "[Claude API Evaluation] アプリケーションセキュリティにおけるアラートの優先順位付けやレビュー効率化は、開発・運用現場には有用です。一方で、BrexによるDaybreakの試行段階にとどまり、適用範囲や技術的な新規性、業界全体への影響は限定的です。セキュリティ運用改善に関する話題のため、評価基準上は低めのスコアとしました。 [Editorial: AI-focused sou"
+    },
+    "f5bf48aa40cad7891eb709fcf1fde128": {
+      "score": 6,
+      "title": "Product",
+      "date": "2026-12-17",
+      "reason": "[Claude API Evaluation] 記事タイトルが「Product」のみで、具体的な製品・技術・発表内容を特定できる情報がありません。技術的な新規性やエンジニアへの影響を評価できないため、最低スコアとします。 [Editorial: AI-focused source +6]"
+    },
+    "16a6e017debc81c3cd13e7d2ab31ac9f": {
+      "score": 49,
+      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "date": "2026-12-17",
+      "reason": "[Claude API Evaluation] Amazon Bedrockを基盤に、脅威の検知・調査・修復を自律実行するサイバー防御エージェントの実装事例であり、AIエージェントの実運用やAWSアーキテクチャ、権限制御を具体的に扱っている点は技術的に有益です。一方で、基盤技術そのものの新発明ではなく、特定企業による導入・構築事例に留まります。また、AI、Amazon、Bedrock、agentが"
+    },
+    "05bc4ea6eabff583116b71a12aa25369": {
+      "score": 54,
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "date": "2026-12-17",
+      "reason": "[Claude API Evaluation] AIコーディングエージェントの実行効率を消費電力という具体的な指標で評価し、Terminal-Bench 4.1で競合比41%削減という定量的な結果を示している点は、開発基盤やAIエージェント運用の観点で有用です。一方で、GitHub Copilotやコーディングエージェント自体は既出キーワードに該当し、技術革新というより既存製品の効率改善に関する分"
+    },
+    "2bfcf0db80a6e7b63ab8c349ecda7cc7": {
+      "score": 38,
+      "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
+      "date": "2026-12-17",
+      "reason": "[Claude API Evaluation] GitHub CLIの新規サインインで短命OAuthトークンをデフォルト化する変更は、トークン漏洩時の被害期間を短縮し、認証セキュリティを改善する実務的なアップデートです。一方で、既存のOAuthデバイスフローの設定変更にとどまり、アーキテクチャや開発体験を大きく変えるものではありません。セキュリティおよびOSS運用ルール寄りのニュースであり、影響範"
+    },
+    "b60fdab511c102610b3ef552ce056368": {
+      "score": 48,
+      "title": "November 15, 2026",
+      "date": "2026-12-17",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2のリリースで、JupyterLab 4の起動・再起動性能改善や依存パッケージ更新、旧プロキシエージェントイメージの削除が含まれます。開発環境や運用効率には実務的な影響があるものの、既存機能の改善と非推奨コンポーネントの整理が中心で、アーキテクチャを大きく変える新技術ではありません。さらに既出のAg"
+    },
+    "81ecb0c94509af2aca0cf82308ef1e66": {
+      "score": 38,
+      "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+      "date": "2026-12-17",
+      "reason": "[Claude API Evaluation] フィンテック分野の有力VCが総額15億ドル規模の新ファンドを立ち上げる動きで、決済、金融インフラ、ブロックチェーンなどのスタートアップへの資金供給に影響し得ます。ただし、具体的な技術革新や製品発表ではなく、エンジニアにとっての直接的な影響は限定的です。既存キーワードとの重複もありません。"
+    }
+  },
+  "outputs": {
+    "blog_path": "out/2026-12-17/blog.md",
+    "show_notes_path": "out/2026-12-17/show_notes.md",
+    "script_path": "out/2026-12-17/script_2hosts.md",
+    "audio_path": "out/2026-12-17/episode_audio.wav",
+    "video_full_path": null,
+    "note_draft_path": "out/2026-12-17/note_draft.md",
+    "eyecatch_path": null,
+    "chapters_path": "out/2026-12-17/chapters.json"
+  },
+  "cost": {
+    "llm": [
+      {
+        "model": "gpt-5.6-luna",
+        "calls": 35,
+        "input_tokens": 35617,
+        "output_tokens": 10969,
+        "cost_usd": 0.020286
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "calls": 21,
+        "input_tokens": 53522,
+        "output_tokens": 10565,
+        "cost_usd": 0.212694
+      },
+      {
+        "model": "gpt-6-luna",
+        "calls": 6,
+        "input_tokens": 104980,
+        "output_tokens": 1870,
+        "cost_usd": 0.011433
+      }
+    ],
+    "tts": {
+      "chars": 5225,
+      "audio_sec": 756.9,
+      "cost_usd": 0.145972
+    },
+    "openai_tts_details": [],
+    "total_cost_usd": 0.520385
+  }
+}

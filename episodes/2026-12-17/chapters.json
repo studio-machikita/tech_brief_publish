@@ -1,0 +1,42 @@
+[
+  {
+    "start_sec": 0.0,
+    "title": "オープニング",
+    "url": null
+  },
+  {
+    "start_sec": 21.29,
+    "title": "Gemini Decision 2: From Early Access Testing to Production on CodingCat.dev",
+    "url": "https://dev.to/codingcatdev/gemini-decision-2-from-early-access-testing-to-production-on-codingcatdev-56od"
+  },
+  {
+    "start_sec": 156.45,
+    "title": "GitHub Copilot is now generally available in Xcode",
+    "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/"
+  },
+  {
+    "start_sec": 270.17,
+    "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks",
+    "url": "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks/"
+  },
+  {
+    "start_sec": 377.41,
+    "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+    "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/"
+  },
+  {
+    "start_sec": 545.17,
+    "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"
+  },
+  {
+    "start_sec": 672.36,
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+  },
+  {
+    "start_sec": 771.63,
+    "title": "エンディング",
+    "url": null
+  }
+]
