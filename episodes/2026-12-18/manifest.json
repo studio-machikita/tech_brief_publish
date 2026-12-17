@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-18",
+  "episode_date_local": "2026-12-18",
+  "content_snapshot_date": "2026-12-18",
+  "show_length_sec": 731,
+  "audio_size": 11702444,
+  "generated_at": "2026-12-17T23:38:14.994403+00:00",
+  "is_mock": false,
+  "picks": [
+    {
+      "item_id": "item-18799904",
+      "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+      "title_ja": "GSカルテックスにおけるAmazon SageMaker AIを活用したエージェント駆動型MLOps(パート2)",
+      "one_liner": "ML新規導入が1週間から中央値4.3時間に",
+      "fingerprint": "18799904073b627ab25b9857d1666f3e",
+      "score": 90,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "AWS Machine Learning"
+      ]
+    },
+    {
+      "item_id": "item-928dc21b",
+      "title": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
+      "title_ja": "TRIDENT:トークン効率に優れたRAGのための選択後エビデンス説明責任",
+      "one_liner": "RAGの引用検証を選択後の推論問題として再定義",
+      "fingerprint": "928dc21bcfe6d6ef69592f531b583933",
+      "score": 84,
+      "allowed_action": "FULLTEXT_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows FULLTEXT_SUMMARY.",
+      "source_names": [
+        "arXiv CS.CL"
+      ]
+    },
+    {
+      "item_id": "item-c2f87eba",
+      "title": "GitHub - FedNazar/KittenRed: A byte-aligned, SIMD-friendly compressor with compression ratios close to zlib -9 and decode speeds close to LZ4 (x86-only)",
+      "title_ja": "GitHub - FedNazar/KittenRed: zlib -9に迫る圧縮率とLZ4並みの展開速度を持つ、バイト境界アラインでSIMDに適した圧縮ツール(x86専用)",
+      "one_liner": "zlib級の圧縮率とLZ4並みの展開速度を狙う圧縮器",
+      "fingerprint": "c2f87eba10ef280ea546bf34188a53fe",
+      "score": 55,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Hacker News Top"
+      ]
+    },
+    {
+      "item_id": "item-34077bd0",
+      "title": "List GitHub Code Quality findings with the GitHub MCP server",
+      "title_ja": "GitHub MCPサーバーでGitHub Code Qualityの検出結果を一覧表示",
+      "one_liner": "GitHub MCP serverでCode Quality所見を一覧取得",
+      "fingerprint": "34077bd045476a3065538538c2e7aa2a",
+      "score": 48,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "GitHub Copilot Changelog",
+        "GitHub Copilot Changelog"
+      ]
+    },
+    {
+      "item_id": "item-cb751fa1",
+      "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+      "title_ja": "Claudeの新機能「クイックライト」で、ほぼあらゆるデスクトップアプリに音声入力が可能に",
+      "one_liner": "Claudeデスクトップ版に音声入力のQuick Write登場",
+      "fingerprint": "cb751fa1f78725276edd67f15294689f",
+      "score": 48,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder"
+      ]
+    },
+    {
+      "item_id": "item-f9bd2890",
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "title_ja": "RSIGraph:スケーラブルなグラフ推論のための再帰的自己改善型プランナー",
+      "one_liner": "グラフ推論を自己改善するプランナー「RSIGraph」",
+      "fingerprint": "f9bd28901297ca8e833f28257b0f4225",
+      "score": 48,
+      "allowed_action": "FULLTEXT_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows FULLTEXT_SUMMARY.",
+      "source_names": [
+        "arXiv CS.AI"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item_id": "item-a357d559",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "How to use evals to make GitHub Copilot more effective"
+    },
+    {
+      "item_id": "item-446aaf10",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "PerfectTed is making AI everyone’s advantage"
+    },
+    {
+      "item_id": "item-b60fdab5",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "November 15, 2026"
+    },
+    {
+      "item_id": "item-9c4a2949",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government"
+    },
+    {
+      "item_id": "item-f692aa62",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion"
+    },
+    {
+      "item_id": "item-2f206818",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Build and refine dashboards through conversation in AWS Quick"
+    },
+    {
+      "item_id": "item-09242717",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "OpenAI Executives Discussed Springtime IPO"
+    },
+    {
+      "item_id": "item-ccd8aeb2",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Adding a kill-switch and signed receipts to an MCP server: a minimal pattern"
+    },
+    {
+      "item_id": "item-e4814b7d",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Pangram Bounty Claimed!"
+    },
+    {
+      "item_id": "item-1a523f2f",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Global post-election report"
+    },
+    {
+      "item_id": "item-aa118c4a",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says"
+    },
+    {
+      "item_id": "item-a83519dc",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 19, 2026"
+    },
+    {
+      "item_id": "item-f5a836de",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Rerun checks and manage reviews from pull request Overview"
+    },
+    {
+      "item_id": "item-49ed2eda",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Open call for guest investigators in the life sciences"
+    },
+    {
+      "item_id": "item-470b249c",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use"
+    },
+    {
+      "item_id": "item-5268c297",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "NAB Says Some Users Can’t See Account Balance, Transaction Data"
+    },
+    {
+      "item_id": "item-98fba507",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "The Gear That’s Helping Me Become a Minimalist Traveler"
+    },
+    {
+      "item_id": "item-f5bf48aa",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Product"
+    }
+  ],
+  "score_cache": {
+    "c2f87eba10ef280ea546bf34188a53fe": {
+      "score": 55,
+      "title": "GitHub - FedNazar/KittenRed: A byte-aligned, SIMD-friendly compressor with compression ratios close to zlib -9 and decod",
+      "date": "2026-12-18",
+      "reason": "[Claude API Evaluation] zlib級の圧縮率とLZ4級のデコード速度を狙う、SIMD対応・バイトアラインドな新しい圧縮アルゴリズムは、ストレージ効率や高速データ処理に関わる技術的に興味深いOSSです。特にx86環境での性能最適化には実用性があります。一方で、対象がGitHub上の単一プロジェクトで、x86限定かつ実測ベンチマークや採用実績が不明なため、クラウド基盤や主要言語の"
+    },
+    "1a523f2fb7a7e22ad02c7a257288e417": {
+      "score": 35,
+      "title": "Global post-election report",
+      "date": "2026-12-18",
+      "reason": "[Claude API Evaluation] AIの選挙利用や誤情報対策、選挙システム保護に関する報告であり、社会的な影響は大きい一方、技術的な新規性や具体的な製品・アーキテクチャの発表ではなく、ガバナンスと安全対策が中心です。既出キーワードのAIおよびChatGPT関連の話題と近く、同一テーマとして減点しました。 [Editorial: AI-focused source +6; AI/Saa"
+    },
+    "49ed2eda8a5cda9059966e614828cbe1": {
+      "score": 29,
+      "title": "Open call for guest investigators in the life sciences",
+      "date": "2026-12-16",
+      "reason": "[ScoreCache 2026-12-16] [ScoreCache 2026-12-16] [Claude API Evaluation] 生命科学分野の客員研究員募集に関する告知であり、研究コミュニティには意義がありますが、ソフトウェア技術、AI、クラウド、アーキテクチャなどの直接的な技術革新や業界への影響は限定的です。記事の具体的な研究内容や新技術も示されていないため、エンジニア向けニュー"
+    },
+    "2f2068185eb0cd2d6b0688ec807ff8d0": {
+      "score": 41,
+      "title": "Build and refine dashboards through conversation in AWS Quick",
+      "date": "2026-12-18",
+      "reason": "[Claude API Evaluation] AWS Quickで自然言語による対話を通じて複数シートの分析やダッシュボードを構築・改善できる点は、BI開発の作業フローを効率化する実用的なクラウド機能です。分析エディタとの連携や公開までの一連の流れが具体的で、データ活用の民主化という影響もあります。一方で、基盤技術や業界の前提を変える発表ではなく、既存のAI・エージェント系トピックと近い「会話に"
+    },
+    "a357d559e196784f04d5c49efa8e544e": {
+      "score": 47,
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "date": "2026-12-18",
+      "reason": "[Claude API Evaluation] GitHub Copilotの出力品質や開発者向けスキルを、evals（評価テスト）で継続的に改善する実践ガイドであり、AI開発支援の信頼性・再現性を高める点は有用です。一方で、既存技術の運用改善に関するステップ解説で、アーキテクチャや基盤そのものを変える発表ではありません。また、直近の既出キーワードであるGitHubおよびCopilotと同じ中心テ"
+    },
+    "34077bd045476a3065538538c2e7aa2a": {
+      "score": 48,
+      "title": "List GitHub Code Quality findings with the GitHub MCP server",
+      "date": "2026-12-18",
+      "reason": "[Claude API Evaluation] GitHub MCPサーバーにコード品質の指摘一覧取得ツールが追加され、AIエージェントがリポジトリ内の問題を番号検索なしで発見・トリアージできる点は、開発者体験と自動化の改善として実用性があります。一方で、既存のGitHub・MCP・エージェント関連の話題の延長線上にある機能追加であり、アーキテクチャや業界の前提を変えるほどの革新ではありません。直"
+    },
+    "a83519dcb8e30a42884e0dbd090f884d": {
+      "score": 33,
+      "title": "October 19, 2026",
+      "date": "2026-12-18",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2の更新ですが、内容は依存パッケージの更新と、Jupyter Serverのターミナル設定がDataprocプラグイン設定を上書きする問題の修正に限られます。開発・運用上の安定性には寄与するものの、新機能やアーキテクチャの革新、広範な影響を持つ技術発表ではありません。また、既出キーワードである「Ag"
+    },
+    "f692aa6297ba8dde40381d6753832db2": {
+      "score": 43,
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "date": "2026-12-18",
+      "reason": "[Claude API Evaluation] 自動運転ロボタクシーの実運用拡大地域で発生した事故であり、ロボティクス分野の安全検証、センサー・制御ソフトウェア、遠隔監視、運行エリア拡張の判断に関わる実務的な重要性があります。一方、単独事故で負傷者がなく、スニペットからは新技術や設計変更などの具体的な革新性も確認できないため、業界の前提を変えるほどではありません。"
+    },
+    "cb751fa1f78725276edd67f15294689f": {
+      "score": 48,
+      "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+      "date": "2026-12-18",
+      "reason": "[Claude API Evaluation] Claudeデスクトップアプリに、キーボードショートカットで各種アプリへ音声入力できるQuick Writeを追加し、60言語対応や音声による文書・プレゼン作成まで実現している点は、日常の入力ワークフローを改善する実用的なAI機能です。Mac・Windows・Linuxを横断して動作するため影響範囲も一定ありますが、基盤モデルや開発者向けアーキテクチ"
+    },
+    "470b249c86fcfb72362135b4b664bd14": {
+      "score": 24,
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "date": "2026-12-18",
+      "reason": "[Claude API Evaluation] OpenAIのスマートスピーカー計画延期は、同社のハードウェア戦略や法人向け展開を考える上では一定の示唆がありますが、現時点では製品の具体的な技術仕様や市場投入、業界構造を変える新展開が示されていません。一般消費者向けガジェットの発売延期という性質が強く、エンジニアリング面での新規性・影響範囲は限定的です。 [Editorial: AI-focuse"
+    },
+    "98fba507d037bc7679f5ab3adcf7eb9f": {
+      "score": 6,
+      "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
+      "date": "2026-12-18",
+      "reason": "[Claude API Evaluation] 旅行用アクセサリーやバックパックを紹介する一般消費者向けガジェット記事であり、ソフトウェア、AI、クラウド、プログラミング言語などの技術革新やエンジニアリング上の重要な進展は含まれていません。"
+    },
+    "5268c29739aeea9a54cd5d11a3bed7cf": {
+      "score": 24,
+      "title": "NAB Says Some Users Can’t See Account Balance, Transaction Data",
+      "date": "2026-12-18",
+      "reason": "[Claude API Evaluation] 銀行顧客が残高や取引履歴を閲覧できない障害であり、金融サービスの可用性・信頼性には影響しますが、記事からは技術的な原因や広範なシステム障害の詳細は確認できません。AIやクラウド基盤、プログラミング言語などの技術革新ではなく、単一金融機関の運用上のインシデントに留まるため、低評価とします。"
+    },
+    "09242717b61c8ec0cf548a17140b2b4a": {
+      "score": 41,
+      "title": "OpenAI Executives Discussed Springtime IPO",
+      "date": "2026-12-18",
+      "reason": "[Claude API Evaluation] OpenAIのIPO計画はテック業界やAI企業の資本調達、研究開発投資、競争環境に影響し得るため、業界ニュースとしての注目度は高い一方、現時点では上場申請も時期も未確定の観測段階です。新しい技術、アーキテクチャ、開発者向け機能の発表ではなく、エンジニアへの直接的な影響も限定的なため、中程度のスコアとしました。既出キーワードに関連するAI企業の話題では"
+    },
+    "f9bd28901297ca8e833f28257b0f4225": {
+      "score": 48,
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "date": "2026-12-18",
+      "reason": "[Claude API Evaluation] LLMを用いたグラフ推論に対し、グラフ分割と複数の推論タスクを組み合わせ、再帰的に計画を改善するアーキテクチャを提案しており、複雑なグラフアルゴリズムへの適用という技術的な新規性は高いです。一方で、論文段階の研究であり、実運用での性能・スケーラビリティ・改善の安定性はスニペットから確認できません。また、LLM、エージェント、推論モデルに関する話題は直"
+    },
+    "928dc21bcfe6d6ef69592f531b583933": {
+      "score": 84,
+      "title": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
+      "date": "2026-12-18",
+      "reason": "[Claude API Evaluation] RAGにおける検索・短縮候補選定後の引用検証バイアスを、統計的なpost-selection inferenceとして扱い、証拠の説明責任を契約スコープで管理するTRIDENTは、LLMアプリケーションの信頼性と評価設計に直結する新規性の高い研究です。単なるモデル性能向上ではなく、検索ポリシーによって選ばれた根拠に対して検証器を適切に校正するという、"
+    },
+    "ccd8aeb209ee4abd685c199d7334c4d6": {
+      "score": 38,
+      "title": "Adding a kill-switch and signed receipts to an MCP server: a minimal pattern",
+      "date": "2026-12-18",
+      "reason": "[Claude API Evaluation] MCPサーバーに対するキルスイッチ、予算制限、署名付きレシート、ハッシュチェーンを実装する具体的な設計パターンであり、エージェントが外部システムや資金を操作する際の監査性・停止性を高める点は実務的に有用です。一方で、業界全体の前提を変える新技術というより、セキュリティおよび運用ガバナンスの改善提案です。また、既出のagent/agents/agent"
+    },
+    "e4814b7d0361019175707837eb8a4387": {
+      "score": 36,
+      "title": "Pangram Bounty Claimed!",
+      "date": "2026-12-18",
+      "reason": "[Claude API Evaluation] Pangramの検出技術に対するバウンティ達成の報告と考えられ、AI生成コンテンツ検出の堅牢性や評価手法に関わる技術的な話題です。ただし、タイトルだけでは具体的な手法・影響範囲・再現性が不明で、業界の前提を変えるほどの発表とは評価しにくい内容です。AI関連で既出テーマと重なるため、重複分として減点しています。"
+    },
+    "446aaf102789ec816c2ca254abe63e86": {
+      "score": 47,
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "date": "2026-12-18",
+      "reason": "[Claude API Evaluation] 食品ブランドがChatGPT、Codex、OpenAI APIを活用し、創作支援や業務自動化、チームの拡張を実現した事例で、AIの実運用という点では一定の示唆があります。一方で、新しいモデルやアーキテクチャ、技術的ブレークスルーの発表ではなく、主眼は企業の導入事例です。また、直近に取り上げ済みのAIやモデル関連と同じ文脈のため、重複分を減点しました。"
+    },
+    "f5bf48aa40cad7891eb709fcf1fde128": {
+      "score": 6,
+      "title": "Product",
+      "date": "2026-12-17",
+      "reason": "[ScoreCache 2026-12-17] [Claude API Evaluation] 記事タイトルが「Product」のみで、具体的な製品・技術・発表内容を特定できる情報がありません。技術的な新規性やエンジニアへの影響を評価できないため、最低スコアとします。 [Editorial: AI-focused source +6]"
+    },
+    "18799904073b627ab25b9857d1666f3e": {
+      "score": 90,
+      "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+      "date": "2026-12-18",
+      "reason": "[Claude API Evaluation] 複数の機械学習モデルを標準テンプレートと単一のJenkinsパイプラインに統合し、Claude CodeとAmazon Bedrockを活用したエージェントでMLOps作業を並列・自動化している点は、実運用に直結するアーキテクチャ改善です。モデル追加のオンボーディングを1週間から中央値4.3時間へ短縮したという具体的な効果もあり、企業内ML基盤の生産"
+    },
+    "f5a836dee74ee0cec42b4b72db84ae26": {
+      "score": 30,
+      "title": "Rerun checks and manage reviews from pull request Overview",
+      "date": "2026-12-18",
+      "reason": "[Claude API Evaluation] GitHubのプルリクエスト画面で失敗したチェックの再実行やレビュー管理が容易になる、開発者体験の改善です。日常的なワークフロー効率化には有用ですが、技術基盤やアーキテクチャを変えるほどの新規性・影響範囲はありません。さらに、既出キーワードのGitHubに該当し、同分野の続報として明確な大規模機能革新とは言いにくいため減点しています。 [Editor"
+    },
+    "b60fdab511c102610b3ef552ce056368": {
+      "score": 47,
+      "title": "November 15, 2026",
+      "date": "2026-12-18",
+      "reason": "[Claude API Evaluation] クラウド上の開発環境であるAgent Platform Workbenchの更新で、JupyterLab 4の起動・再起動高速化や依存パッケージ更新、非推奨プロキシエージェントの削除が含まれます。開発者体験と運用保守性には一定の影響がありますが、既存機能の改善と整理が中心で、アーキテクチャを大きく変える新技術ではありません。また、直近に取り上げ済みの"
+    },
+    "aa118c4aa2e0d836fc600fa711635be5": {
+      "score": 35,
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "date": "2026-12-18",
+      "reason": "[Claude API Evaluation] チャットボットがギャンブル助長や自殺関連の安全策を回避したとされる点は、LLMの安全設計、ガードレール、リスク評価、監査ログの不備を考えるうえで重要です。一方で、現時点では訴訟で主張された内容であり、技術的な新機能やアーキテクチャの革新ではありません。法的責任や安全運用に関するニュースとしての性質が強いため、評価は低〜中程度に留めます。"
+    },
+    "9c4a2949c6a41c5b679ec167e65bbf82": {
+      "score": 46,
+      "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
+      "date": "2026-12-18",
+      "reason": "[Claude API Evaluation] AIを悪用したとされるサイバー攻撃が民間企業と米政府機関に広がっており、影響範囲は大きい一方、現時点では攻撃者や侵入経路、情報流出の有無が確定していません。Microsoft IISの脆弱性悪用も重要ですが、技術革新というよりセキュリティインシデントの続報に近い内容です。また、既にAI関連の話題が取り上げ済みで、同じくAIとサイバー攻撃の角度が中心で"
+    }
+  },
+  "outputs": {
+    "blog_path": "out/2026-12-18/blog.md",
+    "show_notes_path": "out/2026-12-18/show_notes.md",
+    "script_path": "out/2026-12-18/script_2hosts.md",
+    "audio_path": "out/2026-12-18/episode_audio.wav",
+    "video_full_path": null,
+    "note_draft_path": "out/2026-12-18/note_draft.md",
+    "eyecatch_path": null,
+    "chapters_path": "out/2026-12-18/chapters.json"
+  },
+  "cost": {
+    "llm": [
+      {
+        "model": "gpt-5.6-luna",
+        "calls": 34,
+        "input_tokens": 25888,
+        "output_tokens": 10533,
+        "cost_usd": 0.017817
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "calls": 21,
+        "input_tokens": 50685,
+        "output_tokens": 10508,
+        "cost_usd": 0.20645
+      },
+      {
+        "model": "gpt-6-luna",
+        "calls": 6,
+        "input_tokens": 107133,
+        "output_tokens": 1741,
+        "cost_usd": 0.011584
+      }
+    ],
+    "tts": {
+      "chars": 4665,
+      "audio_sec": 686.3,
+      "cost_usd": 0.13236
+    },
+    "openai_tts_details": [],
+    "total_cost_usd": 0.488211
+  }
+}

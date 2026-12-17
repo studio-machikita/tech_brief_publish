@@ -1,0 +1,1271 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GSカルテックスにおけるAmazon SageMaker AIを活用したエージェント駆動型MLOps(パート2) ほか | Tech News Radio</title>
+<style>:root {
+  --bg: #121212;
+  --surface: #1E1E1E;
+  --surface-strong: #252525;
+  --border: rgba(255, 255, 255, 0.05);
+  --text: #E0E0E0;
+  --text-muted: #A0A0A0;
+  --accent: #00D8FF;
+  --accent-light: #6C8AFF;
+  --accent-soft: rgba(0, 216, 255, 0.1);
+  --success: #10b981;
+  --warning: #f59e0b;
+  --strong: #fff;
+  --border-radius: 12px;
+}
+[data-theme="light"] {
+  --bg: #f5f5f5;
+  --surface: #ffffff;
+  --surface-strong: #f0f0f0;
+  --border: rgba(0, 0, 0, 0.08);
+  --text: #1a1a1a;
+  --text-muted: #666666;
+  --accent: #0099b3;
+  --accent-light: #5060c0;
+  --accent-soft: rgba(0, 153, 179, 0.08);
+  --success: #059669;
+  --warning: #d97706;
+  --strong: #000;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  transition: background 0.3s, color 0.3s;
+}
+a { color: var(--accent-light); text-decoration: none; }
+a:hover { text-decoration: underline; }
+button, input, textarea, select { font: inherit; }
+.container { max-width: 800px; margin: 0 auto; padding: 40px 20px 80px; }
+
+/* Header */
+header {
+  border-bottom: 1px solid var(--border);
+  padding: 0;
+  margin-bottom: 0;
+}
+header .container { padding: 24px 20px; }
+header h1 { font-size: 1.5rem; font-weight: 700; }
+header h1 a { color: var(--strong); }
+header h1 a:hover { text-decoration: none; }
+header p { color: var(--text-muted); font-size: 0.95rem; margin-top: 0.25rem; }
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+.nav-links {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+.nav-links::-webkit-scrollbar { display: none; }
+.nav-links a {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  font-weight: bold;
+  padding: 8px 16px;
+  transition: color 0.2s ease;
+}
+.nav-links a:hover { color: var(--strong); text-decoration: none; }
+.theme-toggle {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  cursor: pointer;
+  font-size: 1.1rem;
+  padding: 0.35rem 0.6rem;
+  line-height: 1;
+  transition: background 0.3s, border-color 0.3s;
+}
+.theme-toggle:hover { border-color: var(--accent); }
+
+/* Section titles */
+.section-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: var(--strong);
+  letter-spacing: 0.05em;
+}
+.section-subtitle {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin: 40px 0 20px;
+  color: var(--strong);
+}
+.section-desc {
+  color: var(--text-muted);
+  margin-bottom: 32px;
+  font-size: 0.95rem;
+}
+
+/* Grid layout */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+.col-half { width: calc(50% - 12px); }
+.col-full { width: 100%; }
+
+/* Cards */
+.card {
+  background: var(--surface);
+  border-radius: var(--border-radius);
+  padding: 28px;
+  box-sizing: border-box;
+  border: 1px solid var(--border);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.6);
+  border-color: rgba(0, 216, 255, 0.3);
+}
+[data-theme="light"] .card:hover {
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+  border-color: rgba(0, 153, 179, 0.3);
+}
+.card h2 {
+  font-size: 1.25rem;
+  color: var(--strong);
+  margin-top: 0;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.card ul { list-style: none; padding-left: 0; margin: 0; }
+.card li {
+  position: relative;
+  padding-left: 1.8em;
+  margin-bottom: 14px;
+  font-size: 0.95rem;
+  color: var(--text);
+}
+.card li:last-child { margin-bottom: 0; }
+.list-check li::before { content: '\2713'; position: absolute; left: 0; color: var(--accent); font-weight: bold; font-size: 1.1em; }
+.list-arrow li::before { content: '\2794'; position: absolute; left: 0; color: var(--text-muted); font-size: 0.9em; top: 0.1em; }
+.list-dot li::before { content: '\25A0'; position: absolute; left: 0; color: var(--text-muted); font-size: 0.6em; top: 0.5em; }
+
+/* Hero card */
+.hero-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
+  padding: 28px;
+  margin-bottom: 16px;
+}
+.hero-title {
+  font-size: 1.5rem;
+  color: var(--strong);
+  margin-top: 0;
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+.hero-description {
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+.hero-description:last-of-type { margin-bottom: 24px; }
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.hero-pill {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid rgba(0, 216, 255, 0.3);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+[data-theme="light"] .hero-pill {
+  border-color: rgba(0, 153, 179, 0.3);
+}
+
+/* RSS link */
+.rss-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+  margin-bottom: 16px;
+}
+.rss-link:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+
+/* Episode list & cards */
+.episodes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.episode-card {
+  display: block;
+  background: var(--surface);
+  border-radius: var(--border-radius);
+  padding: 20px 24px;
+  border: 1px solid var(--border);
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.episode-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+  border-color: rgba(0, 216, 255, 0.3);
+  text-decoration: none;
+}
+[data-theme="light"] .episode-card:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+  border-color: rgba(0, 153, 179, 0.3);
+}
+.episode-card:hover .episode-title {
+  color: var(--accent);
+}
+.episode-date {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+.episode-title {
+  font-size: 1.15rem;
+  color: var(--accent-light);
+  margin: 0 0 12px 0;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+.episode-meta {
+  display: flex;
+  gap: 16px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* technewsradio lab */
+.lab-banner {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--border-radius);
+  padding: 18px 24px;
+  margin-bottom: 16px;
+  text-decoration: none;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+.lab-banner:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  text-decoration: none;
+}
+.lab-banner-label {
+  font-size: 0.8rem;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+.lab-banner-title {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: var(--strong);
+}
+.lab-banner-more {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+.lab-card-description {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* Content card (markdown pages) */
+.content-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
+  padding: 28px;
+  margin-bottom: 24px;
+}
+.content-card h1 { font-size: 1.8rem; font-weight: bold; color: var(--strong); margin-bottom: 8px; letter-spacing: 0.05em; }
+.content-card h2 { font-size: 1.25rem; color: var(--strong); margin-top: 28px; margin-bottom: 16px; }
+.content-card h3 { font-size: 1.05rem; color: var(--accent-light); margin-top: 20px; margin-bottom: 8px; }
+.content-card p { margin-bottom: 12px; color: var(--text); }
+.content-card ul, .content-card ol { margin-left: 1.5rem; margin-bottom: 12px; }
+.content-card li { margin-bottom: 6px; }
+
+/* Notice card */
+.notice-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
+  padding: 28px;
+  margin-bottom: 24px;
+  margin-top: 32px;
+}
+.notice-card h2 {
+  font-size: 1.25rem;
+  color: var(--accent-light);
+  margin-top: 0;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(108, 138, 255, 0.2);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.notice-card h3 {
+  font-size: 1rem;
+  color: var(--accent-light);
+  margin-bottom: 12px;
+}
+.notice-card ul { list-style: none; padding-left: 0; margin: 0; }
+.notice-card li {
+  position: relative;
+  padding-left: 1.8em;
+  margin-bottom: 14px;
+  font-size: 0.95rem;
+}
+.notice-card li::before {
+  content: '\25A0';
+  position: absolute;
+  left: 0;
+  color: var(--text-muted);
+  font-size: 0.6em;
+  top: 0.5em;
+}
+.notice-card li:last-child { margin-bottom: 0; }
+
+/* Pagination */
+.page-heading {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: var(--strong);
+}
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin: 24px 0;
+}
+.pagination a,
+.pagination span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.4rem;
+  padding: 0.55rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.88rem;
+}
+.pagination a:hover {
+  border-color: var(--accent);
+  text-decoration: none;
+}
+.pagination .current {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+.pagination .summary {
+  min-width: auto;
+  color: var(--text-muted);
+  background: transparent;
+  border: none;
+}
+
+/* Episode page */
+.episode-page .cover {
+  width: 100%;
+  height: auto;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: var(--border-radius);
+  margin-bottom: 2rem;
+  display: block;
+}
+.episode-page audio {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+/* プレイヤー直下の「〜で聴く」導線 */
+.listen-on {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: -0.25rem 0 1.5rem;
+}
+.listen-on-label {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-right: 0.25rem;
+}
+.listen-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--strong);
+  font-size: 0.85rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+.listen-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+}
+.episode-page .content {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+.episode-page .content h1 { font-size: 1.4rem; margin-bottom: 1rem; border-bottom: 1px solid var(--border); padding-bottom: 0.75rem; color: var(--strong); }
+.episode-page .content h2 { font-size: 1.2rem; margin-top: 1.5rem; margin-bottom: 0.75rem; color: var(--accent-light); }
+.episode-page .content h3 { font-size: 1.05rem; margin-top: 1.25rem; margin-bottom: 0.5rem; }
+.episode-page .content p { margin-bottom: 0.75rem; }
+.episode-page .content ul, .episode-page .content ol { margin-left: 1.5rem; margin-bottom: 0.75rem; }
+.episode-page .content li { margin-bottom: 0.3rem; }
+.episode-page .content strong { color: var(--strong); }
+.episode-page .content em { color: var(--text-muted); }
+.episode-page .content hr { border: none; border-top: 1px solid var(--border); margin: 1.5rem 0; }
+.episode-page .content a { word-break: break-all; }
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 0;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 8px;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+.tabs::-webkit-scrollbar { display: none; }
+.tab-btn {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 8px 8px 0 0;
+  transition: color 0.2s ease;
+  position: relative;
+}
+.tab-btn:hover { color: var(--strong); }
+.tab-btn.active { color: var(--accent); }
+.tab-btn.active::after {
+  content: '';
+  position: absolute;
+  bottom: -9px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Disclosure list */
+.disclosure-list {
+  list-style: none;
+  margin-left: 0;
+}
+.disclosure-list li {
+  position: relative;
+  padding-left: 1rem;
+}
+.disclosure-list li::before {
+  content: '\2022';
+  position: absolute;
+  left: 0;
+  color: var(--accent-light);
+}
+
+/* Buttons */
+.button-link,
+.consent-action {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  padding: 0.7rem 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.button-link:hover,
+.consent-action:hover {
+  border-color: var(--accent);
+}
+.button-link.primary,
+.consent-action.primary {
+  background: var(--accent-light);
+  border-color: var(--accent-light);
+  color: #fff;
+}
+.button-link.primary:hover,
+.consent-action.primary:hover {
+  opacity: 0.85;
+}
+
+/* Contact form */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.form-grid {
+  display: flex;
+  gap: 20px;
+}
+.form-grid > div { flex: 1; }
+.contact-form label {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--text);
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+  width: 100%;
+  box-sizing: border-box;
+  background: var(--bg);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: var(--strong);
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+[data-theme="light"] .contact-form input,
+[data-theme="light"] .contact-form textarea,
+[data-theme="light"] .contact-form select {
+  border-color: var(--border);
+}
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(0, 216, 255, 0.2);
+}
+.contact-form textarea {
+  min-height: 180px;
+  resize: vertical;
+}
+.checkbox-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+.checkbox-row input { width: auto; }
+.contact-form button {
+  background: var(--accent-light);
+  color: #fff;
+  font-weight: bold;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  padding: 14px;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+  width: 100%;
+}
+.contact-form button:hover { opacity: 0.85; }
+.contact-form button:active { transform: scale(0.98); }
+.fine-print {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+/* Footer */
+.footer-social {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  transition: all 0.2s ease;
+}
+.footer-social a:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  text-decoration: none;
+}
+.footer-spotify {
+  width: auto !important;
+  border-radius: 6px !important;
+  padding: 0 8px;
+}
+.footer-directory {
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+.spotify-badge {
+  height: 20px;
+  width: auto;
+  display: block;
+}
+.spotify-badge-light { display: none; }
+.spotify-badge-dark { display: block; }
+[data-theme="light"] .spotify-badge-light { display: block; }
+[data-theme="light"] .spotify-badge-dark { display: none; }
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+}
+.footer-links a,
+.footer-links button {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+.footer-links button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+footer {
+  border-top: 1px solid var(--border);
+  padding: 1.5rem 0 2rem;
+  margin-top: 2rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+footer .container { padding: 0 20px; }
+
+/* Consent banner */
+.consent-banner {
+  position: fixed;
+  left: 1rem;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 1000;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 1rem 1rem 0.9rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+}
+.consent-banner[hidden] { display: none; }
+.consent-banner h3 {
+  font-size: 1rem;
+  margin-bottom: 0.45rem;
+}
+.consent-banner p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 0.8rem;
+}
+.consent-actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+/* Feedback Form */
+.feedback-section {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  border-radius: 12px;
+  background: var(--card-bg, var(--surface));
+}
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.feedback-form fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+.star-rating {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  gap: 0.25rem;
+}
+.star-rating input { display: none; }
+.star-rating label {
+  cursor: pointer;
+  font-size: 1.5rem;
+  color: var(--text-muted);
+}
+.star-rating label::before { content: "★"; }
+.star-rating input:checked ~ label,
+.star-rating label:hover,
+.star-rating label:hover ~ label {
+  color: #f5a623;
+}
+.feedback-form label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: var(--text);
+}
+.feedback-form textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: inherit;
+  resize: vertical;
+}
+.feedback-form button {
+  margin-top: 0.5rem;
+  padding: 0.5rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+}
+.feedback-form button:hover {
+  opacity: 0.9;
+}
+
+/* SNS Share Buttons */
+.share-buttons {
+  display: flex;
+  gap: 1rem;
+  margin: 1.5rem 0;
+  flex-wrap: wrap;
+}
+.share-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  font-weight: 600;
+}
+.share-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+.share-x { color: var(--accent); }
+.share-x:hover { background: var(--accent-soft); }
+.share-fb { color: #1877f2; }
+.share-fb:hover { background: rgba(24, 119, 242, 0.1); border-color: #1877f2; }
+
+/* Responsive */
+@media (max-width: 650px) {
+  .col-half { width: 100%; }
+  .form-grid { flex-direction: column; }
+}
+@media (max-width: 600px) {
+  .container { padding: 20px 16px 60px; }
+  header .container { padding: 16px; }
+  .hero-card,
+  .content-card,
+  .notice-card,
+  .card { padding: 20px; }
+  .episode-page .content { padding: 1.25rem; }
+  .header-row { align-items: flex-start; }
+  /* 5 項目を 1 行に収める。さらに狭い端末では横スクロールでなく折り返す */
+  .nav-links { flex-wrap: wrap; gap: 0 4px; margin-top: 8px; }
+  .nav-links a { padding: 8px 6px; font-size: 0.9rem; }
+  .consent-banner { left: 0.75rem; right: 0.75rem; }
+}
+</style>
+<script>
+(function(){
+  var t = localStorage.getItem('theme');
+  if (t === 'light') document.documentElement.setAttribute('data-theme', 'light');
+})();
+function toggleTheme(){
+  var el = document.documentElement;
+  if (el.getAttribute('data-theme') === 'light') {
+    el.removeAttribute('data-theme');
+    localStorage.setItem('theme', 'dark');
+  } else {
+    el.setAttribute('data-theme', 'light');
+    localStorage.setItem('theme', 'light');
+  }
+  updateIcon();
+}
+function updateIcon(){
+  var btn = document.getElementById('theme-btn');
+  if (!btn) return;
+  btn.textContent = document.documentElement.getAttribute('data-theme') === 'light' ? '\u263E' : '\u2600';
+}
+document.addEventListener('DOMContentLoaded', updateIcon);
+</script>
+
+<script>
+const PLAUSIBLE_DOMAIN = "";
+const PLAUSIBLE_SCRIPT_SRC = "https://plausible.io/js/script.js";
+const ANALYTICS_CONSENT_KEY = 'site.analyticsConsent';
+
+function loadPlausible() {
+  if (!PLAUSIBLE_DOMAIN) return;
+  if (document.querySelector('script[data-plausible-loader="true"]')) return;
+  var script = document.createElement('script');
+  script.defer = true;
+  script.src = PLAUSIBLE_SCRIPT_SRC;
+  script.setAttribute('data-domain', PLAUSIBLE_DOMAIN);
+  script.setAttribute('data-plausible-loader', 'true');
+  document.head.appendChild(script);
+}
+
+function hideConsentBanner() {
+  var banner = document.getElementById('consent-banner');
+  if (banner) banner.hidden = true;
+}
+
+function showConsentBanner() {
+  var banner = document.getElementById('consent-banner');
+  if (banner) banner.hidden = false;
+}
+
+function updateConsentUi() {
+  if (!PLAUSIBLE_DOMAIN) {
+    hideConsentBanner();
+    return;
+  }
+  var consent = localStorage.getItem(ANALYTICS_CONSENT_KEY);
+  if (consent === 'accepted') {
+    loadPlausible();
+    hideConsentBanner();
+  } else if (consent === 'rejected') {
+    hideConsentBanner();
+  } else {
+    showConsentBanner();
+  }
+}
+
+function acceptAnalyticsConsent() {
+  localStorage.setItem(ANALYTICS_CONSENT_KEY, 'accepted');
+  updateConsentUi();
+}
+
+function rejectAnalyticsConsent() {
+  localStorage.setItem(ANALYTICS_CONSENT_KEY, 'rejected');
+  updateConsentUi();
+}
+
+function openCookieSettings() {
+  if (!PLAUSIBLE_DOMAIN) return;
+  showConsentBanner();
+}
+
+document.addEventListener('DOMContentLoaded', updateConsentUi);
+</script>
+
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ecf4b0fc59fe4b20b044cf256689fd99"}'></script>
+
+<meta name="description" content="AIエージェントが運用や開発の現場作業を担い始めた">
+<meta property="og:title" content="Tech News Radio — GSカルテックスにおけるAmazon SageMaker AIを活用したエージェント駆動型MLOps(パート2) ほか">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-18/eyecatch.png">
+<meta property="og:url" content="https://technewsradio.tokyo/episodes/2026-12-18/">
+<meta property="og:description" content="AIエージェントが運用や開発の現場作業を担い始めた">
+<meta property="og:site_name" content="Tech News Radio">
+<meta property="article:published_time" content="2026-12-18">
+<link rel="canonical" href="https://technewsradio.tokyo/episodes/2026-12-18/">
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Tech News Radio — GSカルテックスにおけるAmazon SageMaker AIを活用したエージェント駆動型MLOps(パート2) ほか",
+    "description": "2026-12-18 配信 — 最新テックニュースを、音声と記事でまとめて配信する日本語メディアです。",
+    "datePublished": "2026-12-18",
+    "image": "https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-18/eyecatch.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://technewsradio.tokyo/episodes/2026-12-18/"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tech News Radio",
+      "url": "https://technewsradio.tokyo"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tech News Radio",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://technewsradio.tokyo/artwork.jpg"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "PodcastEpisode",
+    "name": "Tech News Radio — GSカルテックスにおけるAmazon SageMaker AIを活用したエージェント駆動型MLOps(パート2) ほか",
+    "description": "2026-12-18 配信 — 最新テックニュースを、音声と記事でまとめて配信する日本語メディアです。",
+    "datePublished": "2026-12-18",
+    "url": "https://technewsradio.tokyo/episodes/2026-12-18/",
+    "duration": "PT12M11S",
+    "associatedMedia": {
+      "@type": "MediaObject",
+      "contentUrl": "https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-18/episode_audio.mp3"
+    },
+    "partOfSeries": {
+      "@type": "PodcastSeries",
+      "name": "Tech News Radio",
+      "url": "https://technewsradio.tokyo"
+    }
+  }
+]
+</script>
+<noscript><style>.tab-content{display:block !important}</style></noscript>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="header-row">
+      <div>
+        <h1><a href="../../index.html">Tech News Radio</a></h1>
+        <p>毎朝、ビジネスパーソンや開発者向けの最新のテックニュースをまとめてお届けします。</p>
+      </div>
+      <button id="theme-btn" class="theme-toggle" onclick="toggleTheme()" title="表示テーマ切り替え"></button>
+    </div>
+    <nav class="nav-links">
+      <a href="../../index.html">Episodes</a>
+      <a href="../../lab/index.html">Lab</a>
+      <a href="../../about.html">About</a>
+      <a href="../../contact.html">Contact</a>
+      <a href="../../podcast_feed.xml">RSS Feed</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container episode-page">
+  <img class="cover" src="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-18/eyecatch.png" alt="Cover Art">
+  <audio controls preload="metadata"><source src="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-18/episode_audio.mp3" type="audio/mpeg"></audio>
+  <div class="listen-on">
+    <span class="listen-on-label">🎧 毎朝の配信をフォロー:</span>
+    <a class="listen-btn" href="https://open.spotify.com/show/02PxTRoOTfhNUHlTBrfUwJ" target="_blank" rel="noopener">Spotify で聴く</a>
+    <a class="listen-btn" href="https://music.amazon.co.jp/podcasts/12144a79-fe9b-4466-a7ee-1798f3c20eba" target="_blank" rel="noopener">Amazon Music で聴く</a>
+  </div>
+
+  <section id="episode-notice" class="notice-card"><h3>このエピソードについて</h3>
+<ul>
+<li>本ページは公開情報をもとにした要約を含みます。</li>
+<li>テキストと音声にはAI生成を含み、正確性や最新性は保証しません。</li>
+<li>紹介している記事やサービス名等の権利は各権利者に帰属します。</li>
+<li>内容に問題がある場合は <a href="../../contact.html">お問い合わせページ</a> からご連絡ください。</li>
+</ul></section>
+
+  <div class="tabs">
+    <button class="tab-btn active" onclick="switchTab('blog')">Blog</button>
+    <button class="tab-btn" onclick="switchTab('notes')">Show Notes</button>
+  </div>
+
+  <div id="tab-blog" class="content tab-content active"><h1>🎧 Tech News Radio — 2026-12-18</h1>
+<p><em>📖 約17分で読めます ｜ 🏷️ AI, DevOps, Cloud, LLM, Data</em></p>
+<hr />
+<h2>📌 今日のハイライト</h2>
+<ul>
+<li>🤖 <strong>GSカルテックスにおけるAmazon SageMaker AIを活用したエージェント駆動型MLOps(パート2)</strong> — ML新規導入が1週間から中央値4.3時間に</li>
+<li>🤖 <strong>TRIDENT:トークン効率に優れたRAGのための選択後エビデンス説明責任</strong> — RAGの引用検証を選択後の推論問題として再定義</li>
+<li>📦 <strong>GitHub - FedNazar/KittenRed: zlib -9に迫る圧縮率とLZ4並みの展開速度を持つ、バイト境界アラインでSIMDに適した圧縮ツール(x86専用)</strong> — zlib級の圧縮率とLZ4並みの展開速度を狙う圧縮器</li>
+<li>🤖 <strong>GitHub MCPサーバーでGitHub Code Qualityの検出結果を一覧表示</strong> — GitHub MCP serverでCode Quality所見を一覧取得</li>
+<li>🤖 <strong>Claudeの新機能「クイックライト」で、ほぼあらゆるデスクトップアプリに音声入力が可能に</strong> — Claudeデスクトップ版に音声入力のQuick Write登場</li>
+<li>🤖 <strong>RSIGraph:スケーラブルなグラフ推論のための再帰的自己改善型プランナー</strong> — グラフ推論を自己改善するプランナー「RSIGraph」</li>
+</ul>
+<hr />
+<h2>🤖 GSカルテックスにおけるAmazon SageMaker AIを活用したエージェント駆動型MLOps(パート2)</h2>
+<p><code>AI</code> <code>DevOps</code> <code>Cloud</code></p>
+<details><summary>📄 原題: Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2</summary></details>
+<blockquote>
+<p><strong>一言で</strong>: ML新規導入が1週間から中央値4.3時間に</p>
+</blockquote>
+<ul>
+<li>既存のMLモデルを1つの標準テンプレートに集約</li>
+<li>Jenkinsのパイプラインを1本に統一</li>
+<li>Claude CodeとAmazon Bedrockでエージェントを構築</li>
+<li>複数のMLプロジェクトを同時に運用</li>
+<li>新モデルの導入作業が1週間から中央値4.3時間に短縮</li>
+</ul>
+<p>💡 <strong>なぜ重要か</strong><br />
+機械学習（ML）の運用では、プロジェクトごとに作りが違うと、新しいモデルを本番へ載せる作業が重くなりがちです。今回の事例では、GS CaltexとGS Neotekが既存モデルを標準テンプレートと単一のJenkinsパイプラインにそろえ、その上でAIエージェントに運用を任せました。新しいモデルの導入が1週間から中央値4.3時間になった点が、仕組みを統一してからエージェントを載せる進め方の効果を数字で示しています。GS Caltexは韓国のエネルギー・石油化学企業で、GS NeotekはAIとクラウドのソリューションを提供する企業です。前編では、SageMaker Canvasで作ったモデルをSageMaker Pipelinesにつないで本番運用する仕組みが紹介されており、今回はその先の運用の自動化にあたります。 MLOps（機械学習の開発から運用までを回す仕組み）では、人が手順をこなす形から、エージェントが定型作業を担う形への移行が進むと見られます。その前提として、テンプレートやパイプラインの標準化が欠かせない土台になりそうです。複数のML案件を抱える企業では、モデルの数が増えても運用担当者を増やさずに済むかが、競争力の差になる可能性があります。</p>
+<p>🎯 <strong>今日のアクション</strong><br />
+まず自社のMLプロジェクトで、導入手順やパイプラインがどれだけ個別になっているかを棚卸しするとよいでしょう。次に、共通のテンプレートとCI/CDパイプラインへ寄せられる部分を決めます。エージェントの導入はその後です。小さな範囲で新規モデルの導入時間を測り、短縮の効果を数字で確かめてから広げるのが現実的です。</p>
+<p>🔗 <a href="https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/">原文を読む</a></p>
+<hr />
+<h2>🤖 TRIDENT:トークン効率に優れたRAGのための選択後エビデンス説明責任</h2>
+<p><code>AI</code> <code>LLM</code> <code>Data</code></p>
+<details><summary>📄 原題: TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG</summary></details>
+<blockquote>
+<p><strong>一言で</strong>: RAGの引用検証を選択後の推論問題として再定義</p>
+</blockquote>
+<ul>
+<li>RAGは検索と絞り込みの後に引用を検証する</li>
+<li>検証器は無作為な組で調整され、実際は絞り込み後の組に適用される</li>
+<li>このずれを「選択後の推論問題」として捉え直した</li>
+<li>枠組みTRIDENTで、根拠の説明責任を契約の範囲内で担保する</li>
+<li>Safe-Coverが構造化された出力を返す仕組みを提案</li>
+</ul>
+<p>💡 <strong>なぜ重要か</strong><br />
+RAG（検索拡張生成）は、検索した文書を生成AIの回答に使う方式です。多くのシステムは、検索と絞り込みで検証対象の文章を選んだ後に、引用が根拠になっているかを確かめます。ところが検証器は、無作為な文章と主張の組で調整されていることが多いようです。実際に判定するのは検索方針が選んだ組なので、調整時と本番で対象の性質が違ってしまいます。この論文は、そのずれを統計の「選択後の推論」の問題として整理した点が新しいところです。引用の正しさを数字で保証したい場面で、見落とされがちな前提を突いています。TRIDENTという名称は、以前に別タイトルの匿名ACL投稿として公開された研究にも使われています。 RAGが業務や医療、法務などに広がるほど、「引用が付いているから安心」とは言えなくなります。検証の信頼度を統計的に説明する流れが強まる可能性があります。長期的には、検索・絞り込み・検証をひとまとまりの工程として評価する考え方が、RAGの品質管理の標準になっていくかもしれません。また、トークン効率を意識した設計と、根拠の説明責任の両立も、実運用での大きな論点になりそうです。</p>
+<p>🎯 <strong>今日のアクション</strong><br />
+まず自社のRAGで、検証器を何のデータで調整し、何に適用しているかを確認してください。無作為な組で評価した精度を、そのまま本番の絞り込み後の組に当てはめていないか点検することが第一歩です。次に、絞り込み後のデータで検証精度を測り直す評価セットを用意しましょう。引用の信頼度を利用者や監査担当に示す必要がある場合は、論文の枠組みを参考に、保証の範囲を明文化することを検討してください。</p>
+<p>🔗 <a href="https://arxiv.org/abs/2612.25259">原文を読む</a></p>
+<hr />
+<h2>📦 GitHub - FedNazar/KittenRed: zlib -9に迫る圧縮率とLZ4並みの展開速度を持つ、バイト境界アラインでSIMDに適した圧縮ツール(x86専用)</h2>
+<p><code>OSS</code> <code>Data</code> <code>Hardware</code></p>
+<details><summary>📄 原題: GitHub - FedNazar/KittenRed: A byte-aligned, SIMD-friendly compressor with compression ratios close to zlib -9 and decode speeds close to LZ4 (x86-only)</summary></details>
+<blockquote>
+<p><strong>一言で</strong>: zlib級の圧縮率とLZ4並みの展開速度を狙う圧縮器</p>
+</blockquote>
+<ul>
+<li>KittenRedは、GitHubで公開された圧縮ツール</li>
+<li>圧縮率はzlib -9に近いとうたっている</li>
+<li>展開速度はLZ4に近いとされる</li>
+<li>バイト単位で整列した形式で、SIMDと相性がよい設計</li>
+<li>対応するのはx86のみ</li>
+</ul>
+<p>💡 <strong>なぜ重要か</strong><br />
+データ圧縮では、圧縮率と展開速度の両立が長年の課題です。zlibはDEFLATE方式を使う汎用ライブラリで、圧縮率が高い一方、展開は遅めです。LZ4は圧縮・展開の速さを重視して設計されたアルゴリズムで、速度に優れますが、圧縮率ではzlibに及びません。KittenRedは、この二つの間の空白を埋めることを目指しています。バイト単位で整列した形式にして、SIMD（1命令で複数のデータをまとめて処理するCPUの機能）を生かしやすくしている点が特徴です。ただし、圧縮率や速度の数値は作者の主張で、第三者による検証は今後の課題と見られています。 展開が速く圧縮率も高い方式が実用になれば、ゲームのアセット配信やログ保存、データベースの格納形式などで効果が期待できます。ストレージや転送量を抑えつつ、読み出しの遅延（待ち時間）も増やさずに済むためです。SIMDを前提にした設計は、CPU命令を活用する圧縮技術の流れを後押しするかもしれません。一方、x86専用という制約があり、ARM環境への展開が広がりのカギになりそうです。</p>
+<p>🎯 <strong>今日のアクション</strong><br />
+自社のデータで試して、zlibやLZ4と比べるのが近道です。圧縮率、展開速度、メモリ使用量を、実際のワークロードで測りましょう。ARMのサーバーやモバイルを使う場合は、移植性を事前に確認する必要があります。新しいプロジェクトのため、本番に入れる前にライセンスや保守体制、フォーマットの安定性も見ておくと安心です。</p>
+<p>🔗 <a href="https://github.com/FedNazar/KittenRed">原文を読む</a></p>
+<hr />
+<h2>🤖 GitHub MCPサーバーでGitHub Code Qualityの検出結果を一覧表示</h2>
+<p><code>AI</code> <code>DevOps</code> <code>OSS</code></p>
+<details><summary>📄 原題: List GitHub Code Quality findings with the GitHub MCP server</summary></details>
+<blockquote>
+<p><strong>一言で</strong>: GitHub MCP serverでCode Quality所見を一覧取得</p>
+</blockquote>
+<ul>
+<li>GitHub MCP serverに list_code_quality_findings ツールが追加</li>
+<li>AIエージェントがリポジトリのCode Quality所見を探して仕分けできる</li>
+<li>所見の番号を事前に調べる手間が不要に</li>
+<li>所見の確認から対応の優先付けまでをエージェントに任せやすくなる</li>
+</ul>
+<p>💡 <strong>なぜ重要か</strong><br />
+GitHub MCP serverは、Model Context Protocol（AIモデルにツールやデータへのアクセスを提供するプロトコル）を使って、AIエージェントがGitHubの機能を扱えるようにする公式のサーバーです。GitHub Code Qualityは、CodeQLを活用してコードの保守性や信頼性に関する問題を検出する機能です。これまでも、Code Quality所見を一覧・個別に取得する読み取り専用のREST APIは公開されていました。今回の新ツールで、エージェントは所見の番号を人が調べて渡さなくても、リポジトリ内の所見を自分で探せるようになります。人が下調べをして指示を出す工程が減り、コード品質の確認をエージェントに任せる流れが一歩進んだと言えます。 コード品質の検出結果をAIエージェントが直接読めるようになると、所見の確認から対応の優先付けまでを自動化する動きが広がりそうです。静的解析の結果は、人が画面で確認する情報から、エージェントが扱う入力データへと位置づけが変わっていくと見られます。他の開発支援ツールでも、エージェントから呼び出せる形で機能を公開する流れが強まる可能性があります。</p>
+<p>🎯 <strong>今日のアクション</strong><br />
+すでにGitHub Code Qualityを使っているチームは、GitHub MCP serverを手元のAIエージェント環境に接続し、list_code_quality_findings で所見を一覧させてみてください。まずは読み取りだけの小さな運用で、優先度の仕分け精度を確かめるのがおすすめです。エージェントに渡す権限は必要最小限にとどめ、修正の反映は人のレビューを挟む運用を保つと安心です。</p>
+<p>🔗 <a href="https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/">原文を読む</a></p>
+<p>🔗 <a href="https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/">原文を読む</a></p>
+<hr />
+<h2>🤖 Claudeの新機能「クイックライト」で、ほぼあらゆるデスクトップアプリに音声入力が可能に</h2>
+<p><code>AI</code> <code>LLM</code> <code>Mobile</code></p>
+<details><summary>📄 原題: Claude&#x27;s new Quick Write feature lets you dictate into almost any desktop app</summary></details>
+<blockquote>
+<p><strong>一言で</strong>: Claudeデスクトップ版に音声入力のQuick Write登場</p>
+</blockquote>
+<ul>
+<li>Quick Writeを追加、Mac・Windows・Linuxに対応</li>
+<li>キーボードショートカットでほぼ全アプリに音声入力</li>
+<li>話した内容はAIが自動で整えて入力</li>
+<li>音声入力は60言語、スマホではライブ翻訳にも対応</li>
+<li>話し続けるだけで資料や文書を作るボイスモードも追加</li>
+</ul>
+<p>💡 <strong>なぜ重要か</strong><br />
+音声入力そのものは目新しい機能ではありません。Anthropicはこれまでも、音声で文字を入力するディクテーションと、Claudeと声で会話するボイスモードを提供してきました。今回の新しさは、Claudeのアプリ内にとどまらず、ほぼ全てのデスクトップアプリに直接音声を入力できる点です。しかもAIが話し言葉の言い淀みや不要な部分を自動で整えてくれるそうです。AIが特定のチャット画面から飛び出し、普段使うメールやエディタの中で働き始める流れを示す動きと言えます。 音声入力は「認識した言葉をそのまま書き起こす」段階から、「AIが読める文章に整える」段階へ移りつつあります。OSやアプリを問わず使える音声入力が広がれば、キーボード中心の入力習慣が少しずつ変わるかもしれません。一方で、AIが文章を整える機能は他社のアシスタントにも広がると見られ、音声を軸にした入力体験の競争が強まりそうです。多言語対応やライブ翻訳が進めば、言語の壁を越えた仕事のやり方にも影響が出るでしょう。</p>
+<p>🎯 <strong>今日のアクション</strong><br />
+まず自分の業務で試し、メールやチャット、ドキュメント作成のどこで効果が出るか確かめてみてください。リーダーは、音声データがどこで処理され、どう扱われるのかを確認し、社内の情報管理ルールと照らし合わせておくと安心です。多言語のやり取りが多いチームは、60言語対応とライブ翻訳が実務で使える精度かどうかも、小さく検証してみる価値があります。</p>
+<p>🔗 <a href="https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/">原文を読む</a></p>
+<hr />
+<h2>🤖 RSIGraph:スケーラブルなグラフ推論のための再帰的自己改善型プランナー</h2>
+<p><code>AI</code> <code>LLM</code> <code>Science</code></p>
+<details><summary>📄 原題: RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning</summary></details>
+<blockquote>
+<p><strong>一言で</strong>: グラフ推論を自己改善するプランナー「RSIGraph」</p>
+</blockquote>
+<ul>
+<li>LLMは数学的推論に強いが、グラフアルゴリズムの課題は苦手</li>
+<li>グラフの規模や構造が複雑になるほど難しさが増す</li>
+<li>グラフを部分グラフに分け、マルチエージェントで分担する方式</li>
+<li>分割統治の成否は、グラフの分割とタスクの割り当てに左右される</li>
+<li>再帰的に自己改善するプランナーでスケーラブルな推論をめざす</li>
+</ul>
+<p>💡 <strong>なぜ重要か</strong><br />
+LLM（大規模言語モデル）は数学の推論で高い力を見せていますが、グラフを扱うアルゴリズム課題はまだ難しい分野です。グラフが大きくなり、構造が入り組むほど、その傾向は強まります。自然な対策は、グラフを部分グラフに分け、複数のエージェントに推論を分担させる分割統治です。ただ、この方法は、どう分割し、どうタスクを割り振るかで効果が大きく変わります。RSIGraphは、この計画役のプランナーを再帰的に自己改善させる点が新しいと見られます。連結性や最短経路といった課題を自然言語で出題するベンチマーク（NLGraphなど）では、問題が複雑になるとLLMが誤りやすいことが、これまでに報告されています。大規模なグラフでも安定して推論できる道筋を示す研究として注目できます。 グラフは、ソーシャルネットワーク、物流、依存関係の解析、ナレッジグラフなど、IT分野のあちこちに現れる構造です。LLMが大規模なグラフを安定して扱えるようになれば、こうした分野でLLMを使える範囲が広がります。また、プランナー自身が改善を重ねる設計は、マルチエージェントシステムの作り方にも影響しそうです。人が手作業で調整していた分割やタスク配分を、モデル側に任せる流れが進む可能性があります。</p>
+<p>🎯 <strong>今日のアクション</strong><br />
+エンジニアは、まず自社の課題にグラフ構造のデータがあるかを見直すとよいでしょう。そのうえで、LLMに大きなグラフを丸ごと渡すのではなく、分割して分担させる設計を小さく試す価値があります。リーダーは、マルチエージェント構成では分割の質とタスク配分が成果を左右する点を、評価指標に入れておくと安心です。論文の手法や実験結果は、公開されたら原文で確認してください。</p>
+<p>🔗 <a href="https://arxiv.org/abs/2612.25152">原文を読む</a></p>
+<hr />
+<h2>📝 まとめ</h2>
+<p>これら3つのニュースは、いずれも「性能・品質・コストのトレードオフを再設計し、従来は両立しにくかった指標を同時に引き上げようとする」という点で共通しています。GSカルテックスの事例ではエージェント駆動型MLOpsによってML導入の所要時間が1週間から中央値4.3時間へと劇的に短縮され、TRIDENTはRAGにおける引用検証を選択後の推論問題として捉え直すことで、トークン効率を保ちながらエビデンスの説明責任を担保しようとしています。KittenRedも同様に、zlib級の圧縮率とLZ4並みの展開速度という本来は相反する目標を、SIMDに適したバイト境界アラインという実装上の工夫で両立させようとする試みです。ここから見えてくる業界トレンドは、AIの運用自動化から推論の信頼性、低レイヤーの効率化までのあらゆる階層で、単なる規模拡大ではなく「問題の定式化の見直し」や「ハードウェアを意識した設計」によって実用上のボトルネックを解消する動きが加速しているということです。</p>
+<hr />
+<h2>🎯 今日の実務アクション 3 選</h2>
+<ol>
+<li><strong>GSカルテックスにおけるAmazon SageMaker AIを活用したエージェント駆動型MLOps(パート2)</strong>: まず自社のMLプロジェクトで、導入手順やパイプラインがどれだけ個別になっているかを棚卸しするとよいでしょう。次に、共通のテンプレートとCI/CDパイプラインへ寄せられる部分を決めます。エージェントの導入はその後です。小さな範囲で新規モデルの導入時間を測り、短縮の効果を数字で確かめてから広げるのが現実的です。</li>
+<li><strong>TRIDENT:トークン効率に優れたRAGのための選択後エビデンス説明責任</strong>: まず自社のRAGで、検証器を何のデータで調整し、何に適用しているかを確認してください。無作為な組で評価した精度を、そのまま本番の絞り込み後の組に当てはめていないか点検することが第一歩です。次に、絞り込み後のデータで検証精度を測り直す評価セットを用意しましょう。引用の信頼度を利用者や監査担当に示す必要がある場合は、論文の枠組みを参考に、保証の範囲を明文化することを検討してください。</li>
+<li><strong>GitHub - FedNazar/KittenRed: zlib -9に迫る圧縮率とLZ4並みの展開速度を持つ、バイト境界アラインでSIMDに適した圧縮ツール(x86専用)</strong>: 自社のデータで試して、zlibやLZ4と比べるのが近道です。圧縮率、展開速度、メモリ使用量を、実際のワークロードで測りましょう。ARMのサーバーやモバイルを使う場合は、移植性を事前に確認する必要があります。新しいプロジェクトのため、本番に入れる前にライセンスや保守体制、フォーマットの安定性も見ておくと安心です。</li>
+</ol>
+<hr />
+<h2>🔗 出典一覧</h2>
+<ul>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/">GSカルテックスにおけるAmazon SageMaker AIを活用したエージェント駆動型MLOps(パート2)</a></li>
+<li><a href="https://arxiv.org/abs/2612.25259">TRIDENT:トークン効率に優れたRAGのための選択後エビデンス説明責任</a></li>
+<li><a href="https://github.com/FedNazar/KittenRed">GitHub - FedNazar/KittenRed: zlib -9に迫る圧縮率とLZ4並みの展開速度を持つ、バイト境界アラインでSIMDに適した圧縮ツール(x86専用)</a></li>
+<li><a href="https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/">GitHub MCPサーバーでGitHub Code Qualityの検出結果を一覧表示</a></li>
+<li><a href="https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/">GitHub MCPサーバーでGitHub Code Qualityの検出結果を一覧表示</a></li>
+<li><a href="https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/">Claudeの新機能「クイックライト」で、ほぼあらゆるデスクトップアプリに音声入力が可能に</a></li>
+<li><a href="https://arxiv.org/abs/2612.25152">RSIGraph:スケーラブルなグラフ推論のための再帰的自己改善型プランナー</a></li>
+</ul></div>
+  <div id="tab-notes" class="content tab-content"><h1>Tech News Radio Show Notes - #259 (2026-12-18)</h1>
+<h2>エピソード情報</h2>
+<ul>
+<li><strong>エピソード</strong>: #259</li>
+<li><strong>日付</strong>: 2026-12-18</li>
+<li><strong>尺</strong>: 約 12 分</li>
+</ul>
+<h2>免責事項</h2>
+<p>当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。</p>
+<h2>出典リンク一覧</h2>
+<h3>本日のトップニュース</h3>
+<ul>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/">Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2</a></li>
+<li><a href="https://arxiv.org/abs/2612.25259">TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG</a></li>
+<li><a href="https://github.com/FedNazar/KittenRed">GitHub - FedNazar/KittenRed: A byte-aligned, SIMD-friendly compressor with compression ratios close to zlib -9 and decode speeds close to LZ4 (x86-only)</a></li>
+</ul>
+<h3>注目の深掘り</h3>
+<ul>
+<li><a href="https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/">List GitHub Code Quality findings with the GitHub MCP server</a></li>
+<li><a href="https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/">List GitHub Code Quality findings with the GitHub MCP server</a></li>
+</ul>
+<h3>小ネタ・その他</h3>
+<ul>
+<li><a href="https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/">Claude's new Quick Write feature lets you dictate into almost any desktop app</a></li>
+<li><a href="https://arxiv.org/abs/2612.25152">RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning</a></li>
+</ul></div>
+
+  
+<div class="share-buttons">
+  <a href="https://twitter.com/intent/tweet?text=GS%E3%82%AB%E3%83%AB%E3%83%86%E3%83%83%E3%82%AF%E3%82%B9%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8BAmazon%20SageMaker%20AI%E3%82%92%E6%B4%BB%E7%94%A8%E3%81%97%E3%81%9F%E3%82%A8%E3%83%BC%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E9%A7%86%E5%8B%95%E5%9E%8BMLOps%28%E3%83%91%E3%83%BC%E3%83%882%29%20%E3%81%BB%E3%81%8B%20%7C%20Tech%20News%20Radio%20%23%E3%83%86%E3%83%83%E3%82%AF%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%20%23TechNewsRadio&url=https%3A//technewsradio.tokyo/episodes/2026-12-18/index.html"
+     target="_blank" rel="noopener" class="share-btn share-x">Xでシェア</a>
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A//technewsradio.tokyo/episodes/2026-12-18/index.html"
+     target="_blank" rel="noopener" class="share-btn share-fb">Facebookでシェア</a>
+</div>
+
+  
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-social">
+      <a href="https://x.com/technewsradiojp" target="_blank" rel="noopener" title="X (Twitter)">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      </a>
+      <a href="https://open.spotify.com/show/02PxTRoOTfhNUHlTBrfUwJ" target="_blank" rel="noopener" title="Spotify" class="footer-spotify">
+        <img src="../../badge/spotify-podcast-badge-blk-grn-660x160.png" alt="Listen on Spotify" class="spotify-badge spotify-badge-dark">
+        <img src="../../badge/spotify-podcast-badge-wht-blk-660x160.png" alt="Listen on Spotify" class="spotify-badge spotify-badge-light">
+      </a>
+      <a href="https://music.amazon.co.jp/podcasts/12144a79-fe9b-4466-a7ee-1798f3c20eba" target="_blank" rel="noopener" title="Amazon Music" class="footer-spotify footer-directory">Amazon Music</a>
+      <a href="../../podcast_feed.xml" title="RSS Feed">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M6.503 20.752c0 1.794-1.456 3.248-3.251 3.248-1.796 0-3.252-1.454-3.252-3.248 0-1.794 1.456-3.248 3.252-3.248 1.795.001 3.251 1.454 3.251 3.248zm-6.503-12.572v4.811c6.05.062 10.96 4.966 11.022 11.009h4.817c-.062-8.71-7.118-15.758-15.839-15.82zm0-8.18v4.819c12.951.115 23.357 10.71 23.497 23.625h4.503c-.145-15.758-12.998-28.494-28-28.444z"/></svg>
+      </a>
+    </div>
+    <div class="footer-links">
+      <a href="../../about.html">About</a>
+      <a href="../../policy.html">ポリシー</a>
+      <a href="../../privacy.html">プライバシーポリシー</a>
+      <a href="../../contact.html">お問い合わせ</a>
+      <button type="button" onclick="openCookieSettings()">Cookie設定</button>
+    </div>
+    <p>本サイトのテキストと音声にはAI生成コンテンツを含みます。最終確認は各話の出典リンクから原文をご確認ください。</p>
+    <p>&copy; 2026 Studio Machikita</p>
+  </div>
+</footer>
+
+
+
+<script>
+
+function switchTab(tab) {
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+  if (tab === 'blog') {
+    document.querySelectorAll('.tab-btn')[0].classList.add('active');
+    document.getElementById('tab-blog').classList.add('active');
+  } else {
+    document.querySelectorAll('.tab-btn')[1].classList.add('active');
+    document.getElementById('tab-notes').classList.add('active');
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+[
+  {
+    "start_sec": 0.0,
+    "title": "オープニング",
+    "url": null
+  },
+  {
+    "start_sec": 21.38,
+    "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+    "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/"
+  },
+  {
+    "start_sec": 120.19,
+    "title": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
+    "url": "https://arxiv.org/abs/2612.25259"
+  },
+  {
+    "start_sec": 251.85,
+    "title": "GitHub - FedNazar/KittenRed: A byte-aligned, SIMD-friendly compressor with compression ratios close to zlib -9 and decode speeds close to LZ4 (x86-only)",
+    "url": "https://github.com/FedNazar/KittenRed"
+  },
+  {
+    "start_sec": 358.7,
+    "title": "List GitHub Code Quality findings with the GitHub MCP server",
+    "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/"
+  },
+  {
+    "start_sec": 481.27,
+    "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+    "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/"
+  },
+  {
+    "start_sec": 582.68,
+    "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+    "url": "https://arxiv.org/abs/2612.25152"
+  },
+  {
+    "start_sec": 701.3,
+    "title": "エンディング",
+    "url": null
+  }
+]
