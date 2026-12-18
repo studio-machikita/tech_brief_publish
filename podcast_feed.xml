@@ -25,6 +25,74 @@
     <itunes:type>episodic</itunes:type>
     <podcast:guid>c8740be2-51f9-4580-b870-b33d3c21aa21</podcast:guid>
     <item>
+      <title>#260 Amazon BedrockにGLM 5.4が登場 ほか</title>
+      <description>Tech News Radio Show Notes - #260 (2026-12-19)
+
+エピソード情報
+• エピソード: #260
+• 日付: 2026-12-19
+• 尺: 約 12 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• Introducing GLM 5.4 on Amazon Bedrock (https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/)
+• Introducing GLM 5.4 on Amazon Bedrock (https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/)
+• CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG (https://arxiv.org/abs/2612.27273)
+• Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks (https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/)
+
+注目の深掘り
+• Set numeric targets in Amazon SageMaker AI inference recommendations (https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/)
+
+小ネタ・その他
+• How we built Intelligent UI in ChatGPT (https://openai.com/index/how-we-built-intelligent-ui)
+• Staying in the loop: Measuring human oversight of agent-mediated AI research (https://openai.com/index/human-oversight-of-ai-research)</description>
+      <enclosure url="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-19/episode_audio.mp3" length="11576876" type="audio/mpeg" />
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">Studio Machikita-2026-12-19</guid>
+      <itunes:duration>12:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>Amazon BedrockにGLM 5.4が登場 ほか</itunes:title>
+      <itunes:episode>260</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>Tech News Radio Show Notes - #260 (2026-12-19)
+
+エピソード情報
+• エピソード: #260
+• 日付: 2026-12-19
+• 尺: 約 12 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• Introducing GLM 5.4 on Amazon Bedrock (https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/)
+• Introducing GLM 5.4 on Amazon Bedrock (https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/)
+• CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG (https://arxiv.org/abs/2612.27273)
+• Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks (https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/)
+
+注目の深掘り
+• Set numeric targets in Amazon SageMaker AI inference recommendations (https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/)
+
+小ネタ・その他
+• How we built Intelligent UI in ChatGPT (https://openai.com/index/how-we-built-intelligent-ui)
+• Staying in the loop: Measuring human oversight of agent-mediated AI research (https://openai.com/index/human-oversight-of-ai-research)</itunes:summary>
+      <link>https://technewsradio.tokyo/episodes/2026-12-19/index.html</link>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="オープニング" />
+        <psc:chapter start="00:00:22.430" title="Introducing GLM 5.4 on Amazon Bedrock" href="https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/" />
+        <psc:chapter start="00:02:00.380" title="CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG" href="https://arxiv.org/abs/2612.27273" />
+        <psc:chapter start="00:03:40.600" title="Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks" href="https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/" />
+        <psc:chapter start="00:05:49.990" title="Set numeric targets in Amazon SageMaker AI inference recommendations" href="https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/" />
+        <psc:chapter start="00:07:52.420" title="How we built Intelligent UI in ChatGPT" href="https://openai.com/index/how-we-built-intelligent-ui" />
+        <psc:chapter start="00:09:56.860" title="Staying in the loop: Measuring human oversight of agent-mediated AI research" href="https://openai.com/index/human-oversight-of-ai-research" />
+        <psc:chapter start="00:11:32.510" title="エンディング" />
+      </psc:chapters>
+    </item>
+    <item>
       <title>#259 GSカルテックスにおけるAmazon SageMaker AIを活用したエージェント駆動型MLOps(パート2) ほか</title>
       <description>Tech News Radio Show Notes - #259 (2026-12-18)
 

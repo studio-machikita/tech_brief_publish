@@ -1,0 +1,42 @@
+[
+  {
+    "start_sec": 0.0,
+    "title": "オープニング",
+    "url": null
+  },
+  {
+    "start_sec": 22.43,
+    "title": "Introducing GLM 5.4 on Amazon Bedrock",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/"
+  },
+  {
+    "start_sec": 120.38,
+    "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
+    "url": "https://arxiv.org/abs/2612.27273"
+  },
+  {
+    "start_sec": 220.6,
+    "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+    "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/"
+  },
+  {
+    "start_sec": 349.99,
+    "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+    "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/"
+  },
+  {
+    "start_sec": 472.42,
+    "title": "How we built Intelligent UI in ChatGPT",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui"
+  },
+  {
+    "start_sec": 596.86,
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "url": "https://openai.com/index/human-oversight-of-ai-research"
+  },
+  {
+    "start_sec": 692.51,
+    "title": "エンディング",
+    "url": null
+  }
+]

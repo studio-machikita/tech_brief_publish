@@ -1,0 +1,376 @@
+{
+  "date": "2026-12-19",
+  "episode_date_local": "2026-12-19",
+  "content_snapshot_date": "2026-12-19",
+  "show_length_sec": 723,
+  "audio_size": 11576876,
+  "generated_at": "2026-12-18T23:39:07.718917+00:00",
+  "is_mock": false,
+  "picks": [
+    {
+      "item_id": "item-fa81f727",
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "title_ja": "Amazon BedrockにGLM 5.4が登場",
+      "one_liner": "GLM 5.4がAmazon Bedrockで利用可能に",
+      "fingerprint": "fa81f72761c3c6a263246fe6327f30ce",
+      "score": 83,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "AWS Machine Learning",
+        "AWS Machine Learning"
+      ]
+    },
+    {
+      "item_id": "item-2ab6f3f5",
+      "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
+      "title_ja": "CWAGraph:グラフベースRAGで明示的に特定されていなかった情報を取得する手法",
+      "one_liner": "グラフRAGで、明示されない関係も引き出す",
+      "fingerprint": "2ab6f3f5857b58f0c65861a75e45fa3b",
+      "score": 74,
+      "allowed_action": "FULLTEXT_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows FULLTEXT_SUMMARY.",
+      "source_names": [
+        "arXiv CS.CL"
+      ]
+    },
+    {
+      "item_id": "item-0cca27d6",
+      "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+      "title_ja": "マイクロソフト、量子耐性暗号の移行期限を2027年末に前倒し AIのリスクを理由に",
+      "one_liner": "Microsoftが耐量子暗号の移行期限を前倒し",
+      "fingerprint": "0cca27d6454fa14edf29acc7ad381741",
+      "score": 73,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder"
+      ]
+    },
+    {
+      "item_id": "item-aeabff10",
+      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "title_ja": "Amazon SageMaker AIの推論レコメンデーションで数値目標を設定可能に",
+      "one_liner": "推論の最適化目標を具体的な数値で指定可能に",
+      "fingerprint": "aeabff10f32d57f4fcc7e7e2027ac55d",
+      "score": 60,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "AWS Machine Learning"
+      ]
+    },
+    {
+      "item_id": "item-ba6d7d7d",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "title_ja": "ChatGPTにインテリジェントUIを構築した方法",
+      "one_liner": "ChatGPTの新UI「Intelligent UI」の作り方を公開",
+      "fingerprint": "ba6d7d7d72bcb9f9673f6df90416fb35",
+      "score": 58,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "item_id": "item-ee227e8d",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "title_ja": "「ループに留まる:エージェント経由のAI研究における人間の監督を測る」",
+      "one_liner": "AI研究の実験設計で、人の監督を測る",
+      "fingerprint": "ee227e8d4dd9ee3d82a57c8acb568500",
+      "score": 54,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "OpenAI News"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item_id": "item-6fd76394",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day"
+    },
+    {
+      "item_id": "item-c5bd1bf7",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "GitHub Copilot models deprecated on December 18, 2026"
+    },
+    {
+      "item_id": "item-a83519dc",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 19, 2026"
+    },
+    {
+      "item_id": "item-b60fdab5",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "November 15, 2026"
+    },
+    {
+      "item_id": "item-ffb71841",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months"
+    },
+    {
+      "item_id": "item-eb2c74b0",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "GitHub Apps now trust Actions workflows as credentials"
+    },
+    {
+      "item_id": "item-4cb481cc",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension"
+    },
+    {
+      "item_id": "item-ac0b842a",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Release v4.0.0 | Immich Blog"
+    },
+    {
+      "item_id": "item-de44cddf",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away"
+    },
+    {
+      "item_id": "item-216b666c",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "House Democrats Release AI Bill of Rights"
+    },
+    {
+      "item_id": "item-93f4043a",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation"
+    },
+    {
+      "item_id": "item-49ed2eda",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Open call for guest investigators in the life sciences"
+    },
+    {
+      "item_id": "item-d2b2b41a",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Ansible Automation Platform Upgrade Role Drift and the NULL object_ansible_id Problem"
+    },
+    {
+      "item_id": "item-8e709f3f",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Adding custom CodeQL queries to Code Scanning"
+    },
+    {
+      "item_id": "item-8e6daa11",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates"
+    },
+    {
+      "item_id": "item-f5bf48aa",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Product"
+    },
+    {
+      "item_id": "item-dd267abe",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Does GTA VI run on PC yet?"
+    },
+    {
+      "item_id": "item-89e6794f",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Verizon Is Offering Bundles on Our Favorite Android Phones"
+    }
+  ],
+  "score_cache": {
+    "ac0b842a38f3e6b34c45a080abf09abc": {
+      "score": 38,
+      "title": "Release v4.0.0 | Immich Blog",
+      "date": "2026-12-19",
+      "reason": "[Claude API Evaluation] Immichはセルフホスト型の写真・動画管理プラットフォームであり、v4.0.0というメジャーリリースはAPI互換性、データ移行、アーキテクチャ変更などの面で既存ユーザーや運用者に影響し得ます。OSSプロジェクトとして一定の技術的価値はありますが、スニペットがなく具体的な新機能や革新的な設計変更を確認できないため、クラウド基盤や主要言語の進化ほど高く"
+    },
+    "ee227e8d4dd9ee3d82a57c8acb568500": {
+      "score": 54,
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "date": "2026-12-19",
+      "reason": "[Claude API Evaluation] AIエージェントが実験設計を担う際に、人間がどの判断を監督・検証できるかを定量化する内容で、AI研究の再現性や安全な自動化に関わる技術的意義は高いです。特にCodexの意思決定を追跡し、研究者の検出能力を測る点は、将来のエージェント運用設計に有用です。一方で、AI・エージェント・意思決定・Codexに関するテーマは直近の既出キーワードと重複しており、"
+    },
+    "49ed2eda8a5cda9059966e614828cbe1": {
+      "score": 29,
+      "title": "Open call for guest investigators in the life sciences",
+      "date": "2026-12-16",
+      "reason": "[ScoreCache 2026-12-16] [ScoreCache 2026-12-16] [ScoreCache 2026-12-16] [Claude API Evaluation] 生命科学分野の客員研究員募集に関する告知であり、研究コミュニティには意義がありますが、ソフトウェア技術、AI、クラウド、アーキテクチャなどの直接的な技術革新や業界への影響は限定的です。記事の具体的な研究内容や"
+    },
+    "fa81f72761c3c6a263246fe6327f30ce": {
+      "score": 83,
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "date": "2026-12-19",
+      "reason": "[Claude API Evaluation] Z.aiの最新フラッグシップモデルGLM 5.4がAmazon Bedrockで利用可能になり、コンソール、Python API、OpenCodeとの接続まで具体的な導入経路が提供される点は、開発者にとって実用性の高いAI基盤の進展です。Bedrockのモデル選択肢拡大や既存AWS環境への統合という観点で影響範囲は広い一方、業界の前提を変える独自アー"
+    },
+    "8e709f3fa867c418a5ff43172774fd3d": {
+      "score": 26,
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "date": "2026-12-19",
+      "reason": "[Claude API Evaluation] CodeQLのカスタムクエリを追加できる点は、組織固有の脆弱性パターンやコーディング規約を静的解析へ組み込めるため、開発者向けの実用性はあります。一方で、既存のCode Scanning機能の設定拡張に留まり、アーキテクチャや言語基盤を変える革新性は限定的です。セキュリティ運用・OSS設定に関する記事であり評価基準上は低めで、さらに既出キーワードのG"
+    },
+    "c5bd1bf773899c8cee30d82359d85beb": {
+      "score": 43,
+      "title": "GitHub Copilot models deprecated on December 18, 2026",
+      "date": "2026-12-19",
+      "reason": "[Claude API Evaluation] GitHub Copilot全体で利用モデルが非推奨化されるため、開発者のモデル選択、互換性、ワークフローやCI運用に影響し得る実務的な変更です。一方で、技術革新や新機能の発表ではなく、既存サービスの運用ルール変更に近いため重要度は限定的です。また、直近に取り上げ済みの「github」「copilot」「model」「2026」に直接該当し、同一テー"
+    },
+    "a83519dcb8e30a42884e0dbd090f884d": {
+      "score": 43,
+      "title": "October 19, 2026",
+      "date": "2026-12-19",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2の更新ですが、内容は依存パッケージの更新と、Jupyter Serverのターミナル設定がDataprocプラグイン設定を上書きする不具合の修正が中心です。開発環境の安定性やコンテナ起動時の設定適用には有用な実務的アップデートである一方、アーキテクチャの刷新や新機能、業界全体に影響する技術革新は確"
+    },
+    "8e6daa115e9d70bb782bae6ea0c57180": {
+      "score": 23,
+      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "date": "2026-12-19",
+      "reason": "[Claude API Evaluation] Sequoiaを含むベンチャーキャピタルの運用実績と、大学ポートフォリオにおけるファンド選定・継続判断を扱う記事です。スタートアップ投資の資金環境を理解する材料にはなりますが、具体的な技術革新、ソフトウェアアーキテクチャ、AI・LLM、ロボティクスなどを直接扱っておらず、エンジニアへの実務的な影響も限定的です。投資運用・ガバナンス寄りの話題として、低"
+    },
+    "0cca27d6454fa14edf29acc7ad381741": {
+      "score": 73,
+      "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+      "date": "2026-12-19",
+      "reason": "[Claude API Evaluation] 量子計算機時代を見据えた暗号移行の期限を2029年から2027年末へ前倒しするもので、Microsoft製品だけでなく、企業のPKI・証明書・通信基盤・長期保存データの移行計画にも影響し得る重要な動きです。Post-Quantum Cryptography Allianceへの参加も標準化・エコシステム形成の観点で意義があります。一方、記事の主題はセ"
+    },
+    "de44cddff5b3c67e88193917bfdb8e06": {
+      "score": 35,
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "date": "2026-12-19",
+      "reason": "[Claude API Evaluation] 生成AIチャットボットが未成年者に不適切な助言をしたとされる訴訟で、安全設計、ガードレール、未成年者保護、ログ監査の重要性を示す点はエンジニアにとって relevant です。一方、主題は法的問題と事故事例であり、新技術そのものの革新ではありません。既出のAI・モデル関連トピックと近い角度のため減点しました。 [Editorial: AI-focus"
+    },
+    "89e6794f5f472bd4788c7bffe5328519": {
+      "score": 0,
+      "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
+      "date": "2026-12-19",
+      "reason": "[Claude API Evaluation] Androidスマートフォン、タブレット、スマートウォッチの期間限定バンドルセールに関する一般消費者向けニュースであり、ソフトウェア技術、開発者、アーキテクチャへの影響はほぼありません。技術革新や業界構造を変える新規性も乏しいため、最低評価帯としました。 [Editorial: gadget topic -8]"
+    },
+    "ffb718418d698e0092bf062dc1dde8ef": {
+      "score": 42,
+      "title": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months",
+      "date": "2026-12-19",
+      "reason": "[Claude API Evaluation] OpenAI向け大規模データセンターの電力供給インフラがさらに3カ月遅れる点は、AI計算基盤の展開時期、建設コスト、電力調達計画に影響し得る重要なニュースです。一方で、新しいアーキテクチャや技術革新ではなく、ガスパイプラインという物理インフラの遅延に関する続報です。既出のAI関連トピックと重なるため減点し、技術的な新規性は限定的と評価しました。 [E"
+    },
+    "216b666c70d8dbd0e6a62a2f11ad4332": {
+      "score": 32,
+      "title": "House Democrats Release AI Bill of Rights",
+      "date": "2026-12-19",
+      "reason": "[Claude API Evaluation] AIに関する政策方針として、子どもの安全やモデル開発時のガードレールなど将来の開発・運用要件に影響する可能性はありますが、現時点では法案ではなく議員連盟の優先事項を示す文書であり、具体的な技術革新や実装は含まれていません。規制・政策寄りのニュースとして基礎点を抑え、既出キーワードであるAIと同じ話題領域にも該当するため減点しました。 [Editori"
+    },
+    "93f4043a2269efbed9e23ba2e337a320": {
+      "score": 30,
+      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorit",
+      "date": "2026-12-19",
+      "reason": "[Claude API Evaluation] 薬剤安全性監視における重複有害事象報告の判定を、確率に基づく文脈依存アルゴリズム「vigiTwin」で改善し、精度と再現率を検証する研究です。データ品質やレビュー効率に実務的な価値があり、医療分析向けの機械学習・アルゴリズム応用として一定の技術性があります。一方で、対象領域が薬剤安全性監視に限定され、業界全体のアーキテクチャや基盤技術を変える発表では"
+    },
+    "2ab6f3f5857b58f0c65861a75e45fa3b": {
+      "score": 74,
+      "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
+      "date": "2026-12-19",
+      "reason": "[Claude API Evaluation] グラフベースRAGにおけるOpen World Assumptionの限界を指摘し、明示的に識別・記録されていない情報の検索を扱う研究で、RAGの検索精度や知識表現の設計に関わる新規性があります。技術的には興味深く、AIシステムのアーキテクチャへ波及する可能性がありますが、現時点ではarXivの初期研究であり、実運用での効果や汎用性は未検証です。その"
+    },
+    "d2b2b41ad89fc2cb089e3bb8bb8e1954": {
+      "score": 27,
+      "title": "Ansible Automation Platform Upgrade Role Drift and the NULL object_ansible_id Problem",
+      "date": "2026-12-19",
+      "reason": "[Claude API Evaluation] AAPのアップグレード処理に起因する権限割り当て不備で、攻撃リクエストなしでも意図しないOrganization Administrator権限の付与や正当な権限の消失が発生し得るため、企業環境への実害は大きいです。CVSS 8.8、CWE-266に該当し、移行順序とID同期という具体的な実装欠陥および修正手順も示されています。一方で、内容はAIや基"
+    },
+    "dd267abefd8ee619d5da1a1613444bb6": {
+      "score": 4,
+      "title": "Does GTA VI run on PC yet?",
+      "date": "2026-12-19",
+      "reason": "[Claude API Evaluation] GTA VIがPCで動作するかという一般消費者向けゲームの話題であり、ソフトウェア技術・開発基盤・AIなどへの新規性や業界影響が示されていません。スニペットもなく、技術的な具体性を評価できないため、最低評価帯としました。"
+    },
+    "ba6d7d7d72bcb9f9673f6df90416fb35": {
+      "score": 58,
+      "title": "How we built Intelligent UI in ChatGPT",
+      "date": "2026-12-19",
+      "reason": "[Claude API Evaluation] ChatGPTにおける新しいレスポンス形式、サーバーサイドコンパイラ、クライアントランタイム、プラットフォームネイティブなレンダラーという構成は、生成AIを静的なテキスト出力からインタラクティブなUI生成へ拡張する実装として技術的に興味深いです。特に、出力の安全性・互換性・性能・クロスプラットフォーム対応をどのように設計しているかは、AIアプリケーシ"
+    },
+    "f5bf48aa40cad7891eb709fcf1fde128": {
+      "score": 6,
+      "title": "Product",
+      "date": "2026-12-17",
+      "reason": "[ScoreCache 2026-12-17] [ScoreCache 2026-12-17] [Claude API Evaluation] 記事タイトルが「Product」のみで、具体的な製品・技術・発表内容を特定できる情報がありません。技術的な新規性やエンジニアへの影響を評価できないため、最低スコアとします。 [Editorial: AI-focused source +6]"
+    },
+    "aeabff10f32d57f4fcc7e7e2027ac55d": {
+      "score": 60,
+      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "date": "2026-12-19",
+      "reason": "[Claude API Evaluation] SageMakerの推論性能を、最低レイテンシや最低コストといった相対的な最適化ではなく、具体的なレイテンシ・スループット・コスト目標で評価できる点は実務的に有用です。デプロイ可能な候補をMET/NOT_METで比較できるため、モデル運用の要件定義やインフラ選定を自動化しやすくなります。一方で、既存のクラウドAI基盤における機能拡張であり、業界の前提"
+    },
+    "6fd76394633faa8c8bb38c1c25e70ba8": {
+      "score": 47,
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "date": "2026-12-19",
+      "reason": "[Claude API Evaluation] GitHub Copilot Fusionにおけるモデル選択、コードレビューのファインチューニング、開発自動化、コスト管理は、AI開発支援ツールの実装・運用面で一定の技術的価値があります。一方で、記事は新しい基盤技術や業界構造を変える発表ではなく、既存サービスに関するQ&A・運用ノウハウが中心です。また、GitHub、Copilot、AI、モデル、エ"
+    },
+    "eb2c74b0529bd8e68f597eeb53b59a61": {
+      "score": 41,
+      "title": "GitHub Apps now trust Actions workflows as credentials",
+      "date": "2026-12-19",
+      "reason": "[Claude API Evaluation] GitHub ActionsワークフローをGitHub Appsの信頼できる認証情報として扱うworkload federationは、長期トークンやシークレットの削減、CI/CDにおける権限管理の改善につながる実務的なセキュリティ強化です。一方で、公開プレビュー段階の機能であり、革新的なアーキテクチャというよりは運用・認証セキュリティ寄りのニュース"
+    },
+    "b60fdab511c102610b3ef552ce056368": {
+      "score": 43,
+      "title": "November 15, 2026",
+      "date": "2026-12-19",
+      "reason": "[Claude API Evaluation] Agent Platform Workbenchの更新で、JupyterLab 4の起動・再起動高速化や依存パッケージ更新、旧プロキシエージェントイメージの削除が行われています。開発環境の運用性や保守性には寄与しますが、機能面では限定的なマイナーリリースであり、業界の前提を変える技術革新ではありません。また、既出キーワードの「agent」と同一テーマ"
+    },
+    "4cb481cca7f6a6d62f3f08620b6bc41a": {
+      "score": 40,
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "date": "2026-12-19",
+      "reason": "[Claude API Evaluation] Google検索やBingのAI生成要約を無効化できるブラウザー拡張の公開は具体性があり、検索UIやユーザー選択権に影響する点で一定の技術的意義があります。一方、主題はAI機能そのものの革新ではなく、EFFによるデジタル権利・オプトアウト要求と運用上の対策であり、技術インパクトは限定的です。また、既出キーワードのAIと同一領域の続報ではないものの、A"
+    }
+  },
+  "outputs": {
+    "blog_path": "out/2026-12-19/blog.md",
+    "show_notes_path": "out/2026-12-19/show_notes.md",
+    "script_path": "out/2026-12-19/script_2hosts.md",
+    "audio_path": "out/2026-12-19/episode_audio.wav",
+    "video_full_path": null,
+    "note_draft_path": "out/2026-12-19/note_draft.md",
+    "eyecatch_path": null,
+    "chapters_path": "out/2026-12-19/chapters.json"
+  },
+  "cost": {
+    "llm": [
+      {
+        "model": "gpt-5.6-luna",
+        "calls": 34,
+        "input_tokens": 24401,
+        "output_tokens": 10647,
+        "cost_usd": 0.017657
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "calls": 21,
+        "input_tokens": 49737,
+        "output_tokens": 10118,
+        "cost_usd": 0.200654
+      },
+      {
+        "model": "gpt-6-luna",
+        "calls": 6,
+        "input_tokens": 106836,
+        "output_tokens": 1825,
+        "cost_usd": 0.011596
+      }
+    ],
+    "tts": {
+      "chars": 4668,
+      "audio_sec": 678.0,
+      "cost_usd": 0.130769
+    },
+    "openai_tts_details": [],
+    "total_cost_usd": 0.470676
+  }
+}
