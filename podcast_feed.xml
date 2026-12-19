@@ -25,6 +25,74 @@
     <itunes:type>episodic</itunes:type>
     <podcast:guid>c8740be2-51f9-4580-b870-b33d3c21aa21</podcast:guid>
     <item>
+      <title>#261 GPT-Live-1.2登場、全二重ビデオに対応／アンスロピック、生物学の難題解決を目指す 科学者の協力が不可欠に ほか</title>
+      <description>Tech News Radio Show Notes - #261 (2026-12-20)
+
+エピソード情報
+• エピソード: #261
+• 日付: 2026-12-20
+• 尺: 約 11 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• Introducing GPT-Live-1.2 with full-duplex video (https://openai.com/index/introducing-gpt-live-1-2)
+• Anthropic wants to solve biology. It needs scientists’ help. (https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/)
+• Anthropic files S-1 with the SEC for proposed initial public offering (https://www.anthropic.com/news/s1-sec)
+
+注目の深掘り
+• Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level (https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/)
+
+小ネタ・その他
+• OpenAI's AI agents took on more research decisions while humans lost track (https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/)
+• Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore (https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/)
+• Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore (https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/)</description>
+      <enclosure url="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-20/episode_audio.mp3" length="11161772" type="audio/mpeg" />
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">Studio Machikita-2026-12-20</guid>
+      <itunes:duration>11:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>GPT-Live-1.2登場、全二重ビデオに対応／アンスロピック、生物学の難題解決を目指す 科学者の協力が不可欠に ほか</itunes:title>
+      <itunes:episode>261</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>Tech News Radio Show Notes - #261 (2026-12-20)
+
+エピソード情報
+• エピソード: #261
+• 日付: 2026-12-20
+• 尺: 約 11 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• Introducing GPT-Live-1.2 with full-duplex video (https://openai.com/index/introducing-gpt-live-1-2)
+• Anthropic wants to solve biology. It needs scientists’ help. (https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/)
+• Anthropic files S-1 with the SEC for proposed initial public offering (https://www.anthropic.com/news/s1-sec)
+
+注目の深掘り
+• Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level (https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/)
+
+小ネタ・その他
+• OpenAI's AI agents took on more research decisions while humans lost track (https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/)
+• Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore (https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/)
+• Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore (https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/)</itunes:summary>
+      <link>https://technewsradio.tokyo/episodes/2026-12-20/index.html</link>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="オープニング" />
+        <psc:chapter start="00:00:20.930" title="Introducing GPT-Live-1.2 with full-duplex video" href="https://openai.com/index/introducing-gpt-live-1-2" />
+        <psc:chapter start="00:01:57.980" title="Anthropic wants to solve biology. It needs scientists’ help." href="https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/" />
+        <psc:chapter start="00:03:55.420" title="Anthropic files S-1 with the SEC for proposed initial public offering" href="https://www.anthropic.com/news/s1-sec" />
+        <psc:chapter start="00:05:34.580" title="Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level" href="https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/" />
+        <psc:chapter start="00:07:25.000" title="OpenAI's AI agents took on more research decisions while humans lost track" href="https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/" />
+        <psc:chapter start="00:09:16.500" title="Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore" href="https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/" />
+        <psc:chapter start="00:11:06.400" title="エンディング" />
+      </psc:chapters>
+    </item>
+    <item>
       <title>#260 Amazon BedrockにGLM 5.4が登場 ほか</title>
       <description>Tech News Radio Show Notes - #260 (2026-12-19)
 

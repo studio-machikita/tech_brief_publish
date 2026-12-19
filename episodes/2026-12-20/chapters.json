@@ -1,0 +1,42 @@
+[
+  {
+    "start_sec": 0.0,
+    "title": "オープニング",
+    "url": null
+  },
+  {
+    "start_sec": 20.93,
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2"
+  },
+  {
+    "start_sec": 117.98,
+    "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+    "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+  },
+  {
+    "start_sec": 235.42,
+    "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+    "url": "https://www.anthropic.com/news/s1-sec"
+  },
+  {
+    "start_sec": 334.58,
+    "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+    "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/"
+  },
+  {
+    "start_sec": 445.0,
+    "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+    "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/"
+  },
+  {
+    "start_sec": 556.5,
+    "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/"
+  },
+  {
+    "start_sec": 666.4,
+    "title": "エンディング",
+    "url": null
+  }
+]

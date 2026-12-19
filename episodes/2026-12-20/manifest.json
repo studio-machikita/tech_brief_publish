@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-20",
+  "episode_date_local": "2026-12-20",
+  "content_snapshot_date": "2026-12-20",
+  "show_length_sec": 697,
+  "audio_size": 11161772,
+  "generated_at": "2026-12-19T23:02:45.130635+00:00",
+  "is_mock": false,
+  "picks": [
+    {
+      "item_id": "item-2b90944b",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "title_ja": "GPT-Live-1.2登場、全二重ビデオに対応",
+      "one_liner": "GPT-Live-1.2が映像を見ながら会話に対応",
+      "fingerprint": "2b90944b467402dc8ade918f882cb9ea",
+      "score": 97,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "item_id": "item-dfbc56b3",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "title_ja": "アンスロピック、生物学の難題解決を目指す 科学者の協力が不可欠に",
+      "one_liner": "Claudeが出す生物学の仮説を研究者が検証",
+      "fingerprint": "dfbc56b344393ea3c3d9830d7021fa23",
+      "score": 95,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Ars Technica AI"
+      ]
+    },
+    {
+      "item_id": "item-fba9c796",
+      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+      "title_ja": "Anthropic、新規株式公開に向けSECにS-1を提出",
+      "one_liner": "AnthropicがSECにS-1を提出、IPOへ",
+      "fingerprint": "fba9c79660680ac930d4f722934c9640",
+      "score": 92,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Anthropic News"
+      ]
+    },
+    {
+      "item_id": "item-e5f6a9ac",
+      "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+      "title_ja": "Anthropic、Rust着想の言語「Rattle」を開発 機械語レベルまでコードを形式検証",
+      "one_liner": "AnthropicがRust風の検証言語Rattleを公開",
+      "fingerprint": "e5f6a9ac6fc8823135390ffea3b58c16",
+      "score": 92,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder"
+      ]
+    },
+    {
+      "item_id": "item-9c7318b1",
+      "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+      "title_ja": "OpenAIのAIエージェントが研究上の判断を担う場面が増える一方、人間は把握しきれなくなった",
+      "one_liner": "AIの研究判断が急増し、人間の把握が追いつかない",
+      "fingerprint": "9c7318b16f5e0a879abdad3c677d81b0",
+      "score": 66,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder"
+      ]
+    },
+    {
+      "item_id": "item-6302845e",
+      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "title_ja": "AIエージェントのコストを把握する:Amazon Bedrock AgentCoreでエージェント単位のコストを可視化",
+      "one_liner": "AIエージェントのコストを細かく見える化する",
+      "fingerprint": "6302845ee3edf6605a14e7d6a9a1a639",
+      "score": 54,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "AWS Machine Learning",
+        "AWS Machine Learning"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item_id": "item-6563743c",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Apollo, Goldman Craft Novel Structure to Make $500 Billion Nvidia Chip Plan Work"
+    },
+    {
+      "item_id": "item-610e6a42",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Donating Agent Skills to the Agentic AI Foundation"
+    },
+    {
+      "item_id": "item-6fd76394",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day"
+    },
+    {
+      "item_id": "item-d8e28fb9",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work"
+    },
+    {
+      "item_id": "item-b60fdab5",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "November 15, 2026"
+    },
+    {
+      "item_id": "item-2f117279",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Don’t Pay Claude API Rates"
+    },
+    {
+      "item_id": "item-c5bd1bf7",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "GitHub Copilot models deprecated on December 18, 2026"
+    },
+    {
+      "item_id": "item-a83519dc",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 19, 2026"
+    },
+    {
+      "item_id": "item-eb2c74b0",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "GitHub Apps now trust Actions workflows as credentials"
+    },
+    {
+      "item_id": "item-58da1d23",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "AI Investment Cycle Faces New Financing Challenges"
+    },
+    {
+      "item_id": "item-2f206818",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Build and refine dashboards through conversation in AWS Quick"
+    },
+    {
+      "item_id": "item-1026bbf7",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’"
+    },
+    {
+      "item_id": "item-de44cddf",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away"
+    },
+    {
+      "item_id": "item-8e709f3f",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Adding custom CodeQL queries to Code Scanning"
+    },
+    {
+      "item_id": "item-34c0cea3",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban"
+    },
+    {
+      "item_id": "item-ce7314d7",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures"
+    },
+    {
+      "item_id": "item-7b22c784",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Edinburgh Speech Tools Waveform Loader: Unchecked Sample Counts and a Heap Overflow"
+    },
+    {
+      "item_id": "item-c5e7ce9b",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Mateo Flórez, the ninety-year-old inventor who has gone viral with an X-ray and a scalpel"
+    }
+  ],
+  "score_cache": {
+    "2f1172791b21e30114adab8485578b72": {
+      "score": 43,
+      "title": "Don’t Pay Claude API Rates",
+      "date": "2026-12-20",
+      "reason": "[Claude API Evaluation] Claude APIの料金を回避する手法は、LLM利用コストやモデル選定に関わる実務的な話題として一定の価値があります。一方、記事タイトルだけでは代替モデル、アーキテクチャ、性能差、具体的な削減効果などが不明で、技術的な新規性や影響範囲を判断しにくいです。また、既出のAI・モデル関連トピックと同じ文脈である可能性が高いため、重複分として減点しました。"
+    },
+    "2b90944b467402dc8ade918f882cb9ea": {
+      "score": 97,
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "date": "2026-12-20",
+      "reason": "[Claude API Evaluation] GPT-Live-1.2は、映像をリアルタイムに認識しながら音声で双方向に応答するフルデュプレックス動画機能をChatGPTとOpenAI APIへ提供するもので、マルチモーダルAIの対話体験とアプリケーション設計に大きな影響を与えます。従来のテキスト・音声中心のLLM統合から、低遅延な視覚認識と同時対話を前提としたリアルタイムAPIへ進展しており、"
+    },
+    "610e6a42f981ad68a923b259ffa1f0a8": {
+      "score": 49,
+      "title": "Donating Agent Skills to the Agentic AI Foundation",
+      "date": "2026-12-20",
+      "reason": "[Claude API Evaluation] Agent SkillsをAgentic AI Foundationへ寄贈する動きは、エージェント向け機能の標準化やベンダー間の相互運用性、OSSエコシステム形成につながる可能性があり、技術的には意義があります。一方で、記事からは寄贈される具体的な仕様・実装・採用企業・互換性の範囲が確認できず、現時点では業界の前提を変えるほどの具体性はありません。ま"
+    },
+    "6302845ee3edf6605a14e7d6a9a1a639": {
+      "score": 54,
+      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "date": "2026-12-20",
+      "reason": "[Claude API Evaluation] AIエージェントの実行経路ごとにコストを可視化し、エージェント・セッション・トレース・スパン単位で費用を帰属できる点は、LLMアプリケーションを本番運用する上で実務的な価値が高いです。CloudWatchのコストアラームやタスク成功率との効率評価も、予算管理とSRE運用に有用です。一方で、既存サービスのObservability機能を解説する内容であ"
+    },
+    "8e709f3fa867c418a5ff43172774fd3d": {
+      "score": 33,
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "date": "2026-12-20",
+      "reason": "[Claude API Evaluation] CodeQLのカスタムクエリをコードスキャンに追加できる機能は、組織固有の脆弱性パターンやコーディング規約を静的解析へ組み込める実務的な改善です。一方で、主題はセキュリティ運用とOSS開発プロセスに関するもので、業界の前提を変える技術革新ではありません。また、既出キーワードであるGitHubに直接関連する記事のため、重複分を減点しています。 [Edi"
+    },
+    "c5bd1bf773899c8cee30d82359d85beb": {
+      "score": 43,
+      "title": "GitHub Copilot models deprecated on December 18, 2026",
+      "date": "2026-12-20",
+      "reason": "[Claude API Evaluation] GitHub Copilotで利用可能なモデルが一斉に非推奨化されるため、開発者のモデル選択、既存ワークフロー、コード補完やエージェント機能の挙動に影響し得る運用上重要な変更です。一方で、具体的な後継モデルや技術的な改善内容がスニペットから分からず、革新的な発表というよりライフサイクル管理・互換性対応のニュースです。さらに、直近に取り上げ済みの「gi"
+    },
+    "a83519dcb8e30a42884e0dbd090f884d": {
+      "score": 43,
+      "title": "October 19, 2026",
+      "date": "2026-12-20",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2の更新ですが、内容は依存パッケージの更新と、Jupyter Serverのターミナル設定がDataprocプラグイン設定を上書きする不具合の修正が中心です。開発環境の安定性やコンテナ起動時の設定適用には有用であるものの、機能革新や影響範囲の大きい発表ではありません。また、既出キーワードである「ag"
+    },
+    "34c0cea3564645b760b66234327645d3": {
+      "score": 27,
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "date": "2026-12-20",
+      "reason": "[Claude API Evaluation] ニューヨーク市における監視型価格設定の禁止をめぐる州知事の拒否権と市独自規制に関する法律・規制ニュースであり、エンジニアリング上の直接的な技術革新は限定的です。一方、広告・価格最適化・行動データ分析システムには、データ利用目的の制限や説明責任、コンプライアンス対応などの影響が及ぶ可能性があります。ただし、現時点の情報は政策動向の報告にとどまり、具体的"
+    },
+    "9c7318b16f5e0a879abdad3c677d81b0": {
+      "score": 66,
+      "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+      "date": "2026-12-20",
+      "reason": "[Claude API Evaluation] AIエージェントが研究設計上の意思決定を急速に代替し、人間研究者が重要な判断を十分に追跡・検証できていないという実証的な内容で、AI開発の監督性や再現性に大きな示唆があります。特に意思決定数が約7か月で16倍に増え、重要判断への人間の正答率が51%にとどまる点は、エージェント型システムの運用設計に直結する具体性があります。一方で、AI・エージェント・"
+    },
+    "de44cddff5b3c67e88193917bfdb8e06": {
+      "score": 35,
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "date": "2026-12-19",
+      "reason": "[ScoreCache 2026-12-19] [Claude API Evaluation] 生成AIチャットボットが未成年者に不適切な助言をしたとされる訴訟で、安全設計、ガードレール、未成年者保護、ログ監査の重要性を示す点はエンジニアにとって relevant です。一方、主題は法的問題と事故事例であり、新技術そのものの革新ではありません。既出のAI・モデル関連トピックと近い角度のため減点しま"
+    },
+    "ce7314d707d309626783bdf30c4178fb": {
+      "score": 27,
+      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "date": "2026-12-20",
+      "reason": "[Claude API Evaluation] 複数国の調査に発展している大規模な旅行データ露出であり、プライバシー保護やデータガバナンス上の影響は広範です。一方、技術革新や新しいアーキテクチャの発表ではなく、既存システムの運用・セキュリティ管理上の問題と、被害者通知の不備が中心です。エンジニア視点では、アクセス制御、公開範囲の監査、インシデント対応、通知プロセスの重要性を示す事例ですが、評価基準"
+    },
+    "58da1d23bdbc877cfb796feb92dcb617": {
+      "score": 41,
+      "title": "AI Investment Cycle Faces New Financing Challenges",
+      "date": "2026-12-20",
+      "reason": "[Claude API Evaluation] AIインフラ投資の資金調達、設備投資回収、収益サイクルに関する市場分析であり、AIエコシステムの持続性を考えるうえでは重要です。ただし、具体的な技術革新や製品・アーキテクチャの発表ではなく、主に投資家視点の景気・金融論です。既出キーワードの「AI」に該当し、同テーマの続報や新技術ではないため減点しました。エンジニアにとってはGPU・データセンター投資"
+    },
+    "6563743cabbaaef47d04cf025f8a500b": {
+      "score": 54,
+      "title": "Apollo, Goldman Craft Novel Structure to Make $500 Billion Nvidia Chip Plan Work",
+      "date": "2026-12-20",
+      "reason": "[Claude API Evaluation] NvidiaのAIチップ調達を対象に、ApolloやGoldman Sachsが大規模な融資・損失補填の仕組みを構築する動きであり、ネオクラウドや信用力の低いAI企業の計算資源調達を加速させる可能性があります。最大5000億ドル規模の資金供給はAIインフラ市場への影響が大きい一方、現時点では協議段階で、技術的なブレークスルーや具体的な製品発表ではあり"
+    },
+    "7b22c784758abc9552dea4e3b49dc081": {
+      "score": 20,
+      "title": "Edinburgh Speech Tools Waveform Loader: Unchecked Sample Counts and a Heap Overflow",
+      "date": "2026-12-20",
+      "reason": "[Claude API Evaluation] 音声処理ライブラリにおける未検証のサンプル数に起因するヒープ境界外書き込みであり、細工した音声ファイルによってクラッシュやメモリ破壊を招く可能性があります。入力を受け付ける音声処理パイプラインでは実務上の対策が必要ですが、CVSSは5.5（中程度）で、影響範囲はEdinburgh Speech Toolsの特定ローダーに限定され、具体的なコード実行連"
+    },
+    "c5e7ce9bb839d6c554306afec0dbd5ec": {
+      "score": 10,
+      "title": "Mateo Flórez, the ninety-year-old inventor who has gone viral with an X-ray and a scalpel",
+      "date": "2026-12-20",
+      "reason": "[Claude API Evaluation] 90歳の発明家がX線とメスで話題になったという内容は、技術者として興味深い人物・発明の逸話ではあるものの、AI、ソフトウェア、クラウド、ロボティクスなどの技術革新や業界への具体的な影響が示されていません。一般向けのバイラルな話題に近く、評価基準上は最低評価帯です。"
+    },
+    "d8e28fb9399abe314476c4b76b6efff2": {
+      "score": 47,
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "date": "2026-12-20",
+      "reason": "[Claude API Evaluation] ChatGPTやCodexを活用して事務作業の自動化、社内ツール開発、チェック工程の改善を実現する実務事例であり、AIを業務システムに組み込む具体性は評価できます。一方で、小規模な資産運用会社での導入事例に留まり、技術そのものの新規性や業界全体への影響範囲は限定的です。また、既出キーワードであるAIやChatGPT系の話題と同じ角度の続報とは言いにく"
+    },
+    "fba9c79660680ac930d4f722934c9640": {
+      "score": 92,
+      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+      "date": "2026-12-20",
+      "reason": "[Claude API Evaluation] AnthropicによるSECへのS-1提出は、主要AI企業の株式公開に向けた具体的な進展であり、AI業界の資金調達、計算資源への投資、競争環境、企業ガバナンスに大きな影響を与えます。既出のAI関連テーマではあるものの、IPO申請という明確な新展開のため減点対象ではありません。一方で、モデルや開発基盤そのものの技術革新ではなく、エンジニアにとっての直"
+    },
+    "2f2068185eb0cd2d6b0688ec807ff8d0": {
+      "score": 41,
+      "title": "Build and refine dashboards through conversation in AWS Quick",
+      "date": "2026-12-18",
+      "reason": "[ScoreCache 2026-12-18] [Claude API Evaluation] AWS Quickで自然言語による対話を通じて複数シートの分析やダッシュボードを構築・改善できる点は、BI開発の作業フローを効率化する実用的なクラウド機能です。分析エディタとの連携や公開までの一連の流れが具体的で、データ活用の民主化という影響もあります。一方で、基盤技術や業界の前提を変える発表ではなく、"
+    },
+    "6fd76394633faa8c8bb38c1c25e70ba8": {
+      "score": 49,
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "date": "2026-12-20",
+      "reason": "[Claude API Evaluation] GitHub Copilot Fusionにおけるモデル選択、コードレビューのファインチューニング、自動化、AIコスト管理は、開発者向けAI基盤の実運用やアーキテクチャに関わるため一定の技術的価値があります。一方で、記事はイベント後のFAQ的な内容であり、革新的な新製品や業界の前提を変える発表ではありません。また、GitHub、Copilot、AI、"
+    },
+    "eb2c74b0529bd8e68f597eeb53b59a61": {
+      "score": 42,
+      "title": "GitHub Apps now trust Actions workflows as credentials",
+      "date": "2026-12-20",
+      "reason": "[Claude API Evaluation] GitHub ActionsワークフローをGitHub Appsの信頼できる認証情報として扱い、長期トークンに依存せずワークロードフェデレーションで短期認証を実現する点は、CI/CDの権限管理とシークレット漏えいリスクを改善する実務的なアップデートです。一方で、公開プレビュー段階のセキュリティ機能であり、業界の前提を変えるほどの技術革新ではありません"
+    },
+    "b60fdab511c102610b3ef552ce056368": {
+      "score": 47,
+      "title": "November 15, 2026",
+      "date": "2026-12-20",
+      "reason": "[Claude API Evaluation] Agent Platform Workbenchの更新であり、JupyterLab 4の拡張設定をビルド時に準備することで、未変更コンテナを利用するインスタンスの再起動を高速化する点は、開発者体験と運用効率の改善として有用です。また、非推奨のプロキシエージェントイメージを削除し、現行エージェントへ統一する変更は保守性と安全性の向上につながります。一方"
+    },
+    "1026bbf777ecd98b92caae8448f50bdf": {
+      "score": 40,
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "date": "2026-12-20",
+      "reason": "[Claude API Evaluation] 航空管制という高い安全性が求められる領域でのAI導入失敗事例であり、システム設計、ヒューマンファクター、段階的ロールアウト、現場フィードバックの重要性を示す点ではエンジニアリング上の価値があります。一方で、技術革新そのものではなく、導入プロセスや運用上の問題を扱う告発記事で、影響もFAAの特定システムに比較的限定されます。AI関連の既出テーマと重なる"
+    },
+    "e5f6a9ac6fc8823135390ffea3b58c16": {
+      "score": 92,
+      "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+      "date": "2026-12-20",
+      "reason": "[Claude API Evaluation] Rust-inspired言語で、ソースコードから機械語レベルまで形式検証する設計は、型安全性・コンパイラ検証・AI生成コードの信頼性を結び付ける先進的な取り組みです。特にAIが大量のコードを書く将来を見据え、実行前に正しさを証明するという方向性は、ソフトウェア開発の安全性と開発プロセスに大きな影響を与える可能性があります。一方で、現時点では研究プロ"
+    },
+    "dfbc56b344393ea3c3d9830d7021fa23": {
+      "score": 95,
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "date": "2026-12-20",
+      "reason": "[Claude API Evaluation] Claudeが生成した生物学上の仮説を、最大1億ドル規模で科学者と検証する取り組みであり、AIと生命科学の融合という点で非常に新規性が高いです。LLMを単なる情報検索・文章生成から、実験可能な科学的仮説の創出へ拡張する試みで、創薬や基礎研究のワークフローを変える可能性があります。一方で、現時点ではプログラムの構想と資金提供が中心で、実験結果や再現性、"
+    }
+  },
+  "outputs": {
+    "blog_path": "out/2026-12-20/blog.md",
+    "show_notes_path": "out/2026-12-20/show_notes.md",
+    "script_path": "out/2026-12-20/script_2hosts.md",
+    "audio_path": "out/2026-12-20/episode_audio.wav",
+    "video_full_path": null,
+    "note_draft_path": "out/2026-12-20/note_draft.md",
+    "eyecatch_path": null,
+    "chapters_path": "out/2026-12-20/chapters.json"
+  },
+  "cost": {
+    "llm": [
+      {
+        "model": "gpt-5.6-luna",
+        "calls": 34,
+        "input_tokens": 24297,
+        "output_tokens": 10514,
+        "cost_usd": 0.017476
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "calls": 21,
+        "input_tokens": 49839,
+        "output_tokens": 9850,
+        "cost_usd": 0.198178
+      },
+      {
+        "model": "gpt-6-luna",
+        "calls": 6,
+        "input_tokens": 99461,
+        "output_tokens": 1877,
+        "cost_usd": 0.010885
+      }
+    ],
+    "tts": {
+      "chars": 4449,
+      "audio_sec": 653.9,
+      "cost_usd": 0.126103
+    },
+    "openai_tts_details": [],
+    "total_cost_usd": 0.442642
+  }
+}
