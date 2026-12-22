@@ -25,6 +25,76 @@
     <itunes:type>episodic</itunes:type>
     <podcast:guid>c8740be2-51f9-4580-b870-b33d3c21aa21</podcast:guid>
     <item>
+      <title>#263 GitHub - apple/container: 軽量仮想マシンを使ってMac上でLinuxコンテナを作成・実行する…</title>
+      <description>Tech News Radio Show Notes - #263 (2026-12-22)
+
+エピソード情報
+• エピソード: #263
+• 日付: 2026-12-22
+• 尺: 約 12 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• GitHub - apple/container: A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. (https://github.com/apple/container)
+• OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models (https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/)
+• The next generation of game development (https://openai.com/index/next-generation-game-development)
+• The next generation of game development (https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/)
+• The next generation of game development (https://arxiv.org/abs/2612.29840)
+
+注目の深掘り
+• GPT-Ada helps physicists make progress on decades-old problems (https://openai.com/index/gpt-ada-physics)
+
+小ネタ・その他
+• Expanding our partnership with GSA to bring Claude to all levels of government (https://www.anthropic.com/news/expanding-partnership-gsa)
+• Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore (https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/)</description>
+      <enclosure url="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-22/episode_audio.mp3" length="11963564" type="audio/mpeg" />
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">Studio Machikita-2026-12-22</guid>
+      <itunes:duration>12:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>GitHub - apple/container: 軽量仮想マシンを使ってMac上でLinuxコンテナを作成・実行する…</itunes:title>
+      <itunes:episode>263</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>Tech News Radio Show Notes - #263 (2026-12-22)
+
+エピソード情報
+• エピソード: #263
+• 日付: 2026-12-22
+• 尺: 約 12 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• GitHub - apple/container: A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. (https://github.com/apple/container)
+• OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models (https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/)
+• The next generation of game development (https://openai.com/index/next-generation-game-development)
+• The next generation of game development (https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/)
+• The next generation of game development (https://arxiv.org/abs/2612.29840)
+
+注目の深掘り
+• GPT-Ada helps physicists make progress on decades-old problems (https://openai.com/index/gpt-ada-physics)
+
+小ネタ・その他
+• Expanding our partnership with GSA to bring Claude to all levels of government (https://www.anthropic.com/news/expanding-partnership-gsa)
+• Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore (https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/)</itunes:summary>
+      <link>https://technewsradio.tokyo/episodes/2026-12-22/index.html</link>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="オープニング" />
+        <psc:chapter start="00:00:22.160" title="GitHub - apple/container: A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon." href="https://github.com/apple/container" />
+        <psc:chapter start="00:01:53.970" title="OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models" href="https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/" />
+        <psc:chapter start="00:03:55.170" title="The next generation of game development" href="https://openai.com/index/next-generation-game-development" />
+        <psc:chapter start="00:05:54.570" title="GPT-Ada helps physicists make progress on decades-old problems" href="https://openai.com/index/gpt-ada-physics" />
+        <psc:chapter start="00:08:08.260" title="Expanding our partnership with GSA to bring Claude to all levels of government" href="https://www.anthropic.com/news/expanding-partnership-gsa" />
+        <psc:chapter start="00:09:54.730" title="Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore" href="https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/" />
+        <psc:chapter start="00:11:56.310" title="エンディング" />
+      </psc:chapters>
+    </item>
+    <item>
       <title>#262 運用チームがAWS Quickを活用して卓越したオペレーションを実現する方法 ほか</title>
       <description>Tech News Radio Show Notes - #262 (2026-12-21)
 

@@ -1,0 +1,1272 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub - apple/container: 軽量仮想マシンを使ってMac上でLinuxコンテナを作成・実行する… | Tech News Radio</title>
+<style>:root {
+  --bg: #121212;
+  --surface: #1E1E1E;
+  --surface-strong: #252525;
+  --border: rgba(255, 255, 255, 0.05);
+  --text: #E0E0E0;
+  --text-muted: #A0A0A0;
+  --accent: #00D8FF;
+  --accent-light: #6C8AFF;
+  --accent-soft: rgba(0, 216, 255, 0.1);
+  --success: #10b981;
+  --warning: #f59e0b;
+  --strong: #fff;
+  --border-radius: 12px;
+}
+[data-theme="light"] {
+  --bg: #f5f5f5;
+  --surface: #ffffff;
+  --surface-strong: #f0f0f0;
+  --border: rgba(0, 0, 0, 0.08);
+  --text: #1a1a1a;
+  --text-muted: #666666;
+  --accent: #0099b3;
+  --accent-light: #5060c0;
+  --accent-soft: rgba(0, 153, 179, 0.08);
+  --success: #059669;
+  --warning: #d97706;
+  --strong: #000;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  transition: background 0.3s, color 0.3s;
+}
+a { color: var(--accent-light); text-decoration: none; }
+a:hover { text-decoration: underline; }
+button, input, textarea, select { font: inherit; }
+.container { max-width: 800px; margin: 0 auto; padding: 40px 20px 80px; }
+
+/* Header */
+header {
+  border-bottom: 1px solid var(--border);
+  padding: 0;
+  margin-bottom: 0;
+}
+header .container { padding: 24px 20px; }
+header h1 { font-size: 1.5rem; font-weight: 700; }
+header h1 a { color: var(--strong); }
+header h1 a:hover { text-decoration: none; }
+header p { color: var(--text-muted); font-size: 0.95rem; margin-top: 0.25rem; }
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+.nav-links {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+.nav-links::-webkit-scrollbar { display: none; }
+.nav-links a {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  font-weight: bold;
+  padding: 8px 16px;
+  transition: color 0.2s ease;
+}
+.nav-links a:hover { color: var(--strong); text-decoration: none; }
+.theme-toggle {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  cursor: pointer;
+  font-size: 1.1rem;
+  padding: 0.35rem 0.6rem;
+  line-height: 1;
+  transition: background 0.3s, border-color 0.3s;
+}
+.theme-toggle:hover { border-color: var(--accent); }
+
+/* Section titles */
+.section-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: var(--strong);
+  letter-spacing: 0.05em;
+}
+.section-subtitle {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin: 40px 0 20px;
+  color: var(--strong);
+}
+.section-desc {
+  color: var(--text-muted);
+  margin-bottom: 32px;
+  font-size: 0.95rem;
+}
+
+/* Grid layout */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+.col-half { width: calc(50% - 12px); }
+.col-full { width: 100%; }
+
+/* Cards */
+.card {
+  background: var(--surface);
+  border-radius: var(--border-radius);
+  padding: 28px;
+  box-sizing: border-box;
+  border: 1px solid var(--border);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.6);
+  border-color: rgba(0, 216, 255, 0.3);
+}
+[data-theme="light"] .card:hover {
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+  border-color: rgba(0, 153, 179, 0.3);
+}
+.card h2 {
+  font-size: 1.25rem;
+  color: var(--strong);
+  margin-top: 0;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.card ul { list-style: none; padding-left: 0; margin: 0; }
+.card li {
+  position: relative;
+  padding-left: 1.8em;
+  margin-bottom: 14px;
+  font-size: 0.95rem;
+  color: var(--text);
+}
+.card li:last-child { margin-bottom: 0; }
+.list-check li::before { content: '\2713'; position: absolute; left: 0; color: var(--accent); font-weight: bold; font-size: 1.1em; }
+.list-arrow li::before { content: '\2794'; position: absolute; left: 0; color: var(--text-muted); font-size: 0.9em; top: 0.1em; }
+.list-dot li::before { content: '\25A0'; position: absolute; left: 0; color: var(--text-muted); font-size: 0.6em; top: 0.5em; }
+
+/* Hero card */
+.hero-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
+  padding: 28px;
+  margin-bottom: 16px;
+}
+.hero-title {
+  font-size: 1.5rem;
+  color: var(--strong);
+  margin-top: 0;
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+.hero-description {
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+.hero-description:last-of-type { margin-bottom: 24px; }
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.hero-pill {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid rgba(0, 216, 255, 0.3);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+[data-theme="light"] .hero-pill {
+  border-color: rgba(0, 153, 179, 0.3);
+}
+
+/* RSS link */
+.rss-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+  margin-bottom: 16px;
+}
+.rss-link:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+
+/* Episode list & cards */
+.episodes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.episode-card {
+  display: block;
+  background: var(--surface);
+  border-radius: var(--border-radius);
+  padding: 20px 24px;
+  border: 1px solid var(--border);
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.episode-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+  border-color: rgba(0, 216, 255, 0.3);
+  text-decoration: none;
+}
+[data-theme="light"] .episode-card:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+  border-color: rgba(0, 153, 179, 0.3);
+}
+.episode-card:hover .episode-title {
+  color: var(--accent);
+}
+.episode-date {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+.episode-title {
+  font-size: 1.15rem;
+  color: var(--accent-light);
+  margin: 0 0 12px 0;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+.episode-meta {
+  display: flex;
+  gap: 16px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* technewsradio lab */
+.lab-banner {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--border-radius);
+  padding: 18px 24px;
+  margin-bottom: 16px;
+  text-decoration: none;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+.lab-banner:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  text-decoration: none;
+}
+.lab-banner-label {
+  font-size: 0.8rem;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+.lab-banner-title {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: var(--strong);
+}
+.lab-banner-more {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+.lab-card-description {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* Content card (markdown pages) */
+.content-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
+  padding: 28px;
+  margin-bottom: 24px;
+}
+.content-card h1 { font-size: 1.8rem; font-weight: bold; color: var(--strong); margin-bottom: 8px; letter-spacing: 0.05em; }
+.content-card h2 { font-size: 1.25rem; color: var(--strong); margin-top: 28px; margin-bottom: 16px; }
+.content-card h3 { font-size: 1.05rem; color: var(--accent-light); margin-top: 20px; margin-bottom: 8px; }
+.content-card p { margin-bottom: 12px; color: var(--text); }
+.content-card ul, .content-card ol { margin-left: 1.5rem; margin-bottom: 12px; }
+.content-card li { margin-bottom: 6px; }
+
+/* Notice card */
+.notice-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
+  padding: 28px;
+  margin-bottom: 24px;
+  margin-top: 32px;
+}
+.notice-card h2 {
+  font-size: 1.25rem;
+  color: var(--accent-light);
+  margin-top: 0;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(108, 138, 255, 0.2);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.notice-card h3 {
+  font-size: 1rem;
+  color: var(--accent-light);
+  margin-bottom: 12px;
+}
+.notice-card ul { list-style: none; padding-left: 0; margin: 0; }
+.notice-card li {
+  position: relative;
+  padding-left: 1.8em;
+  margin-bottom: 14px;
+  font-size: 0.95rem;
+}
+.notice-card li::before {
+  content: '\25A0';
+  position: absolute;
+  left: 0;
+  color: var(--text-muted);
+  font-size: 0.6em;
+  top: 0.5em;
+}
+.notice-card li:last-child { margin-bottom: 0; }
+
+/* Pagination */
+.page-heading {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: var(--strong);
+}
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin: 24px 0;
+}
+.pagination a,
+.pagination span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.4rem;
+  padding: 0.55rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.88rem;
+}
+.pagination a:hover {
+  border-color: var(--accent);
+  text-decoration: none;
+}
+.pagination .current {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+.pagination .summary {
+  min-width: auto;
+  color: var(--text-muted);
+  background: transparent;
+  border: none;
+}
+
+/* Episode page */
+.episode-page .cover {
+  width: 100%;
+  height: auto;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: var(--border-radius);
+  margin-bottom: 2rem;
+  display: block;
+}
+.episode-page audio {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+/* プレイヤー直下の「〜で聴く」導線 */
+.listen-on {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: -0.25rem 0 1.5rem;
+}
+.listen-on-label {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-right: 0.25rem;
+}
+.listen-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--strong);
+  font-size: 0.85rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+.listen-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+}
+.episode-page .content {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+.episode-page .content h1 { font-size: 1.4rem; margin-bottom: 1rem; border-bottom: 1px solid var(--border); padding-bottom: 0.75rem; color: var(--strong); }
+.episode-page .content h2 { font-size: 1.2rem; margin-top: 1.5rem; margin-bottom: 0.75rem; color: var(--accent-light); }
+.episode-page .content h3 { font-size: 1.05rem; margin-top: 1.25rem; margin-bottom: 0.5rem; }
+.episode-page .content p { margin-bottom: 0.75rem; }
+.episode-page .content ul, .episode-page .content ol { margin-left: 1.5rem; margin-bottom: 0.75rem; }
+.episode-page .content li { margin-bottom: 0.3rem; }
+.episode-page .content strong { color: var(--strong); }
+.episode-page .content em { color: var(--text-muted); }
+.episode-page .content hr { border: none; border-top: 1px solid var(--border); margin: 1.5rem 0; }
+.episode-page .content a { word-break: break-all; }
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 0;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 8px;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+.tabs::-webkit-scrollbar { display: none; }
+.tab-btn {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 8px 8px 0 0;
+  transition: color 0.2s ease;
+  position: relative;
+}
+.tab-btn:hover { color: var(--strong); }
+.tab-btn.active { color: var(--accent); }
+.tab-btn.active::after {
+  content: '';
+  position: absolute;
+  bottom: -9px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Disclosure list */
+.disclosure-list {
+  list-style: none;
+  margin-left: 0;
+}
+.disclosure-list li {
+  position: relative;
+  padding-left: 1rem;
+}
+.disclosure-list li::before {
+  content: '\2022';
+  position: absolute;
+  left: 0;
+  color: var(--accent-light);
+}
+
+/* Buttons */
+.button-link,
+.consent-action {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  padding: 0.7rem 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.button-link:hover,
+.consent-action:hover {
+  border-color: var(--accent);
+}
+.button-link.primary,
+.consent-action.primary {
+  background: var(--accent-light);
+  border-color: var(--accent-light);
+  color: #fff;
+}
+.button-link.primary:hover,
+.consent-action.primary:hover {
+  opacity: 0.85;
+}
+
+/* Contact form */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.form-grid {
+  display: flex;
+  gap: 20px;
+}
+.form-grid > div { flex: 1; }
+.contact-form label {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--text);
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+  width: 100%;
+  box-sizing: border-box;
+  background: var(--bg);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: var(--strong);
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+[data-theme="light"] .contact-form input,
+[data-theme="light"] .contact-form textarea,
+[data-theme="light"] .contact-form select {
+  border-color: var(--border);
+}
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(0, 216, 255, 0.2);
+}
+.contact-form textarea {
+  min-height: 180px;
+  resize: vertical;
+}
+.checkbox-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+.checkbox-row input { width: auto; }
+.contact-form button {
+  background: var(--accent-light);
+  color: #fff;
+  font-weight: bold;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  padding: 14px;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+  width: 100%;
+}
+.contact-form button:hover { opacity: 0.85; }
+.contact-form button:active { transform: scale(0.98); }
+.fine-print {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+/* Footer */
+.footer-social {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  transition: all 0.2s ease;
+}
+.footer-social a:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  text-decoration: none;
+}
+.footer-spotify {
+  width: auto !important;
+  border-radius: 6px !important;
+  padding: 0 8px;
+}
+.footer-directory {
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+.spotify-badge {
+  height: 20px;
+  width: auto;
+  display: block;
+}
+.spotify-badge-light { display: none; }
+.spotify-badge-dark { display: block; }
+[data-theme="light"] .spotify-badge-light { display: block; }
+[data-theme="light"] .spotify-badge-dark { display: none; }
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+}
+.footer-links a,
+.footer-links button {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+.footer-links button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+footer {
+  border-top: 1px solid var(--border);
+  padding: 1.5rem 0 2rem;
+  margin-top: 2rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+footer .container { padding: 0 20px; }
+
+/* Consent banner */
+.consent-banner {
+  position: fixed;
+  left: 1rem;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 1000;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 1rem 1rem 0.9rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+}
+.consent-banner[hidden] { display: none; }
+.consent-banner h3 {
+  font-size: 1rem;
+  margin-bottom: 0.45rem;
+}
+.consent-banner p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 0.8rem;
+}
+.consent-actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+/* Feedback Form */
+.feedback-section {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  border-radius: 12px;
+  background: var(--card-bg, var(--surface));
+}
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.feedback-form fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+.star-rating {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  gap: 0.25rem;
+}
+.star-rating input { display: none; }
+.star-rating label {
+  cursor: pointer;
+  font-size: 1.5rem;
+  color: var(--text-muted);
+}
+.star-rating label::before { content: "★"; }
+.star-rating input:checked ~ label,
+.star-rating label:hover,
+.star-rating label:hover ~ label {
+  color: #f5a623;
+}
+.feedback-form label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: var(--text);
+}
+.feedback-form textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: inherit;
+  resize: vertical;
+}
+.feedback-form button {
+  margin-top: 0.5rem;
+  padding: 0.5rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+}
+.feedback-form button:hover {
+  opacity: 0.9;
+}
+
+/* SNS Share Buttons */
+.share-buttons {
+  display: flex;
+  gap: 1rem;
+  margin: 1.5rem 0;
+  flex-wrap: wrap;
+}
+.share-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  font-weight: 600;
+}
+.share-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+.share-x { color: var(--accent); }
+.share-x:hover { background: var(--accent-soft); }
+.share-fb { color: #1877f2; }
+.share-fb:hover { background: rgba(24, 119, 242, 0.1); border-color: #1877f2; }
+
+/* Responsive */
+@media (max-width: 650px) {
+  .col-half { width: 100%; }
+  .form-grid { flex-direction: column; }
+}
+@media (max-width: 600px) {
+  .container { padding: 20px 16px 60px; }
+  header .container { padding: 16px; }
+  .hero-card,
+  .content-card,
+  .notice-card,
+  .card { padding: 20px; }
+  .episode-page .content { padding: 1.25rem; }
+  .header-row { align-items: flex-start; }
+  /* 5 項目を 1 行に収める。さらに狭い端末では横スクロールでなく折り返す */
+  .nav-links { flex-wrap: wrap; gap: 0 4px; margin-top: 8px; }
+  .nav-links a { padding: 8px 6px; font-size: 0.9rem; }
+  .consent-banner { left: 0.75rem; right: 0.75rem; }
+}
+</style>
+<script>
+(function(){
+  var t = localStorage.getItem('theme');
+  if (t === 'light') document.documentElement.setAttribute('data-theme', 'light');
+})();
+function toggleTheme(){
+  var el = document.documentElement;
+  if (el.getAttribute('data-theme') === 'light') {
+    el.removeAttribute('data-theme');
+    localStorage.setItem('theme', 'dark');
+  } else {
+    el.setAttribute('data-theme', 'light');
+    localStorage.setItem('theme', 'light');
+  }
+  updateIcon();
+}
+function updateIcon(){
+  var btn = document.getElementById('theme-btn');
+  if (!btn) return;
+  btn.textContent = document.documentElement.getAttribute('data-theme') === 'light' ? '\u263E' : '\u2600';
+}
+document.addEventListener('DOMContentLoaded', updateIcon);
+</script>
+
+<script>
+const PLAUSIBLE_DOMAIN = "";
+const PLAUSIBLE_SCRIPT_SRC = "https://plausible.io/js/script.js";
+const ANALYTICS_CONSENT_KEY = 'site.analyticsConsent';
+
+function loadPlausible() {
+  if (!PLAUSIBLE_DOMAIN) return;
+  if (document.querySelector('script[data-plausible-loader="true"]')) return;
+  var script = document.createElement('script');
+  script.defer = true;
+  script.src = PLAUSIBLE_SCRIPT_SRC;
+  script.setAttribute('data-domain', PLAUSIBLE_DOMAIN);
+  script.setAttribute('data-plausible-loader', 'true');
+  document.head.appendChild(script);
+}
+
+function hideConsentBanner() {
+  var banner = document.getElementById('consent-banner');
+  if (banner) banner.hidden = true;
+}
+
+function showConsentBanner() {
+  var banner = document.getElementById('consent-banner');
+  if (banner) banner.hidden = false;
+}
+
+function updateConsentUi() {
+  if (!PLAUSIBLE_DOMAIN) {
+    hideConsentBanner();
+    return;
+  }
+  var consent = localStorage.getItem(ANALYTICS_CONSENT_KEY);
+  if (consent === 'accepted') {
+    loadPlausible();
+    hideConsentBanner();
+  } else if (consent === 'rejected') {
+    hideConsentBanner();
+  } else {
+    showConsentBanner();
+  }
+}
+
+function acceptAnalyticsConsent() {
+  localStorage.setItem(ANALYTICS_CONSENT_KEY, 'accepted');
+  updateConsentUi();
+}
+
+function rejectAnalyticsConsent() {
+  localStorage.setItem(ANALYTICS_CONSENT_KEY, 'rejected');
+  updateConsentUi();
+}
+
+function openCookieSettings() {
+  if (!PLAUSIBLE_DOMAIN) return;
+  showConsentBanner();
+}
+
+document.addEventListener('DOMContentLoaded', updateConsentUi);
+</script>
+
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ecf4b0fc59fe4b20b044cf256689fd99"}'></script>
+
+<meta name="description" content="AIの先行利用が数億円規模の取引対象になり始めた">
+<meta property="og:title" content="Tech News Radio — GitHub - apple/container: 軽量仮想マシンを使ってMac上でLinuxコンテナを作成・実行する…">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-22/eyecatch.png">
+<meta property="og:url" content="https://technewsradio.tokyo/episodes/2026-12-22/">
+<meta property="og:description" content="AIの先行利用が数億円規模の取引対象になり始めた">
+<meta property="og:site_name" content="Tech News Radio">
+<meta property="article:published_time" content="2026-12-22">
+<link rel="canonical" href="https://technewsradio.tokyo/episodes/2026-12-22/">
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Tech News Radio — GitHub - apple/container: 軽量仮想マシンを使ってMac上でLinuxコンテナを作成・実行する…",
+    "description": "2026-12-22 配信 — 最新テックニュースを、音声と記事でまとめて配信する日本語メディアです。",
+    "datePublished": "2026-12-22",
+    "image": "https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-22/eyecatch.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://technewsradio.tokyo/episodes/2026-12-22/"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tech News Radio",
+      "url": "https://technewsradio.tokyo"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tech News Radio",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://technewsradio.tokyo/artwork.jpg"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "PodcastEpisode",
+    "name": "Tech News Radio — GitHub - apple/container: 軽量仮想マシンを使ってMac上でLinuxコンテナを作成・実行する…",
+    "description": "2026-12-22 配信 — 最新テックニュースを、音声と記事でまとめて配信する日本語メディアです。",
+    "datePublished": "2026-12-22",
+    "url": "https://technewsradio.tokyo/episodes/2026-12-22/",
+    "duration": "PT12M27S",
+    "associatedMedia": {
+      "@type": "MediaObject",
+      "contentUrl": "https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-22/episode_audio.mp3"
+    },
+    "partOfSeries": {
+      "@type": "PodcastSeries",
+      "name": "Tech News Radio",
+      "url": "https://technewsradio.tokyo"
+    }
+  }
+]
+</script>
+<noscript><style>.tab-content{display:block !important}</style></noscript>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="header-row">
+      <div>
+        <h1><a href="../../index.html">Tech News Radio</a></h1>
+        <p>毎朝、ビジネスパーソンや開発者向けの最新のテックニュースをまとめてお届けします。</p>
+      </div>
+      <button id="theme-btn" class="theme-toggle" onclick="toggleTheme()" title="表示テーマ切り替え"></button>
+    </div>
+    <nav class="nav-links">
+      <a href="../../index.html">Episodes</a>
+      <a href="../../lab/index.html">Lab</a>
+      <a href="../../about.html">About</a>
+      <a href="../../contact.html">Contact</a>
+      <a href="../../podcast_feed.xml">RSS Feed</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container episode-page">
+  <img class="cover" src="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-22/eyecatch.png" alt="Cover Art">
+  <audio controls preload="metadata"><source src="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-22/episode_audio.mp3" type="audio/mpeg"></audio>
+  <div class="listen-on">
+    <span class="listen-on-label">🎧 毎朝の配信をフォロー:</span>
+    <a class="listen-btn" href="https://open.spotify.com/show/02PxTRoOTfhNUHlTBrfUwJ" target="_blank" rel="noopener">Spotify で聴く</a>
+    <a class="listen-btn" href="https://music.amazon.co.jp/podcasts/12144a79-fe9b-4466-a7ee-1798f3c20eba" target="_blank" rel="noopener">Amazon Music で聴く</a>
+  </div>
+
+  <section id="episode-notice" class="notice-card"><h3>このエピソードについて</h3>
+<ul>
+<li>本ページは公開情報をもとにした要約を含みます。</li>
+<li>テキストと音声にはAI生成を含み、正確性や最新性は保証しません。</li>
+<li>紹介している記事やサービス名等の権利は各権利者に帰属します。</li>
+<li>内容に問題がある場合は <a href="../../contact.html">お問い合わせページ</a> からご連絡ください。</li>
+</ul></section>
+
+  <div class="tabs">
+    <button class="tab-btn active" onclick="switchTab('blog')">Blog</button>
+    <button class="tab-btn" onclick="switchTab('notes')">Show Notes</button>
+  </div>
+
+  <div id="tab-blog" class="content tab-content active"><h1>🎧 Tech News Radio — 2026-12-22</h1>
+<p><em>📖 約16分で読めます ｜ 🏷️ DevOps, OSS, Cloud, AI, LLM</em></p>
+<hr />
+<h2>📌 今日のハイライト</h2>
+<ul>
+<li>⚙️ <strong>GitHub - apple/container: 軽量仮想マシンを使ってMac上でLinuxコンテナを作成・実行するツール。Swiftで書かれ、Appleシリコン向けに最適化されている。</strong> — AppleがMac向けのコンテナツールを公開</li>
+<li>🤖 <strong>OpenAIとAnthropic、未公開AIモデルの独占利用権に数億ドル規模の契約を提示か</strong> — 最新AIの先行利用に数億円規模の契約案</li>
+<li>🤖 <strong>次世代のゲーム開発</strong> — OpenAIがAIで2週間に2本のゲームを制作</li>
+<li>🤖 <strong>GPT-Ada、物理学者の数十年来の未解決問題の進展を後押し</strong> — GPT-Adaが物理学者の長年の難問を前進</li>
+<li>🤖 <strong>GSAとの提携を拡大し、Claudeをあらゆる階層の政府機関へ</strong> — AnthropicがGSAとの提携を拡大し政府全体へ</li>
+<li>🤖 <strong>SnapLogicとAmazon Bedrock AgentCoreによるレガシーETLの移行</strong> — SnapLogicがAI移行ツールSLIMを公開</li>
+</ul>
+<hr />
+<h2>⚙️ GitHub - apple/container: 軽量仮想マシンを使ってMac上でLinuxコンテナを作成・実行するツール。Swiftで書かれ、Appleシリコン向けに最適化されている。</h2>
+<p><code>DevOps</code> <code>OSS</code> <code>Cloud</code></p>
+<details><summary>📄 原題: GitHub - apple/container: A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.</summary></details>
+<blockquote>
+<p><strong>一言で</strong>: AppleがMac向けのコンテナツールを公開</p>
+</blockquote>
+<ul>
+<li>Mac上でLinuxコンテナを作成・実行するツール</li>
+<li>軽量な仮想マシンを使ってコンテナを動かす仕組み</li>
+<li>Swiftで書かれ、Apple silicon向けに最適化</li>
+<li>GitHubのappleアカウントでOSSとして公開</li>
+</ul>
+<p>💡 <strong>なぜ重要か</strong><br />
+Macでコンテナを動かすには、これまで大きな仮想マシンの上にLinux環境を用意する方法が一般的でした。今回のツールは、軽量な仮想マシンでLinuxコンテナを動かす形を取り、Apple siliconに最適化されている点が特徴です。Apple自身がSwiftで作っていることから、Macにおけるコンテナ実行の標準的な選択肢を目指す動きと見られています。Appleは以前にもContainerizationというSwift製フレームワークを公開しており、Linuxコンテナを扱うAPIを提供していました。その延長線上で、利用者が直接使えるツールが加わった形です。このフレームワークはVirtualization.frameworkを使ってLinux環境を仮想化しています。 Mac上の開発環境で、コンテナ実行の選択肢が増えます。メーカー自身が提供する軽量な仕組みが広まれば、既存のコンテナツールとの使い分けや競争が進みそうです。Apple silicon向けに最適化された実行基盤が整うことで、Macを開発機とするチームの作業効率にも影響が出る可能性があります。Swift製のOSSとして公開されているため、周辺ツールやコミュニティの動きにも注目が集まりそうです。</p>
+<p>🎯 <strong>今日のアクション</strong><br />
+まずGitHubのリポジトリを確認し、READMEにある対応環境や使い方を把握してください。Apple siliconのMacをお持ちなら、手元の小さなプロジェクトで試し、起動の速さや使い勝手を今のコンテナ環境と比べるのがおすすめです。チームで導入を考える場合は、既存の開発フローやCI環境との相性を、小規模な検証で確かめてから判断してください。</p>
+<p>🔗 <a href="https://github.com/apple/container">原文を読む</a></p>
+<hr />
+<h2>🤖 OpenAIとAnthropic、未公開AIモデルの独占利用権に数億ドル規模の契約を提示か</h2>
+<p><code>AI</code> <code>LLM</code> <code>Business</code></p>
+<details><summary>📄 原題: OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models</summary></details>
+<blockquote>
+<p><strong>一言で</strong>: 最新AIの先行利用に数億円規模の契約案</p>
+</blockquote>
+<ul>
+<li>OpenAIとAnthropicが未公開モデルの独占利用を打診</li>
+<li>一部は9桁（数億円〜）規模の契約になる可能性</li>
+<li>相手は限られたパートナーだけと見られる</li>
+<li>最強モデルへのアクセスが二層構造になる懸念</li>
+<li>報じたのはAxiosで、交渉は協議の段階</li>
+</ul>
+<p>💡 <strong>なぜ重要か</strong><br />
+これまでOpenAIやAnthropicの最新モデルは、ChatGPTやClaude API（自社のソフトウェアに組み込める窓口）を通じて、基本的に誰でも同じ時期に使えました。今回の報道が事実なら、未公開の最先端モデルを一部の企業だけが先に、しかも独占的に使える形に変わります。しかも契約額は9桁、つまり1億ドル規模にもなり得るそうです。AIの性能差がそのまま事業の競争力につながる今、先行利用の権利は大きな価値を持ちます。資金力のある企業が最強のモデルを押さえ、それ以外の企業や個人は少し古いモデルを使う。そうした二層構造が生まれるかどうかが、今回の注目点です。 先行利用の権利に高い値段がつくと、AI開発の力関係は資金力で決まりやすくなります。大企業は新機能をいち早く製品に取り込めますが、スタートアップや個人開発者は後追いになりかねません。一方、モデル提供側にとっては、開発費を回収する新しい収益源になります。長期的には、AIの「公開時期の差」が競争条件の一つとして定着し、業界の公平性や透明性をめぐる議論も強まるでしょう。</p>
+<p>🎯 <strong>今日のアクション</strong><br />
+まず、自社の製品や業務が特定のAIモデルに強く依存していないか点検しましょう。複数のモデルに切り替えられる設計にしておけば、提供条件が変わっても影響を抑えられます。リーダーは、最新モデルへのアクセスが遅れた場合の事業リスクを見積もり、先行利用契約を結ぶ価値があるか判断する材料を整えておくと安心です。エンジニアは、モデルの世代が変わっても動く評価用のテストを用意しておくと、乗り換えが楽になります。今回の話はまだ協議段階と見られるため、続報を追うことも大切です。</p>
+<p>🔗 <a href="https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/">原文を読む</a></p>
+<hr />
+<h2>🤖 次世代のゲーム開発</h2>
+<p><code>AI</code> <code>LLM</code> <code>Business</code></p>
+<details><summary>📄 原題: The next generation of game development</summary></details>
+<blockquote>
+<p><strong>一言で</strong>: OpenAIがAIで2週間に2本のゲームを制作</p>
+</blockquote>
+<ul>
+<li>OpenAIがGPT-Adaを使い、2週間で2本のゲームを開発</li>
+<li>CRITTERZを映像制作者と一緒にゲーム化</li>
+<li>Bite Size Townはゼロから新たに制作</li>
+<li>ゲーム開発の速さと工程の変化を示す事例</li>
+</ul>
+<p>💡 <strong>なぜ重要か</strong><br />
+ゲーム開発は企画、美術、プログラムと工程が多く、1本作るのに数か月から数年かかるのが普通です。今回の記事は、OpenAIがGPT-Adaを使って2本のゲームを2週間でまとめたという点が新しいところです。AIを開発の主役に近い位置で使い、実際に動くゲームとして形にできるかを確かめた事例と見られています。素材となったCRITTERZは、以前にDALL·Eの画像と従来のアニメーション技法を組み合わせた短編アニメとして作られた作品です。既存の映像作品をゲームに作り変える試みと、まったく新しいゲームをゼロから作る試みの両方を行った点にも意味があります。 試作の速さが大きく上がれば、小さなチームでも多くのアイデアを短期間で試せるようになります。ゲーム業界では、企画の検証にかかるコストが下がり、開発の進め方そのものが変わる可能性があります。一方で、映像制作者など専門家との協力が前提になっている点は見逃せません。AIが人の仕事を置き換えるのではなく、役割分担を組み替える方向に進むと見られています。</p>
+<p>🎯 <strong>今日のアクション</strong><br />
+エンジニアは、まず小さなゲームや試作品をAIと一緒に作り、どの工程が速くなり、どこに人の判断が要るのかを自分で確かめるとよいでしょう。リーダーは、短期間の試作を繰り返す体制と、美術やシナリオなど専門職との連携方法を早めに検討してください。既存のIP（キャラクターや作品の権利）を別の形に展開する場面でも、AIの活用余地を見ておく価値があります。</p>
+<p>🔗 <a href="https://openai.com/index/next-generation-game-development">原文を読む</a></p>
+<p>🔗 <a href="https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/">原文を読む</a></p>
+<p>🔗 <a href="https://arxiv.org/abs/2612.29840">原文を読む</a></p>
+<hr />
+<h2>🤖 GPT-Ada、物理学者の数十年来の未解決問題の進展を後押し</h2>
+<p><code>AI</code> <code>LLM</code> <code>Science</code></p>
+<details><summary>📄 原題: GPT-Ada helps physicists make progress on decades-old problems</summary></details>
+<blockquote>
+<p><strong>一言で</strong>: GPT-Adaが物理学者の長年の難問を前進</p>
+</blockquote>
+<ul>
+<li>物理学者が2本のプレプリント（査読前論文）を公開</li>
+<li>GPT-Adaが加速膨張する宇宙のモデル化を支援</li>
+<li>標準模型のリアルタイム・シミュレーションにも前進</li>
+<li>何十年も未解決だった問題に新しい手がかり</li>
+<li>AIが研究の共同作業者になりつつあるようです</li>
+</ul>
+<p>💡 <strong>なぜ重要か</strong><br />
+宇宙の加速膨張の理論モデルや、素粒子の標準模型（物質を作る粒子と力を説明する理論）をリアルタイムで再現する計算は、物理学で長く続く難問です。複雑な数式や膨大な計算が必要で、人の手だけでは進めにくい分野でした。そこにAIが加わったことで、研究の進め方が変わる可能性があります。ただし今回の成果は査読前のプレプリントで、今後の検証が必要と見られています。 AIが数式の導出やモデル構築を手伝う流れは、物理学だけでなく材料科学や創薬など、他の科学分野にも広がりそうです。研究のスピードが上がる一方、AIが出した結果をどう検証し、どう論文に責任を持つかというルール作りも求められます。AI企業と研究機関の協力が増えれば、科学向けAIツールの市場も育つと考えられます。</p>
+<p>🎯 <strong>今日のアクション</strong><br />
+エンジニアは、科学計算や数式処理でLLMを使う場面を試し、得意なことと間違えやすいことを把握しておくとよいです。リーダーは、AIの出力を人が検証する手順を先に決めておくことが大切です。研究開発に関わる組織なら、プレプリントの内容を追い、自社の領域にAIの活用余地がないか確認しましょう。</p>
+<p>🔗 <a href="https://openai.com/index/gpt-ada-physics">原文を読む</a></p>
+<hr />
+<h2>🤖 GSAとの提携を拡大し、Claudeをあらゆる階層の政府機関へ</h2>
+<p><code>AI</code> <code>LLM</code> <code>Security</code></p>
+<details><summary>📄 原題: Expanding our partnership with GSA to bring Claude to all levels of government</summary></details>
+<blockquote>
+<p><strong>一言で</strong>: AnthropicがGSAとの提携を拡大し政府全体へ</p>
+</blockquote>
+<ul>
+<li>AnthropicがGSAとの提携拡大を発表（2026年10月27日）</li>
+<li>ClaudeをあらゆるレベルのAIの政府機関に届ける構想</li>
+<li>対象はClaude for Enterpriseなど複数の製品</li>
+<li>サイバーセキュリティやClaude Codeも関連テーマ</li>
+</ul>
+<p>💡 <strong>なぜ重要か</strong><br />
+今回の発表で新しいのは、Claudeの提供先が「あらゆるレベルの政府」へ広がる点です。これまでは連邦機関が中心でした。以前にClaudeはGSA（米国一般調達局）の調達契約を通じて連邦機関が購入できるようになりました。その後、GSAのOneGov契約でClaude for EnterpriseとClaude for Governmentの利用枠が設けられました。今回は、その流れをさらに広げる動きと見られています。AIの導入が行政の現場に根づくかを占う材料になります。 政府向けの調達の窓口が整うと、行政でのAI導入が進みやすくなります。民間のIT企業にも、セキュリティ要件や調達手続きを意識した製品づくりが求められそうです。政府の採用実績は、他国や民間の大企業が導入を判断するときの参考にもなります。一方で、AIの利用ルールやデータの扱いについて、議論が深まる可能性があります。</p>
+<p>🎯 <strong>今日のアクション</strong><br />
+行政や公共分野に関わるエンジニアは、政府向けのAI調達の枠組みを確認しておきましょう。リーダーは、自社のAI活用で必要になるセキュリティと監査の要件を整理しておくと安心です。Claude CodeなどAIの開発支援ツールは、小さな業務から試して効果を測るのがよいでしょう。</p>
+<p>🔗 <a href="https://www.anthropic.com/news/expanding-partnership-gsa">原文を読む</a></p>
+<hr />
+<h2>🤖 SnapLogicとAmazon Bedrock AgentCoreによるレガシーETLの移行</h2>
+<p><code>AI</code> <code>Cloud</code> <code>Data</code></p>
+<details><summary>📄 原題: Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore</summary></details>
+<blockquote>
+<p><strong>一言で</strong>: SnapLogicがAI移行ツールSLIMを公開</p>
+</blockquote>
+<ul>
+<li>SnapLogicがAI搭載のETL・レガシー移行ツール「SLIM」を構築</li>
+<li>基盤はAmazon Bedrock AgentCoreのマネージドなエージェント実行環境</li>
+<li>移行の5段階のライフサイクル全体を自動化</li>
+<li>移行コストを最大80%削減できるそうです</li>
+<li>独自のエージェント基盤を作らず、構想から本番まで到達</li>
+</ul>
+<p>💡 <strong>なぜ重要か</strong><br />
+古いETL（データを取り出し、変換し、保存先に読み込む処理）の移行は、多くの企業にとって重い課題です。手作業が多く、時間もコストもかかります。今回の事例が注目される理由は、AIエージェントを実運用の移行ツールとして本番に載せた点にあります。しかもSnapLogicは、エージェントの実行基盤を自前で作らず、AWSのマネージド環境であるAmazon Bedrock AgentCoreに任せました。SLIMはこれまでSnapLogic Platformのレガシー移行支援ツールとして発表されており、その延長で、移行の全工程を自動化する形に発展したと見られます。エージェント開発では基盤の構築と運用が大きな負担になりがちです。そこを外部に任せることで、構想から本番までの道のりが短くなることを示す一例です。 AIエージェントを動かす基盤をマネージドサービスで調達する流れが、さらに広がると見られます。ソフトウェアベンダーは基盤の構築より、自社の業務知識をエージェントに組み込む作業に力を割けるようになります。また、レガシー移行のようにこれまで人手に頼ってきた領域で、AIによる自動化が現実的な選択肢になっていきます。移行にかかる費用が下がれば、古いシステムを抱え込んできた企業も、刷新に踏み出しやすくなるでしょう。一方で、エージェントの実行基盤が特定のクラウド事業者に集まりやすくなる点には、中長期の注意が要ります。</p>
+<p>🎯 <strong>今日のアクション</strong><br />
+エンジニアは、自社のレガシーETLの棚卸しから始めてください。どの工程が定型作業で、どの工程が人の判断を要するかを分けておくと、AIに任せる範囲を決めやすくなります。リーダーは、エージェントを自前で作るか、マネージド環境を使うかを比べる際に、構築と運用の工数まで含めて見積もることをおすすめします。まずは小さな移行案件で試し、コスト削減の効果と品質を自社のデータで確かめるのが現実的です。</p>
+<p>🔗 <a href="https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/">原文を読む</a></p>
+<hr />
+<h2>📝 まとめ</h2>
+<p>これら3つのニュースに共通しているのは、AIや開発環境をめぐる主導権争いが「ツール・モデル・成果物」という開発のあらゆる階層で同時に激化しているという点です。Appleが自社製の軽量仮想マシンを活用したコンテナツールを公開したのは、Appleシリコン上での開発体験を自前で押さえ、ローカル環境でのAI開発やワークロード実行の基盤を強化する動きと読めます。一方、OpenAIとAnthropicが未公開モデルの独占利用権に巨額の契約を提示したという報道は、最先端モデルへのアクセス自体が競争優位の源泉となり、希少な資源として囲い込まれ始めていることを示しています。さらに、OpenAIがAIで2週間に2本のゲームを制作した事例は、そうした最先端モデルが開発サイクルを劇的に短縮し、ソフトウェア制作のあり方そのものを変えつつある現実を印象づけます。総じて、開発基盤の整備、先端モデルの確保、そしてAIによる生産性の飛躍的向上が互いに結びつき、テック業界が「誰が最良の環境とモデルを握るか」を軸に再編されつつあることがうかがえます。</p>
+<hr />
+<h2>🎯 今日の実務アクション 3 選</h2>
+<ol>
+<li><strong>GitHub - apple/container: 軽量仮想マシンを使ってMac上でLinuxコンテナを作成・実行するツール。Swiftで書かれ、Appleシリコン向けに最適化されている。</strong>: まずGitHubのリポジトリを確認し、READMEにある対応環境や使い方を把握してください。Apple siliconのMacをお持ちなら、手元の小さなプロジェクトで試し、起動の速さや使い勝手を今のコンテナ環境と比べるのがおすすめです。チームで導入を考える場合は、既存の開発フローやCI環境との相性を、小規模な検証で確かめてから判断してください。</li>
+<li><strong>OpenAIとAnthropic、未公開AIモデルの独占利用権に数億ドル規模の契約を提示か</strong>: まず、自社の製品や業務が特定のAIモデルに強く依存していないか点検しましょう。複数のモデルに切り替えられる設計にしておけば、提供条件が変わっても影響を抑えられます。リーダーは、最新モデルへのアクセスが遅れた場合の事業リスクを見積もり、先行利用契約を結ぶ価値があるか判断する材料を整えておくと安心です。エンジニアは、モデルの世代が変わっても動く評価用のテストを用意しておくと、乗り換えが楽になります。今回の話はまだ協議段階と見られるため、続報を追うことも大切です。</li>
+<li><strong>次世代のゲーム開発</strong>: エンジニアは、まず小さなゲームや試作品をAIと一緒に作り、どの工程が速くなり、どこに人の判断が要るのかを自分で確かめるとよいでしょう。リーダーは、短期間の試作を繰り返す体制と、美術やシナリオなど専門職との連携方法を早めに検討してください。既存のIP（キャラクターや作品の権利）を別の形に展開する場面でも、AIの活用余地を見ておく価値があります。</li>
+</ol>
+<hr />
+<h2>🔗 出典一覧</h2>
+<ul>
+<li><a href="https://github.com/apple/container">GitHub - apple/container: 軽量仮想マシンを使ってMac上でLinuxコンテナを作成・実行するツール。Swiftで書かれ、Appleシリコン向けに最適化されている。</a></li>
+<li><a href="https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/">OpenAIとAnthropic、未公開AIモデルの独占利用権に数億ドル規模の契約を提示か</a></li>
+<li><a href="https://openai.com/index/next-generation-game-development">次世代のゲーム開発</a></li>
+<li><a href="https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/">次世代のゲーム開発</a></li>
+<li><a href="https://arxiv.org/abs/2612.29840">次世代のゲーム開発</a></li>
+<li><a href="https://openai.com/index/gpt-ada-physics">GPT-Ada、物理学者の数十年来の未解決問題の進展を後押し</a></li>
+<li><a href="https://www.anthropic.com/news/expanding-partnership-gsa">GSAとの提携を拡大し、Claudeをあらゆる階層の政府機関へ</a></li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/">SnapLogicとAmazon Bedrock AgentCoreによるレガシーETLの移行</a></li>
+</ul></div>
+  <div id="tab-notes" class="content tab-content"><h1>Tech News Radio Show Notes - #263 (2026-12-22)</h1>
+<h2>エピソード情報</h2>
+<ul>
+<li><strong>エピソード</strong>: #263</li>
+<li><strong>日付</strong>: 2026-12-22</li>
+<li><strong>尺</strong>: 約 12 分</li>
+</ul>
+<h2>免責事項</h2>
+<p>当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。</p>
+<h2>出典リンク一覧</h2>
+<h3>本日のトップニュース</h3>
+<ul>
+<li><a href="https://github.com/apple/container">GitHub - apple/container: A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.</a></li>
+<li><a href="https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/">OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models</a></li>
+<li><a href="https://openai.com/index/next-generation-game-development">The next generation of game development</a></li>
+<li><a href="https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/">The next generation of game development</a></li>
+<li><a href="https://arxiv.org/abs/2612.29840">The next generation of game development</a></li>
+</ul>
+<h3>注目の深掘り</h3>
+<ul>
+<li><a href="https://openai.com/index/gpt-ada-physics">GPT-Ada helps physicists make progress on decades-old problems</a></li>
+</ul>
+<h3>小ネタ・その他</h3>
+<ul>
+<li><a href="https://www.anthropic.com/news/expanding-partnership-gsa">Expanding our partnership with GSA to bring Claude to all levels of government</a></li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/">Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore</a></li>
+</ul></div>
+
+  
+<div class="share-buttons">
+  <a href="https://twitter.com/intent/tweet?text=GitHub%20-%20apple/container%3A%20%E8%BB%BD%E9%87%8F%E4%BB%AE%E6%83%B3%E3%83%9E%E3%82%B7%E3%83%B3%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6Mac%E4%B8%8A%E3%81%A7Linux%E3%82%B3%E3%83%B3%E3%83%86%E3%83%8A%E3%82%92%E4%BD%9C%E6%88%90%E3%83%BB%E5%AE%9F%E8%A1%8C%E3%81%99%E3%82%8B%E2%80%A6%20%7C%20Tech%20News%20Radio%20%23%E3%83%86%E3%83%83%E3%82%AF%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%20%23TechNewsRadio&url=https%3A//technewsradio.tokyo/episodes/2026-12-22/index.html"
+     target="_blank" rel="noopener" class="share-btn share-x">Xでシェア</a>
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A//technewsradio.tokyo/episodes/2026-12-22/index.html"
+     target="_blank" rel="noopener" class="share-btn share-fb">Facebookでシェア</a>
+</div>
+
+  
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-social">
+      <a href="https://x.com/technewsradiojp" target="_blank" rel="noopener" title="X (Twitter)">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      </a>
+      <a href="https://open.spotify.com/show/02PxTRoOTfhNUHlTBrfUwJ" target="_blank" rel="noopener" title="Spotify" class="footer-spotify">
+        <img src="../../badge/spotify-podcast-badge-blk-grn-660x160.png" alt="Listen on Spotify" class="spotify-badge spotify-badge-dark">
+        <img src="../../badge/spotify-podcast-badge-wht-blk-660x160.png" alt="Listen on Spotify" class="spotify-badge spotify-badge-light">
+      </a>
+      <a href="https://music.amazon.co.jp/podcasts/12144a79-fe9b-4466-a7ee-1798f3c20eba" target="_blank" rel="noopener" title="Amazon Music" class="footer-spotify footer-directory">Amazon Music</a>
+      <a href="../../podcast_feed.xml" title="RSS Feed">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M6.503 20.752c0 1.794-1.456 3.248-3.251 3.248-1.796 0-3.252-1.454-3.252-3.248 0-1.794 1.456-3.248 3.252-3.248 1.795.001 3.251 1.454 3.251 3.248zm-6.503-12.572v4.811c6.05.062 10.96 4.966 11.022 11.009h4.817c-.062-8.71-7.118-15.758-15.839-15.82zm0-8.18v4.819c12.951.115 23.357 10.71 23.497 23.625h4.503c-.145-15.758-12.998-28.494-28-28.444z"/></svg>
+      </a>
+    </div>
+    <div class="footer-links">
+      <a href="../../about.html">About</a>
+      <a href="../../policy.html">ポリシー</a>
+      <a href="../../privacy.html">プライバシーポリシー</a>
+      <a href="../../contact.html">お問い合わせ</a>
+      <button type="button" onclick="openCookieSettings()">Cookie設定</button>
+    </div>
+    <p>本サイトのテキストと音声にはAI生成コンテンツを含みます。最終確認は各話の出典リンクから原文をご確認ください。</p>
+    <p>&copy; 2026 Studio Machikita</p>
+  </div>
+</footer>
+
+
+
+<script>
+
+function switchTab(tab) {
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+  if (tab === 'blog') {
+    document.querySelectorAll('.tab-btn')[0].classList.add('active');
+    document.getElementById('tab-blog').classList.add('active');
+  } else {
+    document.querySelectorAll('.tab-btn')[1].classList.add('active');
+    document.getElementById('tab-notes').classList.add('active');
+  }
+}
+</script>
+</body>
+</html>

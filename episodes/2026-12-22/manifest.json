@@ -1,0 +1,381 @@
+{
+  "date": "2026-12-22",
+  "episode_date_local": "2026-12-22",
+  "content_snapshot_date": "2026-12-22",
+  "show_length_sec": 747,
+  "audio_size": 11963564,
+  "generated_at": "2026-12-22T02:11:20.933318+00:00",
+  "is_mock": false,
+  "picks": [
+    {
+      "item_id": "item-e6e44c9a",
+      "title": "GitHub - apple/container: A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
+      "title_ja": "GitHub - apple/container: 軽量仮想マシンを使ってMac上でLinuxコンテナを作成・実行するツール。Swiftで書かれ、Appleシリコン向けに最適化されている。",
+      "one_liner": "AppleがMac向けのコンテナツールを公開",
+      "fingerprint": "e6e44c9a0d83309fe6ef3bb26ccd5c8d",
+      "score": 72,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Hacker News Top"
+      ]
+    },
+    {
+      "item_id": "item-a53500b0",
+      "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+      "title_ja": "OpenAIとAnthropic、未公開AIモデルの独占利用権に数億ドル規模の契約を提示か",
+      "one_liner": "最新AIの先行利用に数億円規模の契約案",
+      "fingerprint": "a53500b01492fb2d390e0956fb78981d",
+      "score": 66,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder"
+      ]
+    },
+    {
+      "item_id": "item-eec7f169",
+      "title": "The next generation of game development",
+      "title_ja": "次世代のゲーム開発",
+      "one_liner": "OpenAIがAIで2週間に2本のゲームを制作",
+      "fingerprint": "eec7f169c5232bada285da06e61f4d51",
+      "score": 66,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "OpenAI News",
+        "The Decoder",
+        "arXiv CS.AI"
+      ]
+    },
+    {
+      "item_id": "item-8d5f0e72",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "title_ja": "GPT-Ada、物理学者の数十年来の未解決問題の進展を後押し",
+      "one_liner": "GPT-Adaが物理学者の長年の難問を前進",
+      "fingerprint": "8d5f0e722b0418c2daedd4f776b94b32",
+      "score": 61,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "item_id": "item-464c3215",
+      "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+      "title_ja": "GSAとの提携を拡大し、Claudeをあらゆる階層の政府機関へ",
+      "one_liner": "AnthropicがGSAとの提携を拡大し政府全体へ",
+      "fingerprint": "464c3215d42f09f8ee4039dccc141bfd",
+      "score": 54,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Anthropic News"
+      ]
+    },
+    {
+      "item_id": "item-5b0cc552",
+      "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+      "title_ja": "SnapLogicとAmazon Bedrock AgentCoreによるレガシーETLの移行",
+      "one_liner": "SnapLogicがAI移行ツールSLIMを公開",
+      "fingerprint": "5b0cc5529911b9e3b1dc5b5ad63d92f2",
+      "score": 54,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "AWS Machine Learning"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item_id": "item-02e6ac7b",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot"
+    },
+    {
+      "item_id": "item-466c4693",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation"
+    },
+    {
+      "item_id": "item-d74554ae",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning"
+    },
+    {
+      "item_id": "item-7f01a7b4",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "China Warns Against AI ‘Silicon Curtain’ as US Prepares More Curbs"
+    },
+    {
+      "item_id": "item-a83519dc",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 19, 2026"
+    },
+    {
+      "item_id": "item-e1dc5532",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "TriAD: A Tri-Mode Autoregressive-Diffusion Language Model"
+    },
+    {
+      "item_id": "item-1d5cc673",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "These are the Copilot skills GitHub employees use every day"
+    },
+    {
+      "item_id": "item-b60fdab5",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "November 15, 2026"
+    },
+    {
+      "item_id": "item-be834e4e",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Highlights from Git 2.98"
+    },
+    {
+      "item_id": "item-9e0dbeda",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Alibaba’s Annualized Revenue From AI Products Crosses $4.5 Billion"
+    },
+    {
+      "item_id": "item-b4c67f14",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Your agent forgets everything between sessions. Where should memory live?"
+    },
+    {
+      "item_id": "item-084d4509",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall"
+    },
+    {
+      "item_id": "item-579e7167",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands"
+    },
+    {
+      "item_id": "item-2c5d568c",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Consilient persona induction from observed behaviour for user simulation by language models"
+    },
+    {
+      "item_id": "item-811b08a9",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it"
+    },
+    {
+      "item_id": "item-ce2e6aff",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Partnerships"
+    },
+    {
+      "item_id": "item-8bb75b30",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Claude"
+    },
+    {
+      "item_id": "item-2a98d282",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Email notification fixes on github.com"
+    }
+  ],
+  "score_cache": {
+    "e6e44c9a0d83309fe6ef3bb26ccd5c8d": {
+      "score": 72,
+      "title": "GitHub - apple/container: A tool for creating and running Linux containers using lightweight virtual machines on a Mac. ",
+      "date": "2026-12-22",
+      "reason": "[Claude API Evaluation] Appleが公開する、Appleシリコン向けに最適化された軽量VMベースのLinuxコンテナ実行ツールで、macOS上の開発環境やCIの選択肢を大きく改善する可能性があります。Docker Desktopに依存しないコンテナ実行基盤、Swift実装、Appleの仮想化技術との統合という点で、開発者向けアーキテクチャとして具体性と技術的な新規性がありま"
+    },
+    "8d5f0e722b0418c2daedd4f776b94b32": {
+      "score": 61,
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "date": "2026-12-22",
+      "reason": "[Claude API Evaluation] GPT-Adaを用いて加速膨張する宇宙のモデル化や標準模型のリアルタイムシミュレーションに近づく成果は、AIと科学計算の融合として技術的な新規性が高く、物理学研究のワークフローを変える可能性があります。一方で、AI・モデル・研究関連の話題は直近の既出キーワードと重なるため20点減点しました。また、現時点ではプレプリント段階であり、実運用への影響や再現"
+    },
+    "ce2e6aff420d72bbf56e8077be344bc9": {
+      "score": 26,
+      "title": "Partnerships",
+      "date": "2026-12-21",
+      "reason": "[ScoreCache 2026-12-21] [Claude API Evaluation] タイトルが「Partnerships」のみで、提携企業・技術領域・提供内容・市場への影響が不明です。技術革新やアーキテクチャ上の具体的な進展を評価できず、現時点ではニュースとしての重要度は低く判断します。 [Editorial: AI-focused source +6]"
+    },
+    "466c46933545cb9737c90e880428becd": {
+      "score": 49,
+      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "date": "2026-12-22",
+      "reason": "[Claude API Evaluation] LLM-as-a-judgeを人間の専門家評価で校正し、評価用データセットと判定器をバージョン管理する実践的な手法で、AIエージェントの品質測定や継続的な回帰テストに有用です。一方、既出キーワードであるAI、LLM、Agent、Amazon、Bedrock、Modelなどと直接重複し、技術的には新しい基盤モデルや革新的アーキテクチャの発表ではなく、評"
+    },
+    "be834e4e1d4810885fe92ab17674d1cb": {
+      "score": 44,
+      "title": "Highlights from Git 2.98",
+      "date": "2026-12-22",
+      "reason": "[Claude API Evaluation] 大規模リポジトリへのpush高速化やalternates利用時の性能改善は、Gitを日常的に利用する開発チームの開発体験とCI/CD効率に直結する実用的なアップデートです。特に巨大モノレポやオブジェクト共有構成では効果が期待できますが、既存技術の性能改善が中心で、アーキテクチャや業界の前提を変えるほどの革新性はありません。また、直近に取り上げ済みのG"
+    },
+    "2a98d2824b3fa36f076b7ec84c8948c7": {
+      "score": 18,
+      "title": "Email notification fixes on github.com",
+      "date": "2026-12-22",
+      "reason": "[Claude API Evaluation] GitHub上のメール通知に関する不具合修正であり、開発者体験の改善には寄与するものの、技術的な新規性や業界への影響範囲は限定的です。主に運用上の修正に該当し、さらに既出キーワードのGitHubに直接関係する同一系統の話題であるため、減点しました。 [Editorial: AI-focused source +6]"
+    },
+    "a83519dcb8e30a42884e0dbd090f884d": {
+      "score": 47,
+      "title": "October 19, 2026",
+      "date": "2026-12-22",
+      "reason": "[Claude API Evaluation] Dataproc上のJupyter Server設定とプラグイン拡張の競合を修正する、実務上は有用なメンテナンスリリースです。ただし、機能追加やアーキテクチャの進化ではなく、依存パッケージ更新とコンテナ起動時の設定不具合修正が中心で、影響範囲も限定的です。Agent Platformに関する記事であり、既出キーワードの「agent」と同じ領域に該当す"
+    },
+    "811b08a9b746599d98fb1c7734d5b973": {
+      "score": 35,
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "date": "2026-12-22",
+      "reason": "[Claude API Evaluation] AI研究機関が生み出すサイバーセキュリティ上のリスクと、そのリスクを事業機会として収益化する姿勢をMicrosoft CEOが批判した記事です。AIとセキュリティの組み合わせは業界的に重要ですが、具体的な製品発表、脆弱性情報、アーキテクチャ変更などを含まない論評が中心で、技術的な新規性や即時の実装インパクトは限定的です。さらに、既出キーワードであるA"
+    },
+    "a53500b01492fb2d390e0956fb78981d": {
+      "score": 66,
+      "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+      "date": "2026-12-22",
+      "reason": "[Claude API Evaluation] 未公開の最先端AIモデルへの独占アクセスを巡り、OpenAIやAnthropicが9桁規模の契約を検討しているという内容は、モデル提供の公平性、企業間競争、AIインフラの市場構造を左右し得る重要な動きです。特に高性能モデルが一部企業だけに囲い込まれれば、AI開発における二層構造やロックインが進む可能性があります。一方で、現時点では報道ベースの協議段階"
+    },
+    "084d45091d938bc4a0ea191940e6ad2f": {
+      "score": 39,
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "date": "2026-12-22",
+      "reason": "[Claude API Evaluation] 開発者がStravaの無料データエクスポートを活用して、課金対象の「Year in Sport」に似た共有カードを作る動きは、Vibe Codingやデータ再利用の実例としては興味深い一方、特定サービスの有料機能への対抗策にとどまります。新しいアーキテクチャや主要技術の進化、業界全体を変える規模の影響は限定的で、一般消費者向けサービスの話題性が中心で"
+    },
+    "579e71678b8a5ed60846cf26ac953772": {
+      "score": 38,
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "date": "2026-12-22",
+      "reason": "[Claude API Evaluation] AIチップの対中輸出規制を議会が主導する動きであり、NVIDIAなどの半導体企業、クラウド事業者、AI開発者の調達可能な計算資源や製品ロードマップに影響し得る点は重要です。一方で、技術そのものの革新ではなく、主題は法律・政策・地政学的な規制です。既出のAI関連トピックとの重複もあるため減点し、エンジニア視点では実装技術よりもGPU供給、クラウド利用条"
+    },
+    "7f01a7b45399d78939a54d4946382fe8": {
+      "score": 48,
+      "title": "China Warns Against AI ‘Silicon Curtain’ as US Prepares More Curbs",
+      "date": "2026-12-22",
+      "reason": "[Claude API Evaluation] AIチップと先端製造装置への輸出規制強化は、GPU調達、クラウドの計算資源、AIモデル開発コスト、サプライチェーン設計に広範な影響を与える重要ニュースです。一方で、技術そのものの革新ではなく、主題は地政学・規制・通商政策であるため、エンジニアリング上の直接的な新機能やアーキテクチャ進化としての評価は限定的です。既出のAI関連キーワードには該当しますが"
+    },
+    "9e0dbeda40b45abab41b0612367a595b": {
+      "score": 43,
+      "title": "Alibaba’s Annualized Revenue From AI Products Crosses $4.5 Billion",
+      "date": "2026-12-22",
+      "reason": "[Claude API Evaluation] AlibabaのAIモデル・アプリケーション事業が年換算売上30億元（約45億ドル）を突破し、年度目標を前倒し達成した点は、AIの商用化と大規模導入の進展を示す重要な材料です。一方で、技術的なブレークスルーや新しいアーキテクチャの発表ではなく、非公式情報源に基づく業績ニュースにとどまります。また、AIおよびモデル関連は直近放送済みキーワードに該当する"
+    },
+    "2c5d568c0cb4bf2b7ee7efe7b604b978": {
+      "score": 38,
+      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+      "date": "2026-12-22",
+      "reason": "[Claude API Evaluation] 言語モデルが観測行動から単純なペルソナを作るだけでなく、複数の仮説を識別できる行動を用いて一貫したユーザーシミュレーションを行う研究であり、推薦・評価・合成データ生成の精度向上に関係する点は技術的に興味深いです。一方、現時点ではarXivの研究段階で、実運用への影響や具体的な性能改善幅はスニペットから確認できず、業界の前提を変える発表とは言えません。"
+    },
+    "d74554ae3f41bd511145868a003b94e3": {
+      "score": 49,
+      "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
+      "date": "2026-12-22",
+      "reason": "[Claude API Evaluation] 小型のオープンウェイトLLMの内部活性化を利用し、ブラックボックスLLMの推論結果の正しさを検証するGlassboxは、LLMの可検証性・信頼性を高める技術としてエンジニアリング上の新規性が高い。単なる出力評価ではなく内部信号を扱うため、推論監視や評価基盤への応用も期待できる。一方で、現時点ではarXiv論文の研究段階であり、実運用への影響や汎用性は"
+    },
+    "e1dc553273cab39aa375b3403ec6ca3e": {
+      "score": 47,
+      "title": "TriAD: A Tri-Mode Autoregressive-Diffusion Language Model",
+      "date": "2026-12-22",
+      "reason": "[Claude API Evaluation] 凍結した自己回帰型言語モデルに低ランク更新（SVD）を適用し、拡散型デコーディングへ変換する研究であり、推論スループットと追加学習コストのトレードオフに関わる技術的に興味深い内容です。ARと拡散モデルを組み合わせるTri-Modeという設計も新規性があります。一方、現時点ではarXivの研究段階で、実運用や業界標準を変える具体的な成果までは確認できま"
+    },
+    "b4c67f14f2b7aa788c070451768f9a04": {
+      "score": 43,
+      "title": "Your agent forgets everything between sessions. Where should memory live?",
+      "date": "2026-12-22",
+      "reason": "[Claude API Evaluation] エージェントのセッション間メモリを、命令ファイル・プロジェクト状態・永続メモリ・ログに分離する実践的な設計論であり、開発ワークフローの信頼性や再現性向上に有用です。一方で、新しいモデルや基盤技術の発表ではなく、既存の外部状態管理パターンを整理した内容に留まります。また、既出キーワードのagent、model、aiと同じ領域・角度に該当するため、重複分"
+    },
+    "8bb75b3015682d910daf88b6d728be2c": {
+      "score": 25,
+      "title": "Claude",
+      "date": "2026-12-22",
+      "reason": "[Claude API Evaluation] 記事タイトルが「Claude」のみで、具体的な発表内容・技術的な新規性・影響範囲を判断できる情報がありません。ClaudeはAI関連サービスですが、直近の既出キーワードであるAIやモデルなどとの重複可能性もあり、明確な新展開と確認できないため、暫定的に低めに評価します。 [Editorial: AI/SaaS topic +5]"
+    },
+    "eec7f169c5232bada285da06e61f4d51": {
+      "score": 66,
+      "title": "The next generation of game development",
+      "date": "2026-12-22",
+      "reason": "[Claude API Evaluation] GPT-Adaを活用して短期間にゲームを改作・新規開発した事例であり、生成AIによるゲーム開発の高速化や、映画制作との協業を示す点は技術的に注目されます。一方で、実証事例の紹介が中心で、開発基盤やアーキテクチャの詳細、業界全体を変える新規技術の発表までは確認できません。また、既に扱われたAI・モデル関連の話題と重なるため、重複分を減点しています。 ["
+    },
+    "464c3215d42f09f8ee4039dccc141bfd": {
+      "score": 54,
+      "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+      "date": "2026-12-22",
+      "reason": "[Claude API Evaluation] 米国政府の各レベルにClaudeを展開するGSAとの提携拡大は、公共部門におけるLLM導入・調達の進展として影響範囲が大きく、企業向けAI活用の実装事例として注目度があります。一方で、記事の主眼は新しいモデル技術やアーキテクチャの発表ではなく、政府向け契約・展開体制の拡大です。既出のAI・Anthropic関連テーマに近いものの、政府全体への展開とい"
+    },
+    "5b0cc5529911b9e3b1dc5b5ad63d92f2": {
+      "score": 54,
+      "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+      "date": "2026-12-22",
+      "reason": "[Claude API Evaluation] AIエージェントを活用してETLやレガシーシステム移行の5段階を自動化し、専用のエージェント基盤を構築せずに移行コストを最大80%削減した点は、実務的なインパクトがあります。特に、概念検証から本番運用までを管理ランタイム上で実現するアーキテクチャは、企業のモダナイゼーションに有用です。一方で、既に取り上げ済みのAI、Amazon、Bedrock、Ag"
+    },
+    "1d5cc67304a1dbcee52515d0201a4127": {
+      "score": 47,
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "date": "2026-12-22",
+      "reason": "[Claude API Evaluation] GitHub社員が日常業務で使うCopilotのスキルや自動化例を共有する実践的な内容で、開発者の生産性向上には参考になります。ただし、業界の前提を変える新技術やアーキテクチャの発表ではなく、既存のAI・GitHub・Copilot関連トピックの活用事例に留まります。既出キーワードと同じ話題であるため、重複分を減点しました。 [Editorial: "
+    },
+    "02e6ac7ba9496e19fbfab33ae8e0dd7b": {
+      "score": 54,
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+      "date": "2026-12-22",
+      "reason": "[Claude API Evaluation] Anthropicの最新モデルをGitHub Copilotで一般利用できるようになるため、コード生成・レビュー・エージェント的な開発支援の品質向上につながる実務的なアップデートです。一方で、新モデル自体の発表ではなく既存の開発基盤への統合であり、記事単体では業界の前提を変えるほどの革新性は限定的です。また、直近に取り上げ済みのGitHub、Copi"
+    },
+    "b60fdab511c102610b3ef552ce056368": {
+      "score": 47,
+      "title": "November 15, 2026",
+      "date": "2026-12-22",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2の更新であり、JupyterLab 4の起動・再起動時間短縮や依存パッケージ更新、非推奨プロキシエージェントの削除など、実運用上の改善は含まれています。一方で、既存機能の保守・移行対応が中心で、アーキテクチャを大きく変える新技術や業界を揺るがす発表ではありません。また、既出キーワードである「age"
+    }
+  },
+  "outputs": {
+    "blog_path": "out/2026-12-22/blog.md",
+    "show_notes_path": "out/2026-12-22/show_notes.md",
+    "script_path": "out/2026-12-22/script_2hosts.md",
+    "audio_path": "out/2026-12-22/episode_audio.wav",
+    "video_full_path": null,
+    "note_draft_path": "out/2026-12-22/note_draft.md",
+    "eyecatch_path": null,
+    "chapters_path": "out/2026-12-22/chapters.json"
+  },
+  "cost": {
+    "llm": [
+      {
+        "model": "gpt-5.6-luna",
+        "calls": 35,
+        "input_tokens": 25098,
+        "output_tokens": 11684,
+        "cost_usd": 0.01904
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "calls": 21,
+        "input_tokens": 49393,
+        "output_tokens": 10348,
+        "cost_usd": 0.202266
+      },
+      {
+        "model": "gpt-6-luna",
+        "calls": 6,
+        "input_tokens": 91493,
+        "output_tokens": 1753,
+        "cost_usd": 0.010026
+      }
+    ],
+    "tts": {
+      "chars": 4782,
+      "audio_sec": 701.9,
+      "cost_usd": 0.135357
+    },
+    "openai_tts_details": [],
+    "total_cost_usd": 0.446689
+  }
+}

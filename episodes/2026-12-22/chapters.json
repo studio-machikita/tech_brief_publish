@@ -1,0 +1,42 @@
+[
+  {
+    "start_sec": 0.0,
+    "title": "オープニング",
+    "url": null
+  },
+  {
+    "start_sec": 22.16,
+    "title": "GitHub - apple/container: A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.",
+    "url": "https://github.com/apple/container"
+  },
+  {
+    "start_sec": 113.97,
+    "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+    "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/"
+  },
+  {
+    "start_sec": 235.17,
+    "title": "The next generation of game development",
+    "url": "https://openai.com/index/next-generation-game-development"
+  },
+  {
+    "start_sec": 354.57,
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "url": "https://openai.com/index/gpt-ada-physics"
+  },
+  {
+    "start_sec": 488.26,
+    "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+    "url": "https://www.anthropic.com/news/expanding-partnership-gsa"
+  },
+  {
+    "start_sec": 594.73,
+    "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/"
+  },
+  {
+    "start_sec": 716.31,
+    "title": "エンディング",
+    "url": null
+  }
+]
