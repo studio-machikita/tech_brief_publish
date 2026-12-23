@@ -25,6 +25,76 @@
     <itunes:type>episodic</itunes:type>
     <podcast:guid>c8740be2-51f9-4580-b870-b33d3c21aa21</podcast:guid>
     <item>
+      <title>#264 人間の数学は圧縮可能だから学習できるのか? ほか</title>
+      <description>Tech News Radio Show Notes - #264 (2026-12-23)
+
+エピソード情報
+• エピソード: #264
+• 日付: 2026-12-23
+• 尺: 約 13 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• Is Human Mathematics Learnable Because It Is Compressible? (https://arxiv.org/abs/2612.31380)
+• Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI (https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/)
+• Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI (https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/)
+• Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI (https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/)
+• How I Made My Voice Agent Respond Faster with Jev and GPT-6.3 Astra (https://dev.to/blackgirlbytes/how-i-made-my-voice-agent-respond-faster-with-jev-and-gpt-63-astra-iki)
+
+注目の深掘り
+• Biggest US Grid Watchdog Calls for Halt to Data Center Hookups (https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups)
+
+小ネタ・その他
+• What if your data analytics agent can learn in between requests? (https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/)
+• AI for Science expands to foundations and research institutions (https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions)</description>
+      <enclosure url="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-23/episode_audio.mp3" length="12908204" type="audio/mpeg" />
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">Studio Machikita-2026-12-23</guid>
+      <itunes:duration>13:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>人間の数学は圧縮可能だから学習できるのか? ほか</itunes:title>
+      <itunes:episode>264</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>Tech News Radio Show Notes - #264 (2026-12-23)
+
+エピソード情報
+• エピソード: #264
+• 日付: 2026-12-23
+• 尺: 約 13 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• Is Human Mathematics Learnable Because It Is Compressible? (https://arxiv.org/abs/2612.31380)
+• Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI (https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/)
+• Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI (https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/)
+• Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI (https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/)
+• How I Made My Voice Agent Respond Faster with Jev and GPT-6.3 Astra (https://dev.to/blackgirlbytes/how-i-made-my-voice-agent-respond-faster-with-jev-and-gpt-63-astra-iki)
+
+注目の深掘り
+• Biggest US Grid Watchdog Calls for Halt to Data Center Hookups (https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups)
+
+小ネタ・その他
+• What if your data analytics agent can learn in between requests? (https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/)
+• AI for Science expands to foundations and research institutions (https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions)</itunes:summary>
+      <link>https://technewsradio.tokyo/episodes/2026-12-23/index.html</link>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="オープニング" />
+        <psc:chapter start="00:00:22.330" title="Is Human Mathematics Learnable Because It Is Compressible?" href="https://arxiv.org/abs/2612.31380" />
+        <psc:chapter start="00:02:40.500" title="Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI" href="https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/" />
+        <psc:chapter start="00:04:20.200" title="How I Made My Voice Agent Respond Faster with Jev and GPT-6.3 Astra" href="https://dev.to/blackgirlbytes/how-i-made-my-voice-agent-respond-faster-with-jev-and-gpt-63-astra-iki" />
+        <psc:chapter start="00:06:40.790" title="Biggest US Grid Watchdog Calls for Halt to Data Center Hookups" href="https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups" />
+        <psc:chapter start="00:09:01.960" title="What if your data analytics agent can learn in between requests?" href="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/" />
+        <psc:chapter start="00:11:11.650" title="AI for Science expands to foundations and research institutions" href="https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions" />
+        <psc:chapter start="00:12:57.620" title="エンディング" />
+      </psc:chapters>
+    </item>
+    <item>
       <title>#263 GitHub - apple/container: 軽量仮想マシンを使ってMac上でLinuxコンテナを作成・実行する…</title>
       <description>Tech News Radio Show Notes - #263 (2026-12-22)
 

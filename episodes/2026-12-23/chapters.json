@@ -1,0 +1,42 @@
+[
+  {
+    "start_sec": 0.0,
+    "title": "オープニング",
+    "url": null
+  },
+  {
+    "start_sec": 22.33,
+    "title": "Is Human Mathematics Learnable Because It Is Compressible?",
+    "url": "https://arxiv.org/abs/2612.31380"
+  },
+  {
+    "start_sec": 160.5,
+    "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+    "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/"
+  },
+  {
+    "start_sec": 260.2,
+    "title": "How I Made My Voice Agent Respond Faster with Jev and GPT-6.3 Astra",
+    "url": "https://dev.to/blackgirlbytes/how-i-made-my-voice-agent-respond-faster-with-jev-and-gpt-63-astra-iki"
+  },
+  {
+    "start_sec": 400.79,
+    "title": "Biggest US Grid Watchdog Calls for Halt to Data Center Hookups",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups"
+  },
+  {
+    "start_sec": 541.96,
+    "title": "What if your data analytics agent can learn in between requests?",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
+  },
+  {
+    "start_sec": 671.65,
+    "title": "AI for Science expands to foundations and research institutions",
+    "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions"
+  },
+  {
+    "start_sec": 777.62,
+    "title": "エンディング",
+    "url": null
+  }
+]

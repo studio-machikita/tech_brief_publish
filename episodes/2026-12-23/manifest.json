@@ -1,0 +1,377 @@
+{
+  "date": "2026-12-23",
+  "episode_date_local": "2026-12-23",
+  "content_snapshot_date": "2026-12-23",
+  "show_length_sec": 806,
+  "audio_size": 12908204,
+  "generated_at": "2026-12-23T00:26:54.820228+00:00",
+  "is_mock": false,
+  "picks": [
+    {
+      "item_id": "item-83e77d07",
+      "title": "Is Human Mathematics Learnable Because It Is Compressible?",
+      "title_ja": "人間の数学は圧縮可能だから学習できるのか?",
+      "one_liner": "数学は圧縮できるから学習しやすいのか",
+      "fingerprint": "83e77d0757ae0948fbfb61c3e5b5f79b",
+      "score": 72,
+      "allowed_action": "FULLTEXT_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows FULLTEXT_SUMMARY.",
+      "source_names": [
+        "arXiv CS.LG"
+      ]
+    },
+    {
+      "item_id": "item-19b0a7d8",
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "title_ja": "Zuora、エージェント最適化のループを完結:Amazon Bedrock AgentCoreとAmazon SageMaker AIで本番トレースをエージェント型強化学習に活用",
+      "one_liner": "本番トレースだけで、Zuoraが安価なモデルへ移行",
+      "fingerprint": "19b0a7d81eed692905fcb33590d0fcc8",
+      "score": 66,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "AWS Machine Learning",
+        "AWS Machine Learning",
+        "AWS Machine Learning"
+      ]
+    },
+    {
+      "item_id": "item-ba7bdaf9",
+      "title": "How I Made My Voice Agent Respond Faster with Jev and GPT-6.3 Astra",
+      "title_ja": "JevとGPT-6.3 Astraで音声エージェントの応答速度を高速化した方法",
+      "one_liner": "音声ゲームの応答を高速モデルで約20倍に短縮",
+      "fingerprint": "ba7bdaf95441142bb32bee5899a327c2",
+      "score": 60,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Dev.to"
+      ]
+    },
+    {
+      "item_id": "item-edbc4c5c",
+      "title": "Biggest US Grid Watchdog Calls for Halt to Data Center Hookups",
+      "title_ja": "米最大手の電力網監視機関、データセンターの接続停止を要請",
+      "one_liner": "米最大の送電網監視機関が新規接続の停止を要請",
+      "fingerprint": "edbc4c5c2932676b168dbe76673e4d13",
+      "score": 55,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Bloomberg Technology"
+      ]
+    },
+    {
+      "item_id": "item-c6479e8d",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "title_ja": "もしデータ分析エージェントがリクエストの合間にも学習できたら?",
+      "one_liner": "分析エージェントが依頼の合間に学ぶ",
+      "fingerprint": "c6479e8d2ea56221cb1e332642f259bb",
+      "score": 54,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "GitHub AI and ML"
+      ]
+    },
+    {
+      "item_id": "item-df3401c0",
+      "title": "AI for Science expands to foundations and research institutions",
+      "title_ja": "AI for Science、財団や研究機関へ拡大",
+      "one_liner": "AI for Scienceが財団や研究機関へ拡大",
+      "fingerprint": "df3401c03cd4b0b2895b59c6dd4825fc",
+      "score": 51,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Anthropic News"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item_id": "item-c49d7d0e",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock"
+    },
+    {
+      "item_id": "item-b148a660",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
+    },
+    {
+      "item_id": "item-83848ede",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 26, 2026"
+    },
+    {
+      "item_id": "item-c28d5be7",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report"
+    },
+    {
+      "item_id": "item-9c5d4a39",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era"
+    },
+    {
+      "item_id": "item-be834e4e",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Highlights from Git 2.98"
+    },
+    {
+      "item_id": "item-d102d604",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports"
+    },
+    {
+      "item_id": "item-084d4509",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall"
+    },
+    {
+      "item_id": "item-e8247010",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Automating a Systematic Review of Large Language Models in Ophthalmology Using LLM Agents"
+    },
+    {
+      "item_id": "item-7f8330fc",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Opening an OpenAI Office in Canada"
+    },
+    {
+      "item_id": "item-b44a4513",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Secret scanning adds a detector for Confluent"
+    },
+    {
+      "item_id": "item-a83519dc",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 19, 2026"
+    },
+    {
+      "item_id": "item-572c5b46",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Public monitoring adds alerts for generic patterns"
+    },
+    {
+      "item_id": "item-ce2e6aff",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Partnerships"
+    },
+    {
+      "item_id": "item-039d953c",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Amazon’s Success in Selling Video Subscriptions Offsets Ad Weakness"
+    },
+    {
+      "item_id": "item-7e1cf552",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month"
+    },
+    {
+      "item_id": "item-c985316b",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "The Woman Who Mapped the Moon"
+    },
+    {
+      "item_id": "item-0cd389c4",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "I love you, William Morris"
+    }
+  ],
+  "score_cache": {
+    "c985316b535d327fd70f02bc506bc80d": {
+      "score": 10,
+      "title": "The Woman Who Mapped the Moon",
+      "date": "2026-12-23",
+      "reason": "[Claude API Evaluation] 月面を地図化した人物を扱う記事と思われますが、スニペットがなく技術的な新規性や具体的な開発内容を判断できません。AI、クラウド、プログラミング言語、ロボティクスなどのエンジニアリング上の進展も確認できず、一般向けの人物・歴史紹介に近い内容と推定されるため、重要度は低く評価します。"
+    },
+    "b148a660d0c0b7a354e552350d41c4d9": {
+      "score": 46,
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "date": "2026-12-23",
+      "reason": "[Claude API Evaluation] 金融業務向けChatGPTに、GPT-6.3 Astraによる財務推論、金融検索、企業スクリーニング、データ拡充が加わる点は、専門業務へのLLM適用として実用性と影響範囲があります。一方で、基盤技術の根本的なブレークスルーというより既存AI製品の業界特化型アップデートであり、直近に取り上げ済みのAI・GPT・ChatGPT・モデル関連トピックとも重な"
+    },
+    "ce2e6aff420d72bbf56e8077be344bc9": {
+      "score": 26,
+      "title": "Partnerships",
+      "date": "2026-12-21",
+      "reason": "[ScoreCache 2026-12-21] [ScoreCache 2026-12-21] [Claude API Evaluation] タイトルが「Partnerships」のみで、提携企業・技術領域・提供内容・市場への影響が不明です。技術革新やアーキテクチャ上の具体的な進展を評価できず、現時点ではニュースとしての重要度は低く判断します。 [Editorial: AI-focused so"
+    },
+    "19b0a7d81eed692905fcb33590d0fcc8": {
+      "score": 66,
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Ama",
+      "date": "2026-12-23",
+      "reason": "[Claude API Evaluation] 本番トレース בלבדから人手ラベルなしでエージェントを強化学習し、P2インシデント再現率を45.3%から93.3%へ改善した点は非常に具体的で、エージェント運用の評価・継続改善に大きな示唆があります。特に、Claudeからオープンウェイトモデルへの移行と、実トラフィックに近いシャドー環境での検証は実務的な価値が高いです。一方で、AI・エージェント・"
+    },
+    "c6479e8d2ea56221cb1e332642f259bb": {
+      "score": 54,
+      "title": "What if your data analytics agent can learn in between requests?",
+      "date": "2026-12-23",
+      "reason": "[Claude API Evaluation] 分析エージェントがリクエスト間で経験を蓄積し、自己改善する仕組みは、エージェントの長期的な有用性や運用設計に関わる興味深い技術テーマです。一方で、現時点では「第一歩」とされる社内事例であり、業界全体の前提を変えるほどの具体的な革新性や普遍化された成果までは読み取れません。また、AI・GitHub・エージェントに関する既出テーマと重なるため、重複分とし"
+    },
+    "b44a451322c52a5ef10295c14eb278ac": {
+      "score": 30,
+      "title": "Secret scanning adds a detector for Confluent",
+      "date": "2026-12-23",
+      "reason": "[Claude API Evaluation] Confluentのシークレット検出に対応するGitHub Secret Scanningの機能拡張で、漏えいした認証情報の早期発見という実務上の価値はあります。ただし、既存セキュリティ機能の検出対象追加であり、技術革新やアーキテクチャの転換には当たりません。GitHubおよびセキュリティ運用に関する既出テーマとも近いため減点し、影響範囲と新規性を考"
+    },
+    "a83519dcb8e30a42884e0dbd090f884d": {
+      "score": 29,
+      "title": "October 19, 2026",
+      "date": "2026-12-23",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2の更新ですが、内容は依存パッケージの更新と、Jupyter Serverのターミナル設定がDataprocプラグイン設定を上書きする不具合の修正が中心です。実運用上の安定性や設定適用の信頼性には寄与するものの、アーキテクチャの刷新やAI機能の革新、広範な開発者影響を伴う発表ではありません。さらに、"
+    },
+    "7e1cf5522d78a2423303ba98c7207e67": {
+      "score": 21,
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "date": "2026-12-23",
+      "reason": "[Claude API Evaluation] AI搭載ウェアラブルがウェブ閲覧や買い物を代行する点には、エージェント型サービスへの発展性があります。ただし、現時点では新しい基盤技術やアーキテクチャの発表ではなく、既存のAI機能を消費者向け端末と高額サブスクリプションに組み合わせた製品展開です。AIおよびエージェント関連は既報キーワードと重なり、明確な技術的ブレークスルーも示されていないため減点し"
+    },
+    "d102d6044ea314c13083895e7835a76a": {
+      "score": 39,
+      "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+      "date": "2026-12-23",
+      "reason": "[Claude API Evaluation] 欧州銀行のサイバーインシデントが倍増し、金融インフラの可用性や集中リスク管理に影響する点は重要です。エンジニア視点では、監視・インシデント対応・サードパーティ依存の見直しにつながる実務的な示唆があります。一方で、新しい技術やアーキテクチャの発表ではなく、主な内容は被害件数の報告と規制・組織体制の提案です。対象も欧州銀行に限定され、具体的な攻撃手法や防"
+    },
+    "084d45091d938bc4a0ea191940e6ad2f": {
+      "score": 39,
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "date": "2026-12-22",
+      "reason": "[ScoreCache 2026-12-22] [Claude API Evaluation] 開発者がStravaの無料データエクスポートを活用して、課金対象の「Year in Sport」に似た共有カードを作る動きは、Vibe Codingやデータ再利用の実例としては興味深い一方、特定サービスの有料機能への対抗策にとどまります。新しいアーキテクチャや主要技術の進化、業界全体を変える規模の影響は"
+    },
+    "c28d5be7ee64d1166e37fd3ab7970572": {
+      "score": 43,
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "date": "2026-12-23",
+      "reason": "[Claude API Evaluation] LLMが脆弱性の発見だけでなく修正パッチの作成まで担う進展は、開発者のセキュリティ運用や修正コストに影響し得るため技術的な重要度は高めです。一方で、記事の主題は既存のAnthropic／Claude／AI関連トピックの続報に近く、直近放送済みキーワードとの重複による減点対象です。また、脆弱性の増加によって防御側の負荷が依然として高いという内容で、業界"
+    },
+    "edbc4c5c2932676b168dbe76673e4d13": {
+      "score": 55,
+      "title": "Biggest US Grid Watchdog Calls for Halt to Data Center Hookups",
+      "date": "2026-12-23",
+      "reason": "[Claude API Evaluation] 米国最大級の電力網でデータセンター接続の停止が提言されたことは、AI・クラウド需要の急増が電力インフラの制約に直結している点で、テック業界への影響が大きいです。データセンターの新設計画、クラウド事業者のリージョン拡張、GPUクラスタの配備時期や立地戦略を左右し得ます。一方で、具体的な技術革新や新しいソフトウェア製品の発表ではなく、電力需給とインフラ運"
+    },
+    "039d953ce4d1be9974212e9c0820fef8": {
+      "score": 24,
+      "title": "Amazon’s Success in Selling Video Subscriptions Offsets Ad Weakness",
+      "date": "2026-12-23",
+      "reason": "[Claude API Evaluation] Prime Channelsを通じた動画サブスクリプションの販売仲介と収益化の成功を示す記事で、Amazonのプラットフォーム戦略や動画配信市場への影響はあります。ただし、新しい技術・アーキテクチャ・AIなどの革新ではなく、主に事業モデルと市場シェアの分析です。また、既出キーワードであるAmazonに該当し、同社の既存サービスを扱う内容で新規性も限定"
+    },
+    "9c5d4a390a107848c87a4dff08600942": {
+      "score": 42,
+      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+      "date": "2026-12-23",
+      "reason": "[Claude API Evaluation] 材料科学におけるAIの適用限界を「AI-resistance」として整理する点は、AIと実験科学の関係を考えるうえで興味深く、研究開発の進め方や自動化可能な領域を見直す示唆があります。一方で、現時点ではarXiv上の概念提案・議論が中心で、具体的なアルゴリズム、製品、実験結果による技術的ブレークスルーではありません。AIおよび研究系の話題は直近の既出"
+    },
+    "83e77d0757ae0948fbfb61c3e5b5f79b": {
+      "score": 72,
+      "title": "Is Human Mathematics Learnable Because It Is Compressible?",
+      "date": "2026-12-23",
+      "reason": "[Claude API Evaluation] 数学的な定義・補題による圧縮性が、ニューラルネットワークの数学学習効率に与える影響を約12,000個のモデルで検証しており、AIの学習理論やデータ設計に関わる新規性の高い研究です。階層的なデータ構造がフラットなデータより学習しやすいという結果は、数学推論データセットや将来のLLM訓練設計に示唆を与えます。一方で、現時点では主に小規模Transform"
+    },
+    "e8247010c0bd709c8b4800e3a8efd50c": {
+      "score": 35,
+      "title": "Automating a Systematic Review of Large Language Models in Ophthalmology Using LLM Agents",
+      "date": "2026-12-23",
+      "reason": "[Claude API Evaluation] LLMエージェントを用いて眼科学の系統的レビューにおける論文スクリーニングやデータ抽出を自動化する研究であり、AIエージェントの実用評価としては技術的に興味深いです。一方、対象が眼科学の文献レビューという限定的なユースケースで、精度上の課題も残っており、業界の前提を変えるほどの新規基盤技術ではありません。また、既出のAI・LLM・エージェント・GPT"
+    },
+    "ba7bdaf95441142bb32bee5899a327c2": {
+      "score": 60,
+      "title": "How I Made My Voice Agent Respond Faster with Jev and GPT-6.3 Astra",
+      "date": "2026-12-23",
+      "reason": "[Claude API Evaluation] 音声エージェントで、汎用LLMだけに処理を集中させず、ルールベース処理・高速な選択特化モデル・汎用LLMのフォールバックを組み合わせる実践的なアーキテクチャを示している点は有益です。Jev 1.16がGPT-6.3 Astraに対して中央値1,703msから83msへ大幅に短縮し、精度とのトレードオフを具体的なベンチマークで示しているため、リアルタイ"
+    },
+    "0cd389c47b39beca19e6e7c794a47cfe": {
+      "score": 6,
+      "title": "I love you, William Morris",
+      "date": "2026-12-23",
+      "reason": "[Claude API Evaluation] タイトルのみで技術的な内容やニュースの具体性が確認できず、AI・クラウド・開発技術などエンジニアリング上の重要テーマとの関連も不明です。一般消費者向け製品の記事ですらないものの、情報不足のため評価は最低水準とします。"
+    },
+    "7f8330fc2a4af5af3c51a11458177b9f": {
+      "score": 35,
+      "title": "Opening an OpenAI Office in Canada",
+      "date": "2026-12-23",
+      "reason": "[Claude API Evaluation] OpenAIのカナダ拠点開設と現地採用は、同社の事業展開や北米のAI人材・企業導入への影響という点では注目に値します。一方で、具体的なモデル、アーキテクチャ、開発技術、製品革新に関する発表ではなく、主眼は地域展開と採用です。また、AIおよびOpenAI関連の話題は既出キーワードと近く、明確な技術的続報とは言いにくいため減点しました。 [Editori"
+    },
+    "df3401c03cd4b0b2895b59c6dd4825fc": {
+      "score": 51,
+      "title": "AI for Science expands to foundations and research institutions",
+      "date": "2026-12-23",
+      "reason": "[Claude API Evaluation] AIを科学研究へ適用する取り組みが財団や研究機関へ拡大する点は、研究開発基盤や産学連携への影響が期待でき、エンジニアにとっても有意義です。一方で、タイトルだけでは新しいモデル、具体的な成果、実装基盤、導入規模などが不明で、技術革新の具体性は限定的です。また、既出テーマであるAIおよびResearchと同じ軸の話題であるため、重複分を減点しています。 "
+    },
+    "c49d7d0e2bf43d9105577536b338af7b": {
+      "score": 49,
+      "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+      "date": "2026-12-23",
+      "reason": "[Claude API Evaluation] Amazon BedrockとOpenSearchを組み合わせ、アラビア語の商品検索をキーワード検索から意図理解型のセマンティック検索へ改善した実装事例であり、検索基盤や多言語NLPの実務的な参考価値があります。一方で、基盤技術そのものの新規発明ではなく、特定企業の導入事例にとどまります。また、AI、Amazon、Bedrock、検索モデルといった既"
+    },
+    "be834e4e1d4810885fe92ab17674d1cb": {
+      "score": 42,
+      "title": "Highlights from Git 2.98",
+      "date": "2026-12-23",
+      "reason": "[Claude API Evaluation] Git 2.98で大規模リポジトリへのpushやalternates利用時の性能が改善される点は、開発基盤の効率やCI/CD運用に影響する実務的なアップデートです。一方で、Gitの段階的な性能改善が中心で、アーキテクチャや開発手法の前提を変えるほどの革新性はありません。また、既出キーワードであるGitHubの公式ブログ記事であり、GitHub関連の話"
+    },
+    "572c5b46771b863cadffb9a540fb3eac": {
+      "score": 28,
+      "title": "Public monitoring adds alerts for generic patterns",
+      "date": "2026-12-23",
+      "reason": "[Claude API Evaluation] 企業の公開監視ビューで、特定プロバイダーに依存しない秘密情報（秘密鍵やデータベース接続文字列など）も検知・通知できるようになる実務的なセキュリティ改善です。ただし、既存機能の拡張であり、革新的なアーキテクチャや新技術ではありません。GitHubおよびセキュリティ監視に関する既出テーマとの重複を考慮し、減点しています。 [Editorial: AI-f"
+    },
+    "83848ede50b4decb56c0fbae081771f2": {
+      "score": 46,
+      "title": "October 26, 2026",
+      "date": "2026-12-23",
+      "reason": "[Claude API Evaluation] Agent Platform Workbenchに組織ポリシーによるインスタンス作成・更新制御とドライランがGAされた点は、企業環境でのガバナンスや安全な運用に有用です。一方で、主な内容は管理機能と依存パッケージの更新、脆弱性修正であり、アーキテクチャやAI機能そのものを大きく変える発表ではありません。既出キーワードの「agent」と同一領域の続報で"
+    }
+  },
+  "outputs": {
+    "blog_path": "out/2026-12-23/blog.md",
+    "show_notes_path": "out/2026-12-23/show_notes.md",
+    "script_path": "out/2026-12-23/script_2hosts.md",
+    "audio_path": "out/2026-12-23/episode_audio.wav",
+    "video_full_path": null,
+    "note_draft_path": "out/2026-12-23/note_draft.md",
+    "eyecatch_path": null,
+    "chapters_path": "out/2026-12-23/chapters.json"
+  },
+  "cost": {
+    "llm": [
+      {
+        "model": "gpt-5.6-luna",
+        "calls": 34,
+        "input_tokens": 29396,
+        "output_tokens": 11147,
+        "cost_usd": 0.019256
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "calls": 21,
+        "input_tokens": 52123,
+        "output_tokens": 10701,
+        "cost_usd": 0.211256
+      },
+      {
+        "model": "gpt-6-luna",
+        "calls": 6,
+        "input_tokens": 99314,
+        "output_tokens": 2111,
+        "cost_usd": 0.010987
+      }
+    ],
+    "tts": {
+      "chars": 5121,
+      "audio_sec": 759.7,
+      "cost_usd": 0.146506
+    },
+    "openai_tts_details": [],
+    "total_cost_usd": 0.488005
+  }
+}

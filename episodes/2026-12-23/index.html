@@ -1,0 +1,1272 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人間の数学は圧縮可能だから学習できるのか? ほか | Tech News Radio</title>
+<style>:root {
+  --bg: #121212;
+  --surface: #1E1E1E;
+  --surface-strong: #252525;
+  --border: rgba(255, 255, 255, 0.05);
+  --text: #E0E0E0;
+  --text-muted: #A0A0A0;
+  --accent: #00D8FF;
+  --accent-light: #6C8AFF;
+  --accent-soft: rgba(0, 216, 255, 0.1);
+  --success: #10b981;
+  --warning: #f59e0b;
+  --strong: #fff;
+  --border-radius: 12px;
+}
+[data-theme="light"] {
+  --bg: #f5f5f5;
+  --surface: #ffffff;
+  --surface-strong: #f0f0f0;
+  --border: rgba(0, 0, 0, 0.08);
+  --text: #1a1a1a;
+  --text-muted: #666666;
+  --accent: #0099b3;
+  --accent-light: #5060c0;
+  --accent-soft: rgba(0, 153, 179, 0.08);
+  --success: #059669;
+  --warning: #d97706;
+  --strong: #000;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  transition: background 0.3s, color 0.3s;
+}
+a { color: var(--accent-light); text-decoration: none; }
+a:hover { text-decoration: underline; }
+button, input, textarea, select { font: inherit; }
+.container { max-width: 800px; margin: 0 auto; padding: 40px 20px 80px; }
+
+/* Header */
+header {
+  border-bottom: 1px solid var(--border);
+  padding: 0;
+  margin-bottom: 0;
+}
+header .container { padding: 24px 20px; }
+header h1 { font-size: 1.5rem; font-weight: 700; }
+header h1 a { color: var(--strong); }
+header h1 a:hover { text-decoration: none; }
+header p { color: var(--text-muted); font-size: 0.95rem; margin-top: 0.25rem; }
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+.nav-links {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+.nav-links::-webkit-scrollbar { display: none; }
+.nav-links a {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  font-weight: bold;
+  padding: 8px 16px;
+  transition: color 0.2s ease;
+}
+.nav-links a:hover { color: var(--strong); text-decoration: none; }
+.theme-toggle {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  cursor: pointer;
+  font-size: 1.1rem;
+  padding: 0.35rem 0.6rem;
+  line-height: 1;
+  transition: background 0.3s, border-color 0.3s;
+}
+.theme-toggle:hover { border-color: var(--accent); }
+
+/* Section titles */
+.section-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: var(--strong);
+  letter-spacing: 0.05em;
+}
+.section-subtitle {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin: 40px 0 20px;
+  color: var(--strong);
+}
+.section-desc {
+  color: var(--text-muted);
+  margin-bottom: 32px;
+  font-size: 0.95rem;
+}
+
+/* Grid layout */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+.col-half { width: calc(50% - 12px); }
+.col-full { width: 100%; }
+
+/* Cards */
+.card {
+  background: var(--surface);
+  border-radius: var(--border-radius);
+  padding: 28px;
+  box-sizing: border-box;
+  border: 1px solid var(--border);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.6);
+  border-color: rgba(0, 216, 255, 0.3);
+}
+[data-theme="light"] .card:hover {
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+  border-color: rgba(0, 153, 179, 0.3);
+}
+.card h2 {
+  font-size: 1.25rem;
+  color: var(--strong);
+  margin-top: 0;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.card ul { list-style: none; padding-left: 0; margin: 0; }
+.card li {
+  position: relative;
+  padding-left: 1.8em;
+  margin-bottom: 14px;
+  font-size: 0.95rem;
+  color: var(--text);
+}
+.card li:last-child { margin-bottom: 0; }
+.list-check li::before { content: '\2713'; position: absolute; left: 0; color: var(--accent); font-weight: bold; font-size: 1.1em; }
+.list-arrow li::before { content: '\2794'; position: absolute; left: 0; color: var(--text-muted); font-size: 0.9em; top: 0.1em; }
+.list-dot li::before { content: '\25A0'; position: absolute; left: 0; color: var(--text-muted); font-size: 0.6em; top: 0.5em; }
+
+/* Hero card */
+.hero-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
+  padding: 28px;
+  margin-bottom: 16px;
+}
+.hero-title {
+  font-size: 1.5rem;
+  color: var(--strong);
+  margin-top: 0;
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+.hero-description {
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+.hero-description:last-of-type { margin-bottom: 24px; }
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.hero-pill {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid rgba(0, 216, 255, 0.3);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+[data-theme="light"] .hero-pill {
+  border-color: rgba(0, 153, 179, 0.3);
+}
+
+/* RSS link */
+.rss-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+  margin-bottom: 16px;
+}
+.rss-link:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+
+/* Episode list & cards */
+.episodes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.episode-card {
+  display: block;
+  background: var(--surface);
+  border-radius: var(--border-radius);
+  padding: 20px 24px;
+  border: 1px solid var(--border);
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.episode-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+  border-color: rgba(0, 216, 255, 0.3);
+  text-decoration: none;
+}
+[data-theme="light"] .episode-card:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+  border-color: rgba(0, 153, 179, 0.3);
+}
+.episode-card:hover .episode-title {
+  color: var(--accent);
+}
+.episode-date {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+.episode-title {
+  font-size: 1.15rem;
+  color: var(--accent-light);
+  margin: 0 0 12px 0;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+.episode-meta {
+  display: flex;
+  gap: 16px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* technewsradio lab */
+.lab-banner {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--border-radius);
+  padding: 18px 24px;
+  margin-bottom: 16px;
+  text-decoration: none;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+.lab-banner:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  text-decoration: none;
+}
+.lab-banner-label {
+  font-size: 0.8rem;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+.lab-banner-title {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: var(--strong);
+}
+.lab-banner-more {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+.lab-card-description {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* Content card (markdown pages) */
+.content-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
+  padding: 28px;
+  margin-bottom: 24px;
+}
+.content-card h1 { font-size: 1.8rem; font-weight: bold; color: var(--strong); margin-bottom: 8px; letter-spacing: 0.05em; }
+.content-card h2 { font-size: 1.25rem; color: var(--strong); margin-top: 28px; margin-bottom: 16px; }
+.content-card h3 { font-size: 1.05rem; color: var(--accent-light); margin-top: 20px; margin-bottom: 8px; }
+.content-card p { margin-bottom: 12px; color: var(--text); }
+.content-card ul, .content-card ol { margin-left: 1.5rem; margin-bottom: 12px; }
+.content-card li { margin-bottom: 6px; }
+
+/* Notice card */
+.notice-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
+  padding: 28px;
+  margin-bottom: 24px;
+  margin-top: 32px;
+}
+.notice-card h2 {
+  font-size: 1.25rem;
+  color: var(--accent-light);
+  margin-top: 0;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(108, 138, 255, 0.2);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.notice-card h3 {
+  font-size: 1rem;
+  color: var(--accent-light);
+  margin-bottom: 12px;
+}
+.notice-card ul { list-style: none; padding-left: 0; margin: 0; }
+.notice-card li {
+  position: relative;
+  padding-left: 1.8em;
+  margin-bottom: 14px;
+  font-size: 0.95rem;
+}
+.notice-card li::before {
+  content: '\25A0';
+  position: absolute;
+  left: 0;
+  color: var(--text-muted);
+  font-size: 0.6em;
+  top: 0.5em;
+}
+.notice-card li:last-child { margin-bottom: 0; }
+
+/* Pagination */
+.page-heading {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: var(--strong);
+}
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin: 24px 0;
+}
+.pagination a,
+.pagination span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.4rem;
+  padding: 0.55rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 0.88rem;
+}
+.pagination a:hover {
+  border-color: var(--accent);
+  text-decoration: none;
+}
+.pagination .current {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+.pagination .summary {
+  min-width: auto;
+  color: var(--text-muted);
+  background: transparent;
+  border: none;
+}
+
+/* Episode page */
+.episode-page .cover {
+  width: 100%;
+  height: auto;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: var(--border-radius);
+  margin-bottom: 2rem;
+  display: block;
+}
+.episode-page audio {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+/* プレイヤー直下の「〜で聴く」導線 */
+.listen-on {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: -0.25rem 0 1.5rem;
+}
+.listen-on-label {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-right: 0.25rem;
+}
+.listen-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--strong);
+  font-size: 0.85rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+.listen-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+}
+.episode-page .content {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+.episode-page .content h1 { font-size: 1.4rem; margin-bottom: 1rem; border-bottom: 1px solid var(--border); padding-bottom: 0.75rem; color: var(--strong); }
+.episode-page .content h2 { font-size: 1.2rem; margin-top: 1.5rem; margin-bottom: 0.75rem; color: var(--accent-light); }
+.episode-page .content h3 { font-size: 1.05rem; margin-top: 1.25rem; margin-bottom: 0.5rem; }
+.episode-page .content p { margin-bottom: 0.75rem; }
+.episode-page .content ul, .episode-page .content ol { margin-left: 1.5rem; margin-bottom: 0.75rem; }
+.episode-page .content li { margin-bottom: 0.3rem; }
+.episode-page .content strong { color: var(--strong); }
+.episode-page .content em { color: var(--text-muted); }
+.episode-page .content hr { border: none; border-top: 1px solid var(--border); margin: 1.5rem 0; }
+.episode-page .content a { word-break: break-all; }
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 0;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 8px;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+.tabs::-webkit-scrollbar { display: none; }
+.tab-btn {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 8px 16px;
+  cursor: pointer;
+  border-radius: 8px 8px 0 0;
+  transition: color 0.2s ease;
+  position: relative;
+}
+.tab-btn:hover { color: var(--strong); }
+.tab-btn.active { color: var(--accent); }
+.tab-btn.active::after {
+  content: '';
+  position: absolute;
+  bottom: -9px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+.tab-content { display: none; }
+.tab-content.active { display: block; }
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Disclosure list */
+.disclosure-list {
+  list-style: none;
+  margin-left: 0;
+}
+.disclosure-list li {
+  position: relative;
+  padding-left: 1rem;
+}
+.disclosure-list li::before {
+  content: '\2022';
+  position: absolute;
+  left: 0;
+  color: var(--accent-light);
+}
+
+/* Buttons */
+.button-link,
+.consent-action {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  padding: 0.7rem 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.button-link:hover,
+.consent-action:hover {
+  border-color: var(--accent);
+}
+.button-link.primary,
+.consent-action.primary {
+  background: var(--accent-light);
+  border-color: var(--accent-light);
+  color: #fff;
+}
+.button-link.primary:hover,
+.consent-action.primary:hover {
+  opacity: 0.85;
+}
+
+/* Contact form */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.form-grid {
+  display: flex;
+  gap: 20px;
+}
+.form-grid > div { flex: 1; }
+.contact-form label {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--text);
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+  width: 100%;
+  box-sizing: border-box;
+  background: var(--bg);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: var(--strong);
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+[data-theme="light"] .contact-form input,
+[data-theme="light"] .contact-form textarea,
+[data-theme="light"] .contact-form select {
+  border-color: var(--border);
+}
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px rgba(0, 216, 255, 0.2);
+}
+.contact-form textarea {
+  min-height: 180px;
+  resize: vertical;
+}
+.checkbox-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+.checkbox-row input { width: auto; }
+.contact-form button {
+  background: var(--accent-light);
+  color: #fff;
+  font-weight: bold;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  padding: 14px;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+  width: 100%;
+}
+.contact-form button:hover { opacity: 0.85; }
+.contact-form button:active { transform: scale(0.98); }
+.fine-print {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+/* Footer */
+.footer-social {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  transition: all 0.2s ease;
+}
+.footer-social a:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  text-decoration: none;
+}
+.footer-spotify {
+  width: auto !important;
+  border-radius: 6px !important;
+  padding: 0 8px;
+}
+.footer-directory {
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+.spotify-badge {
+  height: 20px;
+  width: auto;
+  display: block;
+}
+.spotify-badge-light { display: none; }
+.spotify-badge-dark { display: block; }
+[data-theme="light"] .spotify-badge-light { display: block; }
+[data-theme="light"] .spotify-badge-dark { display: none; }
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+}
+.footer-links a,
+.footer-links button {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+.footer-links button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+footer {
+  border-top: 1px solid var(--border);
+  padding: 1.5rem 0 2rem;
+  margin-top: 2rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+footer .container { padding: 0 20px; }
+
+/* Consent banner */
+.consent-banner {
+  position: fixed;
+  left: 1rem;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 1000;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 1rem 1rem 0.9rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--border-radius);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+}
+.consent-banner[hidden] { display: none; }
+.consent-banner h3 {
+  font-size: 1rem;
+  margin-bottom: 0.45rem;
+}
+.consent-banner p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 0.8rem;
+}
+.consent-actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+/* Feedback Form */
+.feedback-section {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  border-radius: 12px;
+  background: var(--card-bg, var(--surface));
+}
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.feedback-form fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+.star-rating {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+  gap: 0.25rem;
+}
+.star-rating input { display: none; }
+.star-rating label {
+  cursor: pointer;
+  font-size: 1.5rem;
+  color: var(--text-muted);
+}
+.star-rating label::before { content: "★"; }
+.star-rating input:checked ~ label,
+.star-rating label:hover,
+.star-rating label:hover ~ label {
+  color: #f5a623;
+}
+.feedback-form label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: var(--text);
+}
+.feedback-form textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: inherit;
+  resize: vertical;
+}
+.feedback-form button {
+  margin-top: 0.5rem;
+  padding: 0.5rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+}
+.feedback-form button:hover {
+  opacity: 0.9;
+}
+
+/* SNS Share Buttons */
+.share-buttons {
+  display: flex;
+  gap: 1rem;
+  margin: 1.5rem 0;
+  flex-wrap: wrap;
+}
+.share-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  font-weight: 600;
+}
+.share-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+.share-x { color: var(--accent); }
+.share-x:hover { background: var(--accent-soft); }
+.share-fb { color: #1877f2; }
+.share-fb:hover { background: rgba(24, 119, 242, 0.1); border-color: #1877f2; }
+
+/* Responsive */
+@media (max-width: 650px) {
+  .col-half { width: 100%; }
+  .form-grid { flex-direction: column; }
+}
+@media (max-width: 600px) {
+  .container { padding: 20px 16px 60px; }
+  header .container { padding: 16px; }
+  .hero-card,
+  .content-card,
+  .notice-card,
+  .card { padding: 20px; }
+  .episode-page .content { padding: 1.25rem; }
+  .header-row { align-items: flex-start; }
+  /* 5 項目を 1 行に収める。さらに狭い端末では横スクロールでなく折り返す */
+  .nav-links { flex-wrap: wrap; gap: 0 4px; margin-top: 8px; }
+  .nav-links a { padding: 8px 6px; font-size: 0.9rem; }
+  .consent-banner { left: 0.75rem; right: 0.75rem; }
+}
+</style>
+<script>
+(function(){
+  var t = localStorage.getItem('theme');
+  if (t === 'light') document.documentElement.setAttribute('data-theme', 'light');
+})();
+function toggleTheme(){
+  var el = document.documentElement;
+  if (el.getAttribute('data-theme') === 'light') {
+    el.removeAttribute('data-theme');
+    localStorage.setItem('theme', 'dark');
+  } else {
+    el.setAttribute('data-theme', 'light');
+    localStorage.setItem('theme', 'light');
+  }
+  updateIcon();
+}
+function updateIcon(){
+  var btn = document.getElementById('theme-btn');
+  if (!btn) return;
+  btn.textContent = document.documentElement.getAttribute('data-theme') === 'light' ? '\u263E' : '\u2600';
+}
+document.addEventListener('DOMContentLoaded', updateIcon);
+</script>
+
+<script>
+const PLAUSIBLE_DOMAIN = "";
+const PLAUSIBLE_SCRIPT_SRC = "https://plausible.io/js/script.js";
+const ANALYTICS_CONSENT_KEY = 'site.analyticsConsent';
+
+function loadPlausible() {
+  if (!PLAUSIBLE_DOMAIN) return;
+  if (document.querySelector('script[data-plausible-loader="true"]')) return;
+  var script = document.createElement('script');
+  script.defer = true;
+  script.src = PLAUSIBLE_SCRIPT_SRC;
+  script.setAttribute('data-domain', PLAUSIBLE_DOMAIN);
+  script.setAttribute('data-plausible-loader', 'true');
+  document.head.appendChild(script);
+}
+
+function hideConsentBanner() {
+  var banner = document.getElementById('consent-banner');
+  if (banner) banner.hidden = true;
+}
+
+function showConsentBanner() {
+  var banner = document.getElementById('consent-banner');
+  if (banner) banner.hidden = false;
+}
+
+function updateConsentUi() {
+  if (!PLAUSIBLE_DOMAIN) {
+    hideConsentBanner();
+    return;
+  }
+  var consent = localStorage.getItem(ANALYTICS_CONSENT_KEY);
+  if (consent === 'accepted') {
+    loadPlausible();
+    hideConsentBanner();
+  } else if (consent === 'rejected') {
+    hideConsentBanner();
+  } else {
+    showConsentBanner();
+  }
+}
+
+function acceptAnalyticsConsent() {
+  localStorage.setItem(ANALYTICS_CONSENT_KEY, 'accepted');
+  updateConsentUi();
+}
+
+function rejectAnalyticsConsent() {
+  localStorage.setItem(ANALYTICS_CONSENT_KEY, 'rejected');
+  updateConsentUi();
+}
+
+function openCookieSettings() {
+  if (!PLAUSIBLE_DOMAIN) return;
+  showConsentBanner();
+}
+
+document.addEventListener('DOMContentLoaded', updateConsentUi);
+</script>
+
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ecf4b0fc59fe4b20b044cf256689fd99"}'></script>
+
+<meta name="description" content="AIは本番の運用データから学び、改善する段階へ">
+<meta property="og:title" content="Tech News Radio — 人間の数学は圧縮可能だから学習できるのか? ほか">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-23/eyecatch.png">
+<meta property="og:url" content="https://technewsradio.tokyo/episodes/2026-12-23/">
+<meta property="og:description" content="AIは本番の運用データから学び、改善する段階へ">
+<meta property="og:site_name" content="Tech News Radio">
+<meta property="article:published_time" content="2026-12-23">
+<link rel="canonical" href="https://technewsradio.tokyo/episodes/2026-12-23/">
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Tech News Radio — 人間の数学は圧縮可能だから学習できるのか? ほか",
+    "description": "2026-12-23 配信 — 最新テックニュースを、音声と記事でまとめて配信する日本語メディアです。",
+    "datePublished": "2026-12-23",
+    "image": "https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-23/eyecatch.png",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://technewsradio.tokyo/episodes/2026-12-23/"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Tech News Radio",
+      "url": "https://technewsradio.tokyo"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tech News Radio",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://technewsradio.tokyo/artwork.jpg"
+      }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "PodcastEpisode",
+    "name": "Tech News Radio — 人間の数学は圧縮可能だから学習できるのか? ほか",
+    "description": "2026-12-23 配信 — 最新テックニュースを、音声と記事でまとめて配信する日本語メディアです。",
+    "datePublished": "2026-12-23",
+    "url": "https://technewsradio.tokyo/episodes/2026-12-23/",
+    "duration": "PT13M26S",
+    "associatedMedia": {
+      "@type": "MediaObject",
+      "contentUrl": "https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-23/episode_audio.mp3"
+    },
+    "partOfSeries": {
+      "@type": "PodcastSeries",
+      "name": "Tech News Radio",
+      "url": "https://technewsradio.tokyo"
+    }
+  }
+]
+</script>
+<noscript><style>.tab-content{display:block !important}</style></noscript>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="header-row">
+      <div>
+        <h1><a href="../../index.html">Tech News Radio</a></h1>
+        <p>毎朝、ビジネスパーソンや開発者向けの最新のテックニュースをまとめてお届けします。</p>
+      </div>
+      <button id="theme-btn" class="theme-toggle" onclick="toggleTheme()" title="表示テーマ切り替え"></button>
+    </div>
+    <nav class="nav-links">
+      <a href="../../index.html">Episodes</a>
+      <a href="../../lab/index.html">Lab</a>
+      <a href="../../about.html">About</a>
+      <a href="../../contact.html">Contact</a>
+      <a href="../../podcast_feed.xml">RSS Feed</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container episode-page">
+  <img class="cover" src="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-23/eyecatch.png" alt="Cover Art">
+  <audio controls preload="metadata"><source src="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-23/episode_audio.mp3" type="audio/mpeg"></audio>
+  <div class="listen-on">
+    <span class="listen-on-label">🎧 毎朝の配信をフォロー:</span>
+    <a class="listen-btn" href="https://open.spotify.com/show/02PxTRoOTfhNUHlTBrfUwJ" target="_blank" rel="noopener">Spotify で聴く</a>
+    <a class="listen-btn" href="https://music.amazon.co.jp/podcasts/12144a79-fe9b-4466-a7ee-1798f3c20eba" target="_blank" rel="noopener">Amazon Music で聴く</a>
+  </div>
+
+  <section id="episode-notice" class="notice-card"><h3>このエピソードについて</h3>
+<ul>
+<li>本ページは公開情報をもとにした要約を含みます。</li>
+<li>テキストと音声にはAI生成を含み、正確性や最新性は保証しません。</li>
+<li>紹介している記事やサービス名等の権利は各権利者に帰属します。</li>
+<li>内容に問題がある場合は <a href="../../contact.html">お問い合わせページ</a> からご連絡ください。</li>
+</ul></section>
+
+  <div class="tabs">
+    <button class="tab-btn active" onclick="switchTab('blog')">Blog</button>
+    <button class="tab-btn" onclick="switchTab('notes')">Show Notes</button>
+  </div>
+
+  <div id="tab-blog" class="content tab-content active"><h1>🎧 Tech News Radio — 2026-12-23</h1>
+<p><em>📖 約17分で読めます ｜ 🏷️ AI, Science, Data, LLM, Cloud</em></p>
+<hr />
+<h2>📌 今日のハイライト</h2>
+<ul>
+<li>🤖 <strong>人間の数学は圧縮可能だから学習できるのか?</strong> — 数学は圧縮できるから学習しやすいのか</li>
+<li>🤖 <strong>Zuora、エージェント最適化のループを完結:Amazon Bedrock AgentCoreとAmazon SageMaker AIで本番トレースをエージェント型強化学習に活用</strong> — 本番トレースだけで、Zuoraが安価なモデルへ移行</li>
+<li>🤖 <strong>JevとGPT-6.3 Astraで音声エージェントの応答速度を高速化した方法</strong> — 音声ゲームの応答を高速モデルで約20倍に短縮</li>
+<li>☁️ <strong>米最大手の電力網監視機関、データセンターの接続停止を要請</strong> — 米最大の送電網監視機関が新規接続の停止を要請</li>
+<li>🤖 <strong>もしデータ分析エージェントがリクエストの合間にも学習できたら?</strong> — 分析エージェントが依頼の合間に学ぶ</li>
+<li>🤖 <strong>AI for Science、財団や研究機関へ拡大</strong> — AI for Scienceが財団や研究機関へ拡大</li>
+</ul>
+<hr />
+<h2>🤖 人間の数学は圧縮可能だから学習できるのか?</h2>
+<p><code>AI</code> <code>Science</code> <code>Data</code></p>
+<details><summary>📄 原題: Is Human Mathematics Learnable Because It Is Compressible?</summary></details>
+<blockquote>
+<p><strong>一言で</strong>: 数学は圧縮できるから学習しやすいのか</p>
+</blockquote>
+<ul>
+<li>小型Transformerなど約12,000個のネットワークを合成タスクで訓練</li>
+<li>エントロピーが同じなら、階層構造のデータの方が学習しやすい</li>
+<li>訓練データが少ないと、平坦なデータの余剰損失は最大34倍</li>
+<li>群の語問題では、増加次数と答えの数が学習の難しさを予測</li>
+</ul>
+<p>💡 <strong>なぜ重要か</strong><br />
+人間の数学は、定義や補題を使って長い形式的な演繹を短く書き表します。この「圧縮しやすさ」がニューラルネットの学習にも効くのかを、大規模な実験で確かめた点が新しい研究です。圧縮しやすい構造がある数据ほど学びやすい、という結果が出たとすれば、数学の見えない性質が学習のしやすさを左右することになります。形式数学の分野では、Leanという定理証明支援系で定義や証明を記述し、Mathlibというコミュニティ主導のライブラリに数学が蓄積されています。こうした階層的な構造を持つ形式化データは、AIの数学学習を考える上で重要な素材になると見られています。 AIに数学や推論を学ばせるとき、データ量だけでなく、データが持つ階層構造や圧縮性を設計の軸にする流れが強まりそうです。学習データの作り方や評価の指標を見直すきっかけになり、少ないデータで数学的推論を身につけるモデル開発にも影響するでしょう。形式化された数学ライブラリの価値も、改めて注目されると見られます。</p>
+<p>🎯 <strong>今日のアクション</strong><br />
+エンジニアは、自分のタスクのデータに階層構造や再利用できる部品があるかを点検するとよいでしょう。学習データを作るときは、補題のような中間構造を残した形にできないか試す価値があります。リーダーは、データ量を増やすだけでなく、構造の質を評価する指標をチームで持つことを検討してください。まずは論文の実験設定を確認し、小さな合成タスクで自社の課題に近い検証を試すのが現実的です。</p>
+<p>🔗 <a href="https://arxiv.org/abs/2612.31380">原文を読む</a></p>
+<hr />
+<h2>🤖 Zuora、エージェント最適化のループを完結:Amazon Bedrock AgentCoreとAmazon SageMaker AIで本番トレースをエージェント型強化学習に活用</h2>
+<p><code>AI</code> <code>LLM</code> <code>Cloud</code></p>
+<details><summary>📄 原題: Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI</summary></details>
+<blockquote>
+<p><strong>一言で</strong>: 本番トレースだけで、Zuoraが安価なモデルへ移行</p>
+</blockquote>
+<ul>
+<li>Zuoraが障害対応エージェントをClaude Sonnet 4.5からQwen3.6-27Bへ移行</li>
+<li>学習に使ったのは本番環境のトレース（実行記録）のみ</li>
+<li>人手のラベル付きデータは不要</li>
+<li>P2インシデントの再現率が45.3%から93.3%へ向上</li>
+<li>実際のトラフィックを並走させる検証（シャドー運用）で確認</li>
+</ul>
+<p>💡 <strong>なぜ重要か</strong><br />
+AIエージェントを本番で動かす企業にとって、高性能な商用モデルは便利な反面、コストが重くなりがちです。オープンウェイト（重みが公開された）モデルを自社用途に合わせて鍛え直せれば、その負担を減らせます。ただ、これには大量の正解データ作りが壁になってきました。今回の事例が重要なのは、日々の運用で自然にたまるトレースだけで、その壁を越えられると実運用で示した点です。しかも成果は、ライブのシャドートラフィックで測った数字です。オフラインの実験室的な評価ではなく、現場に近い条件で再現率が約2倍になったことに価値があります。背景として、Amazon Bedrock AgentCoreにはもともと本番トレースを分析して最適化する機能があり、Amazon SageMaker AIには複数ターンにわたる行動を報酬で評価する強化学習の仕組みがありました。この2つをつないで、運用から改善までの循環を閉じた形です。 運用で得たトレースを使ってモデルを継続的に改善する流れが、エージェント開発の標準的な作法になっていくと見られます。正解データを人手で用意するコストが下がれば、中小規模のチームでも自社専用のエージェントを育てやすくなります。また、商用の大型モデルだけに頼らず、オープンウェイトモデルを使い分ける選択肢が現実味を帯びます。クラウド各社も、運用基盤と学習基盤を一体で提供する方向を強めそうです。</p>
+<p>🎯 <strong>今日のアクション</strong><br />
+まず、自社のエージェントが残すトレースを、後から分析できる形で保存する仕組みを整えましょう。次に、業務に即した成功の基準（今回なら障害の見逃しの少なさ）を数値で定義し、報酬に落とし込む検討を始めてください。本番に出す前には、シャドー運用で既存のモデルと並べて比較する手順を用意すると安全です。リーダーは、商用モデルとオープンウェイトモデルのコストと精度を比べ、移行の判断基準を早めに決めておくとよいでしょう。</p>
+<p>🔗 <a href="https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/">原文を読む</a></p>
+<p>🔗 <a href="https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/">原文を読む</a></p>
+<p>🔗 <a href="https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/">原文を読む</a></p>
+<hr />
+<h2>🤖 JevとGPT-6.3 Astraで音声エージェントの応答速度を高速化した方法</h2>
+<p><code>AI</code> <code>LLM</code> <code>Startup</code></p>
+<details><summary>📄 原題: How I Made My Voice Agent Respond Faster with Jev and GPT-6.3 Astra</summary></details>
+<blockquote>
+<p><strong>一言で</strong>: 音声ゲームの応答を高速モデルで約20倍に短縮</p>
+</blockquote>
+<ul>
+<li>Diner Dash風ゲーム「Bite Blitz」に音声エージェントを搭載</li>
+<li>全コマンドをLLMで処理していたため応答が遅く、ゲームにならなかった</li>
+<li>高速なSystem One ModelのJev 1.16を導入し、応答は83msに</li>
+<li>GPT-6.3 Astraは1,703ms。精度は96%から87%に低下</li>
+<li>単純な命令はPython、次にJev、最後にAstraと3段構成に</li>
+</ul>
+<p>💡 <strong>なぜ重要か</strong><br />
+音声エージェントは、人間同士の会話に近い応答の速さが求められます。この記事は、すべての命令を大規模なLLMに任せる設計が遅延（レイテンシ）の主因になることを、実測で示しています。筆者のベンチマークでは、Jevの応答時間の中央値は83msで、Astraの1,703msの約20分の1でした。精度は87%と下がるものの、ゲームには行動の種類が限られ、結果もルールで検証できます。そのため、選択肢から選ぶだけの判断は小さな専用モデルに任せ、複雑な命令だけを大きなLLMに回す使い分けが有効だと確かめられました。Jevは、型を指定して選択肢や真偽などの構造化された回答を返す設計のモデルだそうです。自由に文章を生成させず、決まった選択肢から選ばせる使い方が、この速さにつながっています。座席の指示は、Astraでは動き出すまで2,171ms、Jevでは784msでした。 「何でも大きなLLMに任せる」設計から、役割に応じてモデルを使い分ける設計へ移る流れが強まりそうです。ルールベース、小型の高速モデル、汎用LLMを段階的につなぐ構成は、音声対応のゲームやカスタマーサポート、業務端末の操作などに広がる可能性があります。精度と速さのトレードオフを、検証ルールと失敗時のフォールバック（代替処理）で補う考え方は、今後のAIアプリ設計の定番になるかもしれません。</p>
+<p>🎯 <strong>今日のアクション</strong><br />
+まず自分のAIアプリで、LLMの判断が実は選択肢から選ぶだけのものになっていないか洗い出してください。次に、複数のモデルで精度と応答時間を測る小さなベンチマークを作ることをおすすめします。そのうえで、単純な命令はルールで処理し、選択式の判断は高速モデルに任せ、失敗したときだけ汎用LLMに回す三層構成を試してみてください。出力は必ずルールで検証し、タイムアウト時の戻り先も用意しておくと安心です。</p>
+<p>🔗 <a href="https://dev.to/blackgirlbytes/how-i-made-my-voice-agent-respond-faster-with-jev-and-gpt-63-astra-iki">原文を読む</a></p>
+<hr />
+<h2>☁️ 米最大手の電力網監視機関、データセンターの接続停止を要請</h2>
+<p><code>Cloud</code> <code>AI</code> <code>Business</code></p>
+<details><summary>📄 原題: Biggest US Grid Watchdog Calls for Halt to Data Center Hookups</summary></details>
+<blockquote>
+<p><strong>一言で</strong>: 米最大の送電網監視機関が新規接続の停止を要請</p>
+</blockquote>
+<ul>
+<li>米最大の送電網の監視機関が、データセンターの新規接続停止を要請</li>
+<li>電力の供給と需要のバランスが、危うさを増している</li>
+<li>AI時代のデータセンター急増が、送電網の安定性に影を落とす</li>
+<li>接続を止めれば、新規データセンターの稼働計画に影響が出る</li>
+</ul>
+<p>💡 <strong>なぜ重要か</strong><br />
+データセンターの電力需要は、AIの普及とともに急速に膨らんでいます。今回は、米最大の送電網を見守る監視機関が、新規接続の一時停止という強い手段を求めた点が重要です。これまでは「どう増やすか」が議論の中心でしたが、「いったん止めるべきか」という段階に入ったことを示します。送電網の信頼性基準を担うNERC（北米電力信頼度協議会）も、大規模な計算負荷が送電網に与える影響の評価やリスク軽減について、指針を公表しています。 電力が足りるかどうかが、データセンターの立地や拡張の最大の制約になる可能性があります。接続待ちが長引けば、クラウド事業者やAI企業の設備投資計画が見直されるかもしれません。省電力のチップやソフトウェア、需要を柔軟に調整する仕組み、自前の発電設備を持つ動きも加速すると見られます。電力が、計算資源と並ぶ競争力の源泉になります。</p>
+<p>🎯 <strong>今日のアクション</strong><br />
+エンジニアは、モデルや処理の電力効率を意識した設計を進めるとよいでしょう。リーダーは、利用するクラウドやデータセンターの拠点が電力面で制約を受けるリスクを確認し、複数リージョンへの分散も検討してください。新規の大規模な計算基盤を計画する場合は、電力の調達見通しを早めに確かめておくことが大切です。</p>
+<p>🔗 <a href="https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups">原文を読む</a></p>
+<hr />
+<h2>🤖 もしデータ分析エージェントがリクエストの合間にも学習できたら?</h2>
+<p><code>AI</code> <code>Data</code> <code>LLM</code></p>
+<details><summary>📄 原題: What if your data analytics agent can learn in between requests?</summary></details>
+<blockquote>
+<p><strong>一言で</strong>: 分析エージェントが依頼の合間に学ぶ</p>
+</blockquote>
+<ul>
+<li>データ分析エージェントが、依頼と依頼の合間に学習する構想</li>
+<li>自己改善型の分析エージェントへの第一歩と位置づけ</li>
+<li>GitHub Blogが紹介した取り組み</li>
+<li>使うほど賢くなる分析支援の可能性を示す</li>
+</ul>
+<p>💡 <strong>なぜ重要か</strong><br />
+これまでのAIエージェントは、依頼を受けるたびに同じ状態から作業を始めるのが一般的でした。今回の記事は、依頼と依頼の合間にエージェントが学べる仕組みを、自己改善型の分析エージェントへの第一歩として示しています。新しいのは、学習を依頼の処理中ではなく、待機している時間にも広げようとしている点です。なお、GitHub社内ではGitHub Copilotを基盤にしたデータ分析エージェント「Qubot」が以前に紹介されています。Slack、VS Code、Copilot CLIから自然言語で社内データを分析できるものです。こうした実運用中のエージェントが、使うほど賢くなる方向へ進もうとしていると見られています。 エージェントが運用の中で自ら改善する流れが広がると、AIの使い方が変わる可能性があります。人が設定やプロンプト（指示文）を手作業で直し続ける負担が減り、分析の質が使いながら上がっていくかもしれません。一方で、何をどう学んだのかを追跡し、誤った学習を防ぐ仕組みも重要になります。エージェントの品質管理や評価の手法が、今後の開発現場で大きなテーマになりそうです。</p>
+<p>🎯 <strong>今日のアクション</strong><br />
+まず、自社で使っているAIエージェントが、過去のやり取りから何を引き継いでいるかを確認しましょう。次に、学習結果の記録と見直しの手順を決めておくことをおすすめします。自己改善型を試すなら、影響の小さい社内向けの分析業務から小さく始め、結果の正しさを人が定期的に確かめる体制を整えてください。</p>
+<p>🔗 <a href="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/">原文を読む</a></p>
+<hr />
+<h2>🤖 AI for Science、財団や研究機関へ拡大</h2>
+<p><code>AI</code> <code>Science</code> <code>LLM</code></p>
+<details><summary>📄 原題: AI for Science expands to foundations and research institutions</summary></details>
+<blockquote>
+<p><strong>一言で</strong>: AI for Scienceが財団や研究機関へ拡大</p>
+</blockquote>
+<ul>
+<li>AnthropicのAI for Scienceが対象を広げる</li>
+<li>科学分野の助成団体や学会が新たに参加</li>
+<li>大学・研究機関など各種の組織も対象に</li>
+<li>個別の研究プロジェクトや取り組みも紹介</li>
+<li>創薬など生命科学を含む発見の加速を目指す</li>
+</ul>
+<p>💡 <strong>なぜ重要か</strong><br />
+AI for Scienceは、科学研究でClaudeを活用するためのAnthropicの支援プログラムです。以前は研究者へのAPI利用クレジットの提供が中心でした。今回の発表（2026年10月28日）では、助成団体や学会、研究機関といった組織単位にまで対象が広がったそうです。研究者個人の利用から、研究を支える資金提供者や機関を巻き込む形へ移ったことが新しい点です。AIを科学の現場に根づかせるには、個々の研究者だけでなく、研究費の配分や評価の仕組みを担う組織との連携が欠かせません。その意味で、AIを使った科学がより広く、制度として定着していく段階に入ったと見られています。 科学研究にAIを組み込む流れが、個人の試みから組織の標準的な取り組みへと変わっていく可能性があります。助成団体や学会がAI活用を前提にした枠組みを整えれば、研究の進め方や成果の評価の仕方も変わるでしょう。また、研究機関向けの支援が広がることで、科学分野がAIベンダーにとって大きな市場になるとも考えられます。データ管理や再現性の確保など、研究を支えるITの要件も高まっていくと見られています。</p>
+<p>🎯 <strong>今日のアクション</strong><br />
+研究機関や研究開発部門に関わるエンジニアは、AI for Scienceの対象や支援内容を確認し、自組織で参加できるか検討するとよいでしょう。リーダーは、研究データの扱い、結果の再現性、AI利用のルールといった基盤を今のうちに整えておくことが大切です。まずは小さな研究テーマで試し、効果と課題を把握してから、組織全体への展開を考えるのが現実的です。</p>
+<p>🔗 <a href="https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions">原文を読む</a></p>
+<hr />
+<h2>📝 まとめ</h2>
+<p>これら3つのニュースに共通しているのは、「巨大で汎用的なモデルをそのまま使う」段階から、「構造や用途に合わせて学習・最適化し、小さく速く安く動かす」段階へと重心が移りつつある点です。数学が圧縮可能な規則性を持つがゆえに学習しやすいという議論は、モデルが何を・どれだけ効率よく学べるかという根本的な問いを投げかけており、Zuoraの事例は本番環境で蓄積されたトレースという実データを強化学習に回すことで、より安価なモデルへの移行を実現しています。さらに音声エージェントの応答を約20倍高速化した事例は、性能だけでなくレイテンシやコストといった実運用上の指標こそが競争軸になっていることを示しています。いずれも「より大きいモデル」ではなく、データの構造理解と実運用からのフィードバックを活かした効率化がAI活用の次の焦点であるという流れを裏づけていると言えるでしょう。</p>
+<hr />
+<h2>🎯 今日の実務アクション 3 選</h2>
+<ol>
+<li><strong>人間の数学は圧縮可能だから学習できるのか?</strong>: エンジニアは、自分のタスクのデータに階層構造や再利用できる部品があるかを点検するとよいでしょう。学習データを作るときは、補題のような中間構造を残した形にできないか試す価値があります。リーダーは、データ量を増やすだけでなく、構造の質を評価する指標をチームで持つことを検討してください。まずは論文の実験設定を確認し、小さな合成タスクで自社の課題に近い検証を試すのが現実的です。</li>
+<li><strong>Zuora、エージェント最適化のループを完結:Amazon Bedrock AgentCoreとAmazon SageMaker AIで本番トレースをエージェント型強化学習に活用</strong>: まず、自社のエージェントが残すトレースを、後から分析できる形で保存する仕組みを整えましょう。次に、業務に即した成功の基準（今回なら障害の見逃しの少なさ）を数値で定義し、報酬に落とし込む検討を始めてください。本番に出す前には、シャドー運用で既存のモデルと並べて比較する手順を用意すると安全です。リーダーは、商用モデルとオープンウェイトモデルのコストと精度を比べ、移行の判断基準を早めに決めておくとよいでしょう。</li>
+<li><strong>JevとGPT-6.3 Astraで音声エージェントの応答速度を高速化した方法</strong>: まず自分のAIアプリで、LLMの判断が実は選択肢から選ぶだけのものになっていないか洗い出してください。次に、複数のモデルで精度と応答時間を測る小さなベンチマークを作ることをおすすめします。そのうえで、単純な命令はルールで処理し、選択式の判断は高速モデルに任せ、失敗したときだけ汎用LLMに回す三層構成を試してみてください。出力は必ずルールで検証し、タイムアウト時の戻り先も用意しておくと安心です。</li>
+</ol>
+<hr />
+<h2>🔗 出典一覧</h2>
+<ul>
+<li><a href="https://arxiv.org/abs/2612.31380">人間の数学は圧縮可能だから学習できるのか?</a></li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/">Zuora、エージェント最適化のループを完結:Amazon Bedrock AgentCoreとAmazon SageMaker AIで本番トレースをエージェント型強化学習に活用</a></li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/">Zuora、エージェント最適化のループを完結:Amazon Bedrock AgentCoreとAmazon SageMaker AIで本番トレースをエージェント型強化学習に活用</a></li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/">Zuora、エージェント最適化のループを完結:Amazon Bedrock AgentCoreとAmazon SageMaker AIで本番トレースをエージェント型強化学習に活用</a></li>
+<li><a href="https://dev.to/blackgirlbytes/how-i-made-my-voice-agent-respond-faster-with-jev-and-gpt-63-astra-iki">JevとGPT-6.3 Astraで音声エージェントの応答速度を高速化した方法</a></li>
+<li><a href="https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups">米最大手の電力網監視機関、データセンターの接続停止を要請</a></li>
+<li><a href="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/">もしデータ分析エージェントがリクエストの合間にも学習できたら?</a></li>
+<li><a href="https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions">AI for Science、財団や研究機関へ拡大</a></li>
+</ul></div>
+  <div id="tab-notes" class="content tab-content"><h1>Tech News Radio Show Notes - #264 (2026-12-23)</h1>
+<h2>エピソード情報</h2>
+<ul>
+<li><strong>エピソード</strong>: #264</li>
+<li><strong>日付</strong>: 2026-12-23</li>
+<li><strong>尺</strong>: 約 13 分</li>
+</ul>
+<h2>免責事項</h2>
+<p>当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。</p>
+<h2>出典リンク一覧</h2>
+<h3>本日のトップニュース</h3>
+<ul>
+<li><a href="https://arxiv.org/abs/2612.31380">Is Human Mathematics Learnable Because It Is Compressible?</a></li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/">Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI</a></li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/">Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI</a></li>
+<li><a href="https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/">Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI</a></li>
+<li><a href="https://dev.to/blackgirlbytes/how-i-made-my-voice-agent-respond-faster-with-jev-and-gpt-63-astra-iki">How I Made My Voice Agent Respond Faster with Jev and GPT-6.3 Astra</a></li>
+</ul>
+<h3>注目の深掘り</h3>
+<ul>
+<li><a href="https://www.bloomberg.com/news/articles/2026-12-22/biggest-us-grid-watchdog-calls-for-halt-to-data-center-hookups">Biggest US Grid Watchdog Calls for Halt to Data Center Hookups</a></li>
+</ul>
+<h3>小ネタ・その他</h3>
+<ul>
+<li><a href="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/">What if your data analytics agent can learn in between requests?</a></li>
+<li><a href="https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions">AI for Science expands to foundations and research institutions</a></li>
+</ul></div>
+
+  
+<div class="share-buttons">
+  <a href="https://twitter.com/intent/tweet?text=%E4%BA%BA%E9%96%93%E3%81%AE%E6%95%B0%E5%AD%A6%E3%81%AF%E5%9C%A7%E7%B8%AE%E5%8F%AF%E8%83%BD%E3%81%A0%E3%81%8B%E3%82%89%E5%AD%A6%E7%BF%92%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%AE%E3%81%8B%3F%20%E3%81%BB%E3%81%8B%20%7C%20Tech%20News%20Radio%20%23%E3%83%86%E3%83%83%E3%82%AF%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%20%23TechNewsRadio&url=https%3A//technewsradio.tokyo/episodes/2026-12-23/index.html"
+     target="_blank" rel="noopener" class="share-btn share-x">Xでシェア</a>
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A//technewsradio.tokyo/episodes/2026-12-23/index.html"
+     target="_blank" rel="noopener" class="share-btn share-fb">Facebookでシェア</a>
+</div>
+
+  
+</main>
+<footer>
+  <div class="container">
+    <div class="footer-social">
+      <a href="https://x.com/technewsradiojp" target="_blank" rel="noopener" title="X (Twitter)">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+      </a>
+      <a href="https://open.spotify.com/show/02PxTRoOTfhNUHlTBrfUwJ" target="_blank" rel="noopener" title="Spotify" class="footer-spotify">
+        <img src="../../badge/spotify-podcast-badge-blk-grn-660x160.png" alt="Listen on Spotify" class="spotify-badge spotify-badge-dark">
+        <img src="../../badge/spotify-podcast-badge-wht-blk-660x160.png" alt="Listen on Spotify" class="spotify-badge spotify-badge-light">
+      </a>
+      <a href="https://music.amazon.co.jp/podcasts/12144a79-fe9b-4466-a7ee-1798f3c20eba" target="_blank" rel="noopener" title="Amazon Music" class="footer-spotify footer-directory">Amazon Music</a>
+      <a href="../../podcast_feed.xml" title="RSS Feed">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M6.503 20.752c0 1.794-1.456 3.248-3.251 3.248-1.796 0-3.252-1.454-3.252-3.248 0-1.794 1.456-3.248 3.252-3.248 1.795.001 3.251 1.454 3.251 3.248zm-6.503-12.572v4.811c6.05.062 10.96 4.966 11.022 11.009h4.817c-.062-8.71-7.118-15.758-15.839-15.82zm0-8.18v4.819c12.951.115 23.357 10.71 23.497 23.625h4.503c-.145-15.758-12.998-28.494-28-28.444z"/></svg>
+      </a>
+    </div>
+    <div class="footer-links">
+      <a href="../../about.html">About</a>
+      <a href="../../policy.html">ポリシー</a>
+      <a href="../../privacy.html">プライバシーポリシー</a>
+      <a href="../../contact.html">お問い合わせ</a>
+      <button type="button" onclick="openCookieSettings()">Cookie設定</button>
+    </div>
+    <p>本サイトのテキストと音声にはAI生成コンテンツを含みます。最終確認は各話の出典リンクから原文をご確認ください。</p>
+    <p>&copy; 2026 Studio Machikita</p>
+  </div>
+</footer>
+
+
+
+<script>
+
+function switchTab(tab) {
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+  if (tab === 'blog') {
+    document.querySelectorAll('.tab-btn')[0].classList.add('active');
+    document.getElementById('tab-blog').classList.add('active');
+  } else {
+    document.querySelectorAll('.tab-btn')[1].classList.add('active');
+    document.getElementById('tab-notes').classList.add('active');
+  }
+}
+</script>
+</body>
+</html>
