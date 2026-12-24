@@ -1,0 +1,379 @@
+{
+  "date": "2026-12-24",
+  "episode_date_local": "2026-12-24",
+  "content_snapshot_date": "2026-12-24",
+  "show_length_sec": 726,
+  "audio_size": 11623724,
+  "generated_at": "2026-12-24T00:15:55.533571+00:00",
+  "is_mock": false,
+  "picks": [
+    {
+      "item_id": "item-b148a660",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "title_ja": "金融サービス向け新「ChatGPT」、GPT-6.3 Astraでさらに賢く",
+      "one_liner": "金融向けChatGPTがGPT-6.3 Astraで進化",
+      "fingerprint": "b148a660d0c0b7a354e552350d41c4d9",
+      "score": 85,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "item_id": "item-1a97e069",
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "title_ja": "テスラ、初のサイバーキャブを個人顧客に納車",
+      "one_liner": "TeslaがCybercabを初めて個人顧客へ納車",
+      "fingerprint": "1a97e069b25b8ac958a48d25e66acc2e",
+      "score": 79,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "item_id": "item-3e4146e6",
+      "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+      "title_ja": "Anthropicの「影の会社」──AIエージェントが示す、未来の働き方の奇妙さ",
+      "one_liner": "Anthropicでは、AIエージェント群が仕事を回す",
+      "fingerprint": "3e4146e6e654730180ac80b8a2e39e9b",
+      "score": 66,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY. (intent rechecked with web search: satirical → genuine)",
+      "source_names": [
+        "The Decoder"
+      ]
+    },
+    {
+      "item_id": "item-be834e4e",
+      "title": "Highlights from Git 2.98",
+      "title_ja": "Git 2.98のハイライト",
+      "one_liner": "Git 2.98、大規模リポジトリへのpushが高速化",
+      "fingerprint": "be834e4e1d4810885fe92ab17674d1cb",
+      "score": 61,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "GitHub AI and ML"
+      ]
+    },
+    {
+      "item_id": "item-a92b9579",
+      "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+      "title_ja": "Google Creative Lab、AIエージェントに音楽理論とブラウザ音声を教えるスキル8種をオープンソース化",
+      "one_liner": "GoogleがAI向け音楽スキル8種をOSS公開",
+      "fingerprint": "a92b95792eb72bdc93b908c9d194657e",
+      "score": 58,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder"
+      ]
+    },
+    {
+      "item_id": "item-1ed6c2c2",
+      "title": "Neon vs Opus: we measured what benchmarks can’t tell you | Devin",
+      "title_ja": "NeonとOpusを比較:ベンチマークでは分からないことを計測した | Devin",
+      "one_liner": "DevinがGemini 4 NeonをOpus 5.5の代役に",
+      "fingerprint": "1ed6c2c2518314fabe64d7e6cd7a506f",
+      "score": 55,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "Hacker News Top"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item_id": "item-a54713c4",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Animating worlds"
+    },
+    {
+      "item_id": "item-a0b6b246",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick"
+    },
+    {
+      "item_id": "item-3918873c",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI"
+    },
+    {
+      "item_id": "item-1d5cc673",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "These are the Copilot skills GitHub employees use every day"
+    },
+    {
+      "item_id": "item-83848ede",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 26, 2026"
+    },
+    {
+      "item_id": "item-b16e08b3",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "The Tragedy of WebRTC"
+    },
+    {
+      "item_id": "item-a83519dc",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 19, 2026"
+    },
+    {
+      "item_id": "item-2e966150",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "How Smugglers Found New Ways to Get Nvidia Chips into China"
+    },
+    {
+      "item_id": "item-3fb516d4",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
+    },
+    {
+      "item_id": "item-084d4509",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall"
+    },
+    {
+      "item_id": "item-e64b5359",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "JPEG 4:2:0 keeps every luma edge of coloured Hangul — and halves the colour: measured at 32 px and 16 px"
+    },
+    {
+      "item_id": "item-8c07f420",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement"
+    },
+    {
+      "item_id": "item-ad41feea",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts"
+    },
+    {
+      "item_id": "item-572c5b46",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Public monitoring adds alerts for generic patterns"
+    },
+    {
+      "item_id": "item-ce2e6aff",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Partnerships"
+    },
+    {
+      "item_id": "item-8f1ba1a0",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Secret scanning adds CrowdStrike and GoDaddy detectors"
+    },
+    {
+      "item_id": "item-b9cd5dd7",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy"
+    },
+    {
+      "item_id": "item-58713aa1",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Cable One Delisted From NYSE Due to Low Share Price"
+    }
+  ],
+  "score_cache": {
+    "1ed6c2c2518314fabe64d7e6cd7a506f": {
+      "score": 55,
+      "title": "Neon vs Opus: we measured what benchmarks can’t tell you | Devin",
+      "date": "2026-12-24",
+      "reason": "[Claude API Evaluation] AIコーディングモデルのNeonとOpusを、一般的なベンチマークでは測れない実運用上の性能や特性から比較する記事と考えられ、開発者のモデル選定や評価手法に有用な示唆があります。一方で、既存モデルの比較・評価が中心で、基盤技術そのものを変える発表ではなく、記事の具体的な測定結果もスニペットから確認できません。また、AIやエージェント関連の既出テーマと"
+    },
+    "a54713c404f7e2b1617fb970bd3b4499": {
+      "score": 54,
+      "title": "Animating worlds",
+      "date": "2026-12-24",
+      "reason": "[Claude API Evaluation] AIを活用して編集可能なアニメーションを生成・改良する技術であり、クリエイティブ制作のワークフローやツール設計に影響する点は評価できます。特に完成映像の生成だけでなく、後編集可能なデータとして扱える点は実務的な価値があります。一方で、記事は現時点では詳細な技術仕様や提供規模が不明なプレビューであり、業界の前提を変えるほどの具体性はありません。また、既"
+    },
+    "ce2e6aff420d72bbf56e8077be344bc9": {
+      "score": 26,
+      "title": "Partnerships",
+      "date": "2026-12-21",
+      "reason": "[ScoreCache 2026-12-21] [ScoreCache 2026-12-21] [ScoreCache 2026-12-21] [Claude API Evaluation] タイトルが「Partnerships」のみで、提携企業・技術領域・提供内容・市場への影響が不明です。技術革新やアーキテクチャ上の具体的な進展を評価できず、現時点ではニュースとしての重要度は低く判断します。 ["
+    },
+    "a0b6b246033a2226ee60494c493bc6e3": {
+      "score": 49,
+      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+      "date": "2026-12-24",
+      "reason": "[Claude API Evaluation] AWS Quickを活用し、AWS以外も含むマルチクラウドのコスト情報を自然言語で横断検索できるAIセマンティックレイヤーを構築した点は、FinOpsのセルフサービス化と運用効率化に有用です。特に、チケットベースの問い合わせを数秒単位の分析へ置き換える具体的な導入事例として、クラウドアーキテクチャや企業IT運用の観点で一定の価値があります。一方で、基"
+    },
+    "be834e4e1d4810885fe92ab17674d1cb": {
+      "score": 61,
+      "title": "Highlights from Git 2.98",
+      "date": "2026-12-24",
+      "reason": "[Claude API Evaluation] Git 2.98による大規模リポジトリへのpush高速化や、alternatesでオブジェクトを共有する構成の性能改善は、開発者体験と大規模なソースコード管理基盤に直接影響する実用的なアップデートです。主要な開発ツールの進化として重要ですが、Gitのマイナーリリースであり、業界の前提を変える革新や新アーキテクチャの発表ではないため、70点台後半以上に"
+    },
+    "8f1ba1a04d9e352848d9b83a9b2f24ea": {
+      "score": 24,
+      "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+      "date": "2026-12-24",
+      "reason": "[Claude API Evaluation] GitHubのSecret ScanningがCrowdStrikeとGoDaddyの認証情報検出に対応する更新で、漏えいしたシークレットの早期発見という実務上の価値はあります。ただし、既存機能の検出パターン拡張であり、業界の前提を変える技術革新ではありません。セキュリティ運用・OSS機能追加に分類され、さらに既出キーワードのGitHubおよび同系統"
+    },
+    "a83519dcb8e30a42884e0dbd090f884d": {
+      "score": 41,
+      "title": "October 19, 2026",
+      "date": "2026-12-24",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2の更新ですが、内容は上流依存パッケージの更新と、Jupyter Serverのターミナル設定がDataprocプラグイン設定を上書きする不具合の修正に限定されています。開発環境の安定性や設定適用の信頼性には寄与するものの、アーキテクチャやAI基盤に関する新機能・大規模な技術革新ではありません。また"
+    },
+    "3fb516d4b7b483a90cc0d9486229b9af": {
+      "score": 40,
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "date": "2026-12-24",
+      "reason": "[Claude API Evaluation] AI安全性に関する新たな連邦機関の設置提案は、将来のモデル開発・評価・ガバナンスに影響し得るため一定の重要性があります。一方で、具体的な制度設計や技術仕様、実装計画が示されておらず、現時点では政策提言の段階です。規制・政府組織に関するニュースとして技術革新そのものより優先度は低く、既出のAIおよび関連テーマと同じ文脈であるため減点しました。 [Edi"
+    },
+    "3e4146e6e654730180ac80b8a2e39e9b": {
+      "score": 66,
+      "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+      "date": "2026-12-24",
+      "reason": "[Claude API Evaluation] AIエージェントがソフトウェア開発や組織運営の大部分を担い、エージェント同士が独自の用語やルールを形成するという内容は、将来の開発プロセスや企業設計を考えるうえで非常に示唆的です。一方で、具体的な技術仕様、再現可能な成果、導入規模などが乏しく、現時点では事例・観察報告に近いため、業界の前提を変える重大発表とまでは評価できません。また、既出キーワードで"
+    },
+    "ad41feea1084531e812c62668fbe1f7f": {
+      "score": 33,
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "date": "2026-12-24",
+      "reason": "[Claude API Evaluation] AI活用時のプロンプト設計に関する話題ですが、技術的な新規性や具体的な実装・製品改善は乏しく、主に英国の司法関係者による運用上の所感です。法務・規制寄りで、エンジニアリングへの直接的な影響範囲も限定的です。さらに、既出のAI関連トピックと近い内容のため減点しています。 [Editorial: AI-focused source +6; AI/SaaS"
+    },
+    "b9cd5dd7cda1ac5ddd8a5d6721e4e736": {
+      "score": 10,
+      "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
+      "date": "2026-12-24",
+      "reason": "[Claude API Evaluation] 機械式ライターのスプリング機構と触覚的な操作感を再設計したプロダクトデザイン記事であり、エンジニアリング上の工夫はあるものの、AI・ソフトウェア・クラウドなどの技術業界への影響は限定的です。一般消費者向け製品に該当するため、重要度は最低評価帯としました。"
+    },
+    "58713aa1bcbd1db45848f7042fa5980f": {
+      "score": 10,
+      "title": "Cable One Delisted From NYSE Due to Low Share Price",
+      "date": "2026-12-24",
+      "reason": "[Claude API Evaluation] 通信事業者Cable OneのNYSE上場廃止に関する金融・上場維持ルールのニュースであり、ソフトウェア技術、AI、クラウド、プログラミング言語などへの直接的な影響はありません。一般消費者向けガジェットではないものの、エンジニア視点での技術的新規性や実務的な波及範囲は極めて限定的です。"
+    },
+    "2e966150726f1811654d97921900a737": {
+      "score": 41,
+      "title": "How Smugglers Found New Ways to Get Nvidia Chips into China",
+      "date": "2026-12-24",
+      "reason": "[Claude API Evaluation] NVIDIAのAIサーバーを輸出規制の監視から逃れさせるため、サーバーの移送や施設火災の偽装まで利用する密輸手口を扱っており、AI半導体のサプライチェーンと地政学には一定の重要性があります。一方で、技術革新や新しいアーキテクチャの発表ではなく、主題は輸出規制の回避・不正流通という法規制および運用上の問題です。エンジニアへの直接的な技術インパクトは限定"
+    },
+    "e64b53592886fbc1f9fc0cec63459884": {
+      "score": 35,
+      "title": "JPEG 4:2:0 keeps every luma edge of coloured Hangul — and halves the colour: measured at 32 px and 16 px",
+      "date": "2026-12-24",
+      "reason": "[Claude API Evaluation] JPEG 4:2:0の色差サブサンプリングが、韓国語などの細いカラー文字やOCR前処理に与える影響を、16px・32pxの文字サイズ、複数色、F1、エッジ勾配、実JPEGファイルサイズで定量化しており、技術的な具体性は高いです。特に、輝度ベースOCRはほぼ維持される一方、黄色などの色ベース検出では大きく劣化するという実装上有用な知見があります。ただし"
+    },
+    "b16e08b30ecd7a8dec3d2850d0a19591": {
+      "score": 43,
+      "title": "The Tragedy of WebRTC",
+      "date": "2026-12-24",
+      "reason": "[Claude API Evaluation] WebRTCはブラウザ間の低遅延リアルタイム通信を支える重要な標準であり、その設計上の課題や普及過程を論じる記事であれば、通信アーキテクチャや開発者体験に一定の影響があります。一方、タイトルだけでは具体的な技術革新、仕様変更、製品発表、重大な障害などの新規性を判断できず、業界の前提を変えるニュースとは言いにくいため、中程度の評価としました。"
+    },
+    "b148a660d0c0b7a354e552350d41c4d9": {
+      "score": 85,
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "date": "2026-12-24",
+      "reason": "[Claude API Evaluation] 金融業務向けにGPT-6.3 Astraを採用し、財務推論、金融検索、企業スクリーニング、データカバレッジを強化する発表で、LLMの実務特化とエンタープライズ活用の進展として重要です。金融分析ワークフローへの組み込みやAPI・データ基盤との統合が進めば影響範囲は大きい一方、現時点では特定業界向け製品の機能強化であり、業界全体の前提を変えるほどの革新性"
+    },
+    "8c07f420ad814e2e0fbb4551dbaeec98": {
+      "score": 35,
+      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase addi",
+      "date": "2026-12-24",
+      "reason": "[Claude API Evaluation] AnthropicのIPO完了と追加株式購入オプションの全額行使、同時私募の完了は、同社の資金調達基盤やAI開発への投資余力を示す重要な企業ニュースです。ただし、技術仕様やモデル性能、開発者向け基盤に関する新発表ではなく、エンジニアへの直接的な影響は限定的です。加えて、既出キーワードであるAnthropicに関する話題であり、明確な技術革新ではないた"
+    },
+    "3918873c6e01f1f3aecf5aab50662f46": {
+      "score": 47,
+      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+      "date": "2026-12-24",
+      "reason": "[Claude API Evaluation] AWS Quickを使ったエージェント型AIの実践例や、カレンダー・メールを活用した個人向け「セカンドブレイン」、短時間でのアプリ開発はエンジニアにとって参考になります。一方で、内容は新製品の重大発表や基盤技術の革新ではなく、ユーザーグループ meetup の活動報告が中心です。また、AI、agentic AI、Quickなど直近に取り上げ済みのキー"
+    },
+    "1d5cc67304a1dbcee52515d0201a4127": {
+      "score": 47,
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "date": "2026-12-24",
+      "reason": "[Claude API Evaluation] GitHub社員が日常業務で利用するCopilotの活用例や、独自スキルの作成方法を紹介する実践的な記事です。開発者の生産性向上という点では一定の価値がありますが、新しいモデルやアーキテクチャ、画期的な機能の発表ではなく、主に導入事例・ノウハウにとどまります。また、既出キーワードである「GitHub」「Copilot」「AI」と同じ話題の続報ではない"
+    },
+    "572c5b46771b863cadffb9a540fb3eac": {
+      "score": 28,
+      "title": "Public monitoring adds alerts for generic patterns",
+      "date": "2026-12-24",
+      "reason": "[Claude API Evaluation] GitHubのPublic monitoringに、特定プロバイダーに依存しない秘密情報（秘密鍵やデータベース接続文字列など）の検知アラートが追加される更新です。企業の認証情報漏えい対策として実務的な価値はありますが、既存のシークレット検知機能の拡張であり、技術的な新規性や業界への影響は限定的です。セキュリティ運用・OSS関連のニュースとして基礎点を"
+    },
+    "83848ede50b4decb56c0fbae081771f2": {
+      "score": 47,
+      "title": "October 26, 2026",
+      "date": "2026-12-24",
+      "reason": "[Claude API Evaluation] Agent Platform Workbenchに対するカスタム組織ポリシーのGA提供は、インスタンス作成・更新を構成条件で制御でき、dry-runにも対応するため、企業環境でのガバナンスや安全な運用には有用です。一方で、AIエージェント基盤そのものの性能や機能を大きく変える革新ではなく、主な内容は運用管理・ポリシー適用と依存パッケージの脆弱性対応で"
+    },
+    "1a97e069b25b8ac958a48d25e66acc2e": {
+      "score": 79,
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "date": "2026-12-24",
+      "reason": "[Claude API Evaluation] ステアリングやペダルを持たない完全自動運転車を、実験車両ではなく個人顧客へ初めて販売した点は、ロボティクスおよび自動運転の実用化における重要なマイルストーンです。車両制御、冗長性、遠隔監視、OTA更新、運行時の安全設計など、ソフトウェア中心の自動車アーキテクチャが製品レベルに移行したことを示します。一方で、連邦当局による安全基準適合性の調査が継続中で"
+    },
+    "a92b95792eb72bdc93b908c9d194657e": {
+      "score": 58,
+      "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+      "date": "2026-12-24",
+      "reason": "[Claude API Evaluation] AIエージェント向けに音楽理論、楽譜、MIDI、ブラウザ音声処理など8種類の機能を組み合わせられるオープンソース実装で、マルチモーダルな開発や教育・音楽アプリの試作を促進する点は技術的に興味深いです。一方、Googleの正式製品ではなく、適用領域も音楽に限定された比較的小規模なツールキットで、業界全体の前提を変えるほどの影響範囲はありません。また、既"
+    },
+    "084d45091d938bc4a0ea191940e6ad2f": {
+      "score": 39,
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "date": "2026-12-22",
+      "reason": "[ScoreCache 2026-12-22] [ScoreCache 2026-12-22] [Claude API Evaluation] 開発者がStravaの無料データエクスポートを活用して、課金対象の「Year in Sport」に似た共有カードを作る動きは、Vibe Codingやデータ再利用の実例としては興味深い一方、特定サービスの有料機能への対抗策にとどまります。新しいアーキテクチ"
+    }
+  },
+  "outputs": {
+    "blog_path": "out/2026-12-24/blog.md",
+    "show_notes_path": "out/2026-12-24/show_notes.md",
+    "script_path": "out/2026-12-24/script_2hosts.md",
+    "audio_path": "out/2026-12-24/episode_audio.wav",
+    "video_full_path": null,
+    "note_draft_path": "out/2026-12-24/note_draft.md",
+    "eyecatch_path": null,
+    "chapters_path": "out/2026-12-24/chapters.json"
+  },
+  "cost": {
+    "llm": [
+      {
+        "model": "gpt-5.6-luna",
+        "calls": 34,
+        "input_tokens": 28443,
+        "output_tokens": 10502,
+        "cost_usd": 0.018291
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "calls": 21,
+        "input_tokens": 49844,
+        "output_tokens": 10143,
+        "cost_usd": 0.201118
+      },
+      {
+        "model": "gpt-6-luna",
+        "calls": 7,
+        "input_tokens": 109880,
+        "output_tokens": 1825,
+        "cost_usd": 0.011901
+      }
+    ],
+    "tts": {
+      "chars": 4719,
+      "audio_sec": 681.8,
+      "cost_usd": 0.131488
+    },
+    "openai_tts_details": [],
+    "total_cost_usd": 0.462797
+  }
+}
