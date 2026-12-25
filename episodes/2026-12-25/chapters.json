@@ -1,0 +1,42 @@
+[
+  {
+    "start_sec": 0.0,
+    "title": "オープニング",
+    "url": null
+  },
+  {
+    "start_sec": 21.93,
+    "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+    "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/"
+  },
+  {
+    "start_sec": 114.24,
+    "title": "Linux 7.5: Dumping Kernel Panic Data to SPI Memory",
+    "url": "https://dev.to/sharathjapa/linux-75-dumping-kernel-panic-data-to-spi-memory-2fm7"
+  },
+  {
+    "start_sec": 259.46,
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+  },
+  {
+    "start_sec": 364.92,
+    "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/"
+  },
+  {
+    "start_sec": 484.71,
+    "title": "Animating worlds",
+    "url": "https://openai.com/index/animating-worlds"
+  },
+  {
+    "start_sec": 619.16,
+    "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+    "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
+  },
+  {
+    "start_sec": 724.82,
+    "title": "エンディング",
+    "url": null
+  }
+]

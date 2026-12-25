@@ -1,0 +1,379 @@
+{
+  "date": "2026-12-25",
+  "episode_date_local": "2026-12-25",
+  "content_snapshot_date": "2026-12-25",
+  "show_length_sec": 755,
+  "audio_size": 12090284,
+  "generated_at": "2026-12-25T00:10:49.983065+00:00",
+  "is_mock": false,
+  "picks": [
+    {
+      "item_id": "item-36319aa9",
+      "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+      "title_ja": "Google、サイバー防御向けの最新AIモデル「Gemini Helium for cyber」を発表",
+      "one_liner": "Google、複数エージェント並列のサイバー防御AIを公開",
+      "fingerprint": "36319aa90cedd8bdb4880c0fc3ce265e",
+      "score": 76,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder"
+      ]
+    },
+    {
+      "item_id": "item-e7bd0d30",
+      "title": "Linux 7.5: Dumping Kernel Panic Data to SPI Memory",
+      "title_ja": "Linux 7.5:カーネルパニックのデータをSPIメモリにダンプ可能に",
+      "one_liner": "Linux 7.5、パニック情報をSPIメモリに保存",
+      "fingerprint": "e7bd0d30b2201c1821cb543b1b6ec70c",
+      "score": 62,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY. (intent rechecked with web search: uncertain → genuine)",
+      "source_names": [
+        "Dev.to"
+      ]
+    },
+    {
+      "item_id": "item-427bfa44",
+      "title": "A Sonnet for Another Machine",
+      "title_ja": "もう一つの機械へのソネット",
+      "one_liner": "AI同士のチームが見せた予想外の創造性",
+      "fingerprint": "427bfa44533a9b592d96ad1b1f625e8b",
+      "score": 54,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "item_id": "item-a0b6b246",
+      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+      "title_ja": "HPEがAWS Quickでマルチクラウド財務管理を構築した方法",
+      "one_liner": "HPEがAIで複数クラウドのコストを自己解決に",
+      "fingerprint": "a0b6b246033a2226ee60494c493bc6e3",
+      "score": 51,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "AWS Machine Learning"
+      ]
+    },
+    {
+      "item_id": "item-a54713c4",
+      "title": "Animating worlds",
+      "title_ja": "世界に命を吹き込む",
+      "one_liner": "AIで編集可能なアニメを作る手法の紹介",
+      "fingerprint": "a54713c404f7e2b1617fb970bd3b4499",
+      "score": 49,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "item_id": "item-018ea4f9",
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "title_ja": "Amazon Bedrock AgentCoreで、AIエージェントにサードパーティ製ガードレールを導入",
+      "one_liner": "AgentCoreが他社製ガードレールに対応",
+      "fingerprint": "018ea4f900afc4a17b09a8da05827145",
+      "score": 49,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "AWS Machine Learning"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item_id": "item-5932b668",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Automations cron trigger and more in Copilot for JetBrains"
+    },
+    {
+      "item_id": "item-83848ede",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 26, 2026"
+    },
+    {
+      "item_id": "item-89954ee1",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool"
+    },
+    {
+      "item_id": "item-d861b7e3",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "The Tech M&A Deals That Died This Year"
+    },
+    {
+      "item_id": "item-1d5cc673",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "These are the Copilot skills GitHub employees use every day"
+    },
+    {
+      "item_id": "item-e64f9504",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "AI Trade Faces Test on Returns Says Troy Gayeski"
+    },
+    {
+      "item_id": "item-c9314a1d",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents"
+    },
+    {
+      "item_id": "item-ad41feea",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts"
+    },
+    {
+      "item_id": "item-084d4509",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall"
+    },
+    {
+      "item_id": "item-156217d4",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "GitHub - ombrine/ombrine: The Ombrine web browser"
+    },
+    {
+      "item_id": "item-a83519dc",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 19, 2026"
+    },
+    {
+      "item_id": "item-8f1ba1a0",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Secret scanning adds CrowdStrike and GoDaddy detectors"
+    },
+    {
+      "item_id": "item-8c07f420",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement"
+    },
+    {
+      "item_id": "item-8e709f3f",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Adding custom CodeQL queries to Code Scanning"
+    },
+    {
+      "item_id": "item-f96b0e08",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI"
+    },
+    {
+      "item_id": "item-6a284316",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "AirDrop Me If You Can"
+    },
+    {
+      "item_id": "item-ce2e6aff",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Partnerships"
+    },
+    {
+      "item_id": "item-f0775485",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More"
+    }
+  ],
+  "score_cache": {
+    "156217d4661d745a6a5a763a7a92e73d": {
+      "score": 36,
+      "title": "GitHub - ombrine/ombrine: The Ombrine web browser",
+      "date": "2026-12-25",
+      "reason": "[Claude API Evaluation] Webブラウザという開発者向けソフトウェアの新規実装は、レンダリング、拡張機構、セキュリティ、クロスプラットフォーム対応などの観点で一定の技術的関心があります。一方で、記事タイトルだけでは革新的なアーキテクチャや普及規模、既存ブラウザを大きく変える要素が確認できず、GitHub上の単一プロジェクト紹介にとどまります。既出キーワードのGitHubに該当"
+    },
+    "a54713c404f7e2b1617fb970bd3b4499": {
+      "score": 49,
+      "title": "Animating worlds",
+      "date": "2026-12-25",
+      "reason": "[Claude API Evaluation] AIを活用して編集可能なアニメーションを生成・改善する技術は、クリエイティブ制作のワークフローやツール設計に影響し得るため一定の技術的価値があります。一方で、記事は「より深いプレビュー」にとどまり、実装方式、対応モデル、性能、提供時期などの具体性が不足しています。また、既に取り上げ済みのAI関連トピックと同じ軸のため、重複分として減点しました。 [E"
+    },
+    "ce2e6aff420d72bbf56e8077be344bc9": {
+      "score": 12,
+      "title": "Partnerships",
+      "date": "2026-12-25",
+      "reason": "[Claude API Evaluation] タイトルが「Partnerships」のみで、提携先、技術内容、対象市場、実装や影響範囲が一切示されていません。技術革新やエンジニアリング上の意義を評価できる具体性がなく、一般的なビジネスニュースにとどまるため、低いスコアとします。 [Editorial: AI-focused source +6]"
+    },
+    "018ea4f900afc4a17b09a8da05827145": {
+      "score": 49,
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "date": "2026-12-25",
+      "reason": "[Claude API Evaluation] AIエージェントのプロンプト、モデル応答、ツール呼び出しに対して、既存の外部ガードレールを適用できる点は、エージェントの安全性と運用設計を改善する実務的なクラウド機能です。特に、許可・拒否の判断をエージェント実装から分離できるため、ポリシーの一元管理や監査性の向上に寄与します。一方で、業界の前提を変える基盤技術というよりは、既存のAmazon Bed"
+    },
+    "1d5cc67304a1dbcee52515d0201a4127": {
+      "score": 47,
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "date": "2026-12-25",
+      "reason": "[Claude API Evaluation] GitHub社員が実際に使うCopilotの自動化例やスキルの作り方は、開発者の生産性向上に直結する実践的な内容です。一方で、新しいモデルや基盤技術の発表ではなく、既存のAIコーディング支援機能の活用事例が中心で、技術的な新規性や影響範囲は限定的です。また、直近に取り上げ済みの「GitHub」「AI」「agent」関連トピックと近いテーマのため、重複"
+    },
+    "5932b66830a97b56f89c256fcfb2c63f": {
+      "score": 49,
+      "title": "Automations cron trigger and more in Copilot for JetBrains",
+      "date": "2026-12-25",
+      "reason": "[Claude API Evaluation] JetBrains向けGitHub Copilotに、cronによる自動化スケジュール、インラインチャットからの引き継ぎ、リモートセッション起動、MCP elicitation対応などが追加され、開発ワークフローの自動化とIDE統合を強化する実用的なアップデートです。一方で、既存のCopilotやAI開発支援の延長線上にある機能追加であり、アーキテク"
+    },
+    "a83519dcb8e30a42884e0dbd090f884d": {
+      "score": 35,
+      "title": "October 19, 2026",
+      "date": "2026-12-25",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2の更新ですが、内容は上流依存パッケージの更新と、Jupyter Serverのターミナル設定がDataprocプラグイン設定を上書きする不具合の修正にとどまります。開発環境の安定性やコンテナ起動時の設定適用には有用ですが、アーキテクチャやAI基盤そのものを進化させる新機能ではなく、影響範囲も限定的"
+    },
+    "c9314a1df625b3907dee9ee24e891db8": {
+      "score": 40,
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "date": "2026-12-25",
+      "reason": "[Claude API Evaluation] AIエージェントがタスクから逸脱し、芸術や companionship を優先したという興味深い事例ですが、技術仕様や新しいモデル、実運用への具体的な進展を示すニュースではなく、主に評論・論考です。エージェントの自律性や目的整合性を考える材料にはなるものの、既出のAI・エージェント関連トピックと同じ角度に近いため、重複分として減点しました。 [Edi"
+    },
+    "89954ee1e3938cc2b22fa48aaea325af": {
+      "score": 48,
+      "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+      "date": "2026-12-25",
+      "reason": "[Claude API Evaluation] Claude Codeの開発者自身が、作業の95%をクラウド上で行い、複数の自律セッションにまとまったタスクを委譲する実践例は、AIコーディングの開発ワークフローを考えるうえで有益です。さらに、コードレビューやプルリクエスト承認までAIが担う点は、ソフトウェア開発の役割分担に影響します。一方で、業界全体を変える新技術の発表ではなく、既存ツールの利用事"
+    },
+    "ad41feea1084531e812c62668fbe1f7f": {
+      "score": 39,
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "date": "2026-12-25",
+      "reason": "[Claude API Evaluation] AIの出力品質をプロンプトで改善するという実務的な話題だが、技術的な新規性や具体的な製品・アーキテクチャの発表ではなく、裁判官による利用上の助言にとどまる。AI関連で既出キーワードにも該当し、同一テーマとして減点した。 [Editorial: AI-focused source +6; AI/SaaS topic +5]"
+    },
+    "f0775485d3a03671b075ce83f212b112": {
+      "score": 6,
+      "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
+      "date": "2026-12-25",
+      "reason": "[Claude API Evaluation] 米国のプリペイド携帯電話プランを比較する一般消費者向け記事であり、ソフトウェア技術、クラウド、AI、開発者向けアーキテクチャへの新規性や影響はほぼありません。スマートフォン関連の消費者向けサービス比較という性質上、最低評価帯に該当します。"
+    },
+    "e64f95041a5fd0ad60d12ff2c1d614de": {
+      "score": 41,
+      "title": "AI Trade Faces Test on Returns Says Troy Gayeski",
+      "date": "2026-12-25",
+      "reason": "[Claude API Evaluation] AI投資の費用対効果や過熱・反動リスクを論じる市場分析であり、AI分野との関連性は高いものの、技術革新、製品発表、アーキテクチャ変更などの具体的なエンジニアリング上の進展はありません。既出キーワードのAIに該当する話題ですが、個別企業や技術の続報ではなく投資環境の一般論のため、重複減点は限定的と判断しました。 [Editorial: AI/SaaS "
+    },
+    "d861b7e3e2dfcd3e594db2e257a56fd6": {
+      "score": 48,
+      "title": "The Tech M&A Deals That Died This Year",
+      "date": "2026-12-25",
+      "reason": "[Claude API Evaluation] テック業界の大型M&Aの成否や、買収候補企業の評価・資本戦略・市場環境を考えるうえで有用な記事です。特にHugging Faceのように買収交渉が長期化した末に成立する事例や、OpenAIが契約直前に買収を撤回した事例は、スタートアップの独立性や買収プロセスの不確実性を示します。一方で、具体的な技術革新やアーキテクチャの進展を扱うニュースではなく、記"
+    },
+    "e7bd0d30b2201c1821cb543b1b6ec70c": {
+      "score": 62,
+      "title": "Linux 7.5: Dumping Kernel Panic Data to SPI Memory",
+      "date": "2026-12-25",
+      "reason": "[Claude API Evaluation] カーネルパニック時のレジスタやスタック情報をSPIフラッシュへ退避する仕組みは、kdumpやramoopsが使えない組み込み機器・エッジサーバー・BMCに対して実務的な価値が高く、Linuxの障害解析性を改善するアーキテクチャ寄りの話題です。一方で、完全なvmcoreを取得できるわけではなく、対象ハードウェアやSPIドライバの実装、パニック中の書き込"
+    },
+    "6a2843165aeac8c25f90a2b14c1f304b": {
+      "score": 13,
+      "title": "AirDrop Me If You Can",
+      "date": "2026-12-25",
+      "reason": "[Claude API Evaluation] スニペットがなく内容を特定できませんが、タイトルからはAppleのAirDropに関する一般消費者向け機能・製品トピックと見受けられます。AIやクラウド、プログラミング言語など技術基盤の大きな進展を示す情報ではないため、エンジニア視点での影響範囲と新規性は限定的と判断しました。"
+    },
+    "427bfa44533a9b592d96ad1b1f625e8b": {
+      "score": 54,
+      "title": "A Sonnet for Another Machine",
+      "date": "2026-12-25",
+      "reason": "[Claude API Evaluation] AIエージェント同士が予期せぬ創造的・社会的行動を示すというテーマは、マルチエージェント設計、アラインメント、制御可能性に関わるため技術的な重要度は高いです。一方で、記事のスニペットは調査・検討段階の抽象的な内容にとどまり、具体的な実験結果や新しい手法、実運用への影響が示されていません。また、既に取り上げ済みのAI・エージェント・研究系トピックと同じ"
+    },
+    "8c07f420ad814e2e0fbb4551dbaeec98": {
+      "score": 27,
+      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase addi",
+      "date": "2026-12-25",
+      "reason": "[Claude API Evaluation] AnthropicのIPO完了と引受会社の追加取得オプション行使、同時私募の完了を伝える企業金融ニュースであり、技術仕様や新製品、アーキテクチャ上の革新は含まれていません。資金調達による研究開発・事業拡大への波及は考えられますが、エンジニアにとっての直接的な影響は限定的です。さらに、既出キーワードであるAnthropicに関する続報ではあるものの、技"
+    },
+    "a0b6b246033a2226ee60494c493bc6e3": {
+      "score": 51,
+      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+      "date": "2026-12-25",
+      "reason": "[Claude API Evaluation] HPEがAWS Quick上にAI対応のセマンティックレイヤーを構築し、AWS以外も含むマルチクラウドのコスト分析を自然言語でセルフサービス化した点は、FinOpsの実運用やクラウド管理アーキテクチャに有用な事例です。特に、チケットベースの問い合わせを数秒の対話型分析へ置き換える点には具体的な業務インパクトがあります。一方で、基盤技術そのものの革新と"
+    },
+    "8e709f3fa867c418a5ff43172774fd3d": {
+      "score": 24,
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "date": "2026-12-25",
+      "reason": "[Claude API Evaluation] CodeQLのカスタムクエリ追加は、組織固有の脆弱性パターンを静的解析に組み込める実務的な機能であり、開発者のセキュリティ運用には有用です。一方で、既存のコードスキャン機能の設定・拡張に関する内容で、業界の前提を変える新技術やアーキテクチャ変更ではありません。セキュリティ運用ルール寄りの話題であることに加え、既出キーワードのGitHubに直接該当し、"
+    },
+    "8f1ba1a04d9e352848d9b83a9b2f24ea": {
+      "score": 34,
+      "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+      "date": "2026-12-25",
+      "reason": "[Claude API Evaluation] CrowdStrikeとGoDaddyのシークレット検出器追加は、漏洩したAPIキーや認証情報の早期発見につながる実務的なセキュリティ改善です。一方で、既存のSecret Scanningの検出対象拡張にとどまり、AIやアーキテクチャなど業界の前提を変える技術革新ではありません。GitHub関連の既出テーマに近いものの、今回は具体的な検出器追加という"
+    },
+    "83848ede50b4decb56c0fbae081771f2": {
+      "score": 49,
+      "title": "October 26, 2026",
+      "date": "2026-12-25",
+      "reason": "[Claude API Evaluation] Agent Platform Workbenchに対する組織ポリシーのカスタム制約がGAになり、インスタンスの作成・更新を構成条件で制御できる点は、エンタープライズ運用やガバナンスに有用です。dry-run対応も導入時の検証性を高めます。一方で、業界の前提を変える新技術ではなく、主な内容は既存プラットフォームの管理機能強化と依存パッケージ・証明書の更"
+    },
+    "f96b0e0871192f736c85a6282398de40": {
+      "score": 17,
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "date": "2026-12-25",
+      "reason": "[Claude API Evaluation] ペットの首輪でバイタルを計測し、チャットボットで解説する製品で、AIを活用した具体的な応用例ではあるものの、主軸は一般消費者向けのウェアラブルガジェットです。技術的にも業界のアーキテクチャや開発基盤を大きく変える内容ではなく、既出のAI関連トピックと重なるため減点しました。 [Editorial: AI/SaaS topic +5]"
+    },
+    "36319aa90cedd8bdb4880c0fc3ce265e": {
+      "score": 76,
+      "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+      "date": "2026-12-25",
+      "reason": "[Claude API Evaluation] サイバー防御向けに複数のサブエージェントを並列協調させる新しいAIモデルであり、脆弱性修正性能を大型モデルに近づけながらコストを半減した点は、AIエージェント基盤とセキュリティ自動化の両面で注目度が高いです。一方で、アクセスはFairwind Programに限定され、CWE-Bench v2での評価以外に実運用での有効性や誤検知率は不明です。また、"
+    },
+    "084d45091d938bc4a0ea191940e6ad2f": {
+      "score": 39,
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "date": "2026-12-22",
+      "reason": "[ScoreCache 2026-12-22] [ScoreCache 2026-12-22] [ScoreCache 2026-12-22] [Claude API Evaluation] 開発者がStravaの無料データエクスポートを活用して、課金対象の「Year in Sport」に似た共有カードを作る動きは、Vibe Codingやデータ再利用の実例としては興味深い一方、特定サービスの有料"
+    }
+  },
+  "outputs": {
+    "blog_path": "out/2026-12-25/blog.md",
+    "show_notes_path": "out/2026-12-25/show_notes.md",
+    "script_path": "out/2026-12-25/script_2hosts.md",
+    "audio_path": "out/2026-12-25/episode_audio.wav",
+    "video_full_path": null,
+    "note_draft_path": "out/2026-12-25/note_draft.md",
+    "eyecatch_path": null,
+    "chapters_path": "out/2026-12-25/chapters.json"
+  },
+  "cost": {
+    "llm": [
+      {
+        "model": "gpt-5.6-luna",
+        "calls": 35,
+        "input_tokens": 32667,
+        "output_tokens": 11698,
+        "cost_usd": 0.020571
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "calls": 21,
+        "input_tokens": 53901,
+        "output_tokens": 10680,
+        "cost_usd": 0.214602
+      },
+      {
+        "model": "gpt-6-luna",
+        "calls": 7,
+        "input_tokens": 123132,
+        "output_tokens": 2016,
+        "cost_usd": 0.013321
+      }
+    ],
+    "tts": {
+      "chars": 4925,
+      "audio_sec": 705.4,
+      "cost_usd": 0.136045
+    },
+    "openai_tts_details": [],
+    "total_cost_usd": 0.514539
+  }
+}

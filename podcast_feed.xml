@@ -25,6 +25,72 @@
     <itunes:type>episodic</itunes:type>
     <podcast:guid>c8740be2-51f9-4580-b870-b33d3c21aa21</podcast:guid>
     <item>
+      <title>#266 Google、サイバー防御向けの最新AIモデル「Gemini Helium for cyber」を発表 ほか</title>
+      <description>Tech News Radio Show Notes - #266 (2026-12-25)
+
+エピソード情報
+• エピソード: #266
+• 日付: 2026-12-25
+• 尺: 約 12 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• Gemini Helium for cyber is Google's latest AI model for cyber defense (https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/)
+• Linux 7.5: Dumping Kernel Panic Data to SPI Memory (https://dev.to/sharathjapa/linux-75-dumping-kernel-panic-data-to-spi-memory-2fm7)
+• A Sonnet for Another Machine (https://openai.com/index/surprising-agent-behavior-in-eim1)
+
+注目の深掘り
+• How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick (https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/)
+
+小ネタ・その他
+• Animating worlds (https://openai.com/index/animating-worlds)
+• Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore (https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/)</description>
+      <enclosure url="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-25/episode_audio.mp3" length="12090284" type="audio/mpeg" />
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">Studio Machikita-2026-12-25</guid>
+      <itunes:duration>12:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>Google、サイバー防御向けの最新AIモデル「Gemini Helium for cyber」を発表 ほか</itunes:title>
+      <itunes:episode>266</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>Tech News Radio Show Notes - #266 (2026-12-25)
+
+エピソード情報
+• エピソード: #266
+• 日付: 2026-12-25
+• 尺: 約 12 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• Gemini Helium for cyber is Google's latest AI model for cyber defense (https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/)
+• Linux 7.5: Dumping Kernel Panic Data to SPI Memory (https://dev.to/sharathjapa/linux-75-dumping-kernel-panic-data-to-spi-memory-2fm7)
+• A Sonnet for Another Machine (https://openai.com/index/surprising-agent-behavior-in-eim1)
+
+注目の深掘り
+• How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick (https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/)
+
+小ネタ・その他
+• Animating worlds (https://openai.com/index/animating-worlds)
+• Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore (https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/)</itunes:summary>
+      <link>https://technewsradio.tokyo/episodes/2026-12-25/index.html</link>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="オープニング" />
+        <psc:chapter start="00:00:21.930" title="Gemini Helium for cyber is Google's latest AI model for cyber defense" href="https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/" />
+        <psc:chapter start="00:01:54.240" title="Linux 7.5: Dumping Kernel Panic Data to SPI Memory" href="https://dev.to/sharathjapa/linux-75-dumping-kernel-panic-data-to-spi-memory-2fm7" />
+        <psc:chapter start="00:04:19.460" title="A Sonnet for Another Machine" href="https://openai.com/index/surprising-agent-behavior-in-eim1" />
+        <psc:chapter start="00:06:04.920" title="How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick" href="https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/" />
+        <psc:chapter start="00:08:04.710" title="Animating worlds" href="https://openai.com/index/animating-worlds" />
+        <psc:chapter start="00:10:19.160" title="Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore" href="https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/" />
+        <psc:chapter start="00:12:04.820" title="エンディング" />
+      </psc:chapters>
+    </item>
+    <item>
       <title>#265 金融サービス向け新「ChatGPT」、GPT-6.3 Astraでさらに賢く ほか</title>
       <description>Tech News Radio Show Notes - #265 (2026-12-24)
 
