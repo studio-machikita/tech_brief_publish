@@ -1,0 +1,42 @@
+[
+  {
+    "start_sec": 0.0,
+    "title": "オープニング",
+    "url": null
+  },
+  {
+    "start_sec": 21.83,
+    "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+    "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/"
+  },
+  {
+    "start_sec": 129.91,
+    "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+    "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/"
+  },
+  {
+    "start_sec": 228.13,
+    "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+    "url": "https://arxiv.org/abs/2612.37838"
+  },
+  {
+    "start_sec": 323.87,
+    "title": "I Built a Free Tool That Reveals Which Affiliate Programs Your Competitors Promote",
+    "url": "https://dev.to/benamar_bouhacina/i-built-a-free-tool-that-reveals-which-affiliate-programs-your-competitors-promote-415f"
+  },
+  {
+    "start_sec": 444.44,
+    "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+    "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/"
+  },
+  {
+    "start_sec": 579.9,
+    "title": "Automations cron trigger and more in Copilot for JetBrains",
+    "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
+  },
+  {
+    "start_sec": 680.91,
+    "title": "エンディング",
+    "url": null
+  }
+]

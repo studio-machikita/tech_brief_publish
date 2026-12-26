@@ -25,6 +25,72 @@
     <itunes:type>episodic</itunes:type>
     <podcast:guid>c8740be2-51f9-4580-b870-b33d3c21aa21</podcast:guid>
     <item>
+      <title>#267 エヌビディア、コードから編集可能な3Dシーンを生成するオープンソースの「nano-code2video」エージェントを…</title>
+      <description>Tech News Radio Show Notes - #267 (2026-12-26)
+
+エピソード情報
+• エピソード: #267
+• 日付: 2026-12-26
+• 尺: 約 11 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• Nvidia's open-source nano-code2video agent turns code into editable 3D scenes (https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/)
+• FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use (https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/)
+• Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems (https://arxiv.org/abs/2612.37838)
+
+注目の深掘り
+• I Built a Free Tool That Reveals Which Affiliate Programs Your Competitors Promote (https://dev.to/benamar_bouhacina/i-built-a-free-tool-that-reveals-which-affiliate-programs-your-competitors-promote-415f)
+
+小ネタ・その他
+• Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI (https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/)
+• Automations cron trigger and more in Copilot for JetBrains (https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/)</description>
+      <enclosure url="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-26/episode_audio.mp3" length="11399084" type="audio/mpeg" />
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">Studio Machikita-2026-12-26</guid>
+      <itunes:duration>11:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>エヌビディア、コードから編集可能な3Dシーンを生成するオープンソースの「nano-code2video」エージェントを…</itunes:title>
+      <itunes:episode>267</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>Tech News Radio Show Notes - #267 (2026-12-26)
+
+エピソード情報
+• エピソード: #267
+• 日付: 2026-12-26
+• 尺: 約 11 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• Nvidia's open-source nano-code2video agent turns code into editable 3D scenes (https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/)
+• FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use (https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/)
+• Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems (https://arxiv.org/abs/2612.37838)
+
+注目の深掘り
+• I Built a Free Tool That Reveals Which Affiliate Programs Your Competitors Promote (https://dev.to/benamar_bouhacina/i-built-a-free-tool-that-reveals-which-affiliate-programs-your-competitors-promote-415f)
+
+小ネタ・その他
+• Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI (https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/)
+• Automations cron trigger and more in Copilot for JetBrains (https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/)</itunes:summary>
+      <link>https://technewsradio.tokyo/episodes/2026-12-26/index.html</link>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="オープニング" />
+        <psc:chapter start="00:00:21.830" title="Nvidia's open-source nano-code2video agent turns code into editable 3D scenes" href="https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/" />
+        <psc:chapter start="00:02:09.910" title="FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use" href="https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/" />
+        <psc:chapter start="00:03:48.130" title="Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems" href="https://arxiv.org/abs/2612.37838" />
+        <psc:chapter start="00:05:23.870" title="I Built a Free Tool That Reveals Which Affiliate Programs Your Competitors Promote" href="https://dev.to/benamar_bouhacina/i-built-a-free-tool-that-reveals-which-affiliate-programs-your-competitors-promote-415f" />
+        <psc:chapter start="00:07:24.440" title="Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI" href="https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/" />
+        <psc:chapter start="00:09:39.900" title="Automations cron trigger and more in Copilot for JetBrains" href="https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/" />
+        <psc:chapter start="00:11:20.910" title="エンディング" />
+      </psc:chapters>
+    </item>
+    <item>
       <title>#266 Google、サイバー防御向けの最新AIモデル「Gemini Helium for cyber」を発表 ほか</title>
       <description>Tech News Radio Show Notes - #266 (2026-12-25)
 
