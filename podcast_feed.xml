@@ -25,6 +25,72 @@
     <itunes:type>episodic</itunes:type>
     <podcast:guid>c8740be2-51f9-4580-b870-b33d3c21aa21</podcast:guid>
     <item>
+      <title>#268 線形アテンション・トランスフォーマーはチューリング完全である:Lean 4による機械検証済み証明 ほか</title>
+      <description>Tech News Radio Show Notes - #268 (2026-12-27)
+
+エピソード情報
+• エピソード: #268
+• 日付: 2026-12-27
+• 尺: 約 13 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4 (https://arxiv.org/abs/2612.39772)
+• What Language Model Agents Can Infer from the Weights of DNA and Protein Models (https://arxiv.org/abs/2612.39780)
+• PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review (https://arxiv.org/abs/2612.39779)
+
+注目の深掘り
+• Anthropic's internal "Model 7" can solve complex problems without showing its work (https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/)
+
+小ネタ・その他
+• An update on OpenAI’s approach to safety cases (https://openai.com/index/openai-safety-cases-update)
+• From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock (https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/)</description>
+      <enclosure url="https://pub-c3e999ff4cb2493fad0cd117f713f9ed.r2.dev/episodes/2026-12-27/episode_audio.mp3" length="12865196" type="audio/mpeg" />
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">Studio Machikita-2026-12-27</guid>
+      <itunes:duration>13:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:title>線形アテンション・トランスフォーマーはチューリング完全である:Lean 4による機械検証済み証明 ほか</itunes:title>
+      <itunes:episode>268</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>Tech News Radio Show Notes - #268 (2026-12-27)
+
+エピソード情報
+• エピソード: #268
+• 日付: 2026-12-27
+• 尺: 約 13 分
+
+免責事項
+当番組の内容は各情報源の要約です。正確な情報は必ず下記の原文リンクよりご確認ください。誤りがある場合はお知らせください。
+
+出典リンク一覧
+本日のトップニュース
+• Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4 (https://arxiv.org/abs/2612.39772)
+• What Language Model Agents Can Infer from the Weights of DNA and Protein Models (https://arxiv.org/abs/2612.39780)
+• PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review (https://arxiv.org/abs/2612.39779)
+
+注目の深掘り
+• Anthropic's internal "Model 7" can solve complex problems without showing its work (https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/)
+
+小ネタ・その他
+• An update on OpenAI’s approach to safety cases (https://openai.com/index/openai-safety-cases-update)
+• From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock (https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/)</itunes:summary>
+      <link>https://technewsradio.tokyo/episodes/2026-12-27/index.html</link>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="オープニング" />
+        <psc:chapter start="00:00:22.060" title="Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4" href="https://arxiv.org/abs/2612.39772" />
+        <psc:chapter start="00:02:42.890" title="What Language Model Agents Can Infer from the Weights of DNA and Protein Models" href="https://arxiv.org/abs/2612.39780" />
+        <psc:chapter start="00:04:49.830" title="PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review" href="https://arxiv.org/abs/2612.39779" />
+        <psc:chapter start="00:06:50.710" title="Anthropic's internal &quot;Model 7&quot; can solve complex problems without showing its work" href="https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/" />
+        <psc:chapter start="00:08:55.130" title="An update on OpenAI’s approach to safety cases" href="https://openai.com/index/openai-safety-cases-update" />
+        <psc:chapter start="00:10:47.060" title="From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock" href="https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/" />
+        <psc:chapter start="00:12:53.020" title="エンディング" />
+      </psc:chapters>
+    </item>
+    <item>
       <title>#267 エヌビディア、コードから編集可能な3Dシーンを生成するオープンソースの「nano-code2video」エージェントを…</title>
       <description>Tech News Radio Show Notes - #267 (2026-12-26)
 

@@ -1,0 +1,377 @@
+{
+  "date": "2026-12-27",
+  "episode_date_local": "2026-12-27",
+  "content_snapshot_date": "2026-12-27",
+  "show_length_sec": 804,
+  "audio_size": 12865196,
+  "generated_at": "2026-12-26T23:38:48.216423+00:00",
+  "is_mock": false,
+  "picks": [
+    {
+      "item_id": "item-2b8ea7af",
+      "title": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
+      "title_ja": "線形アテンション・トランスフォーマーはチューリング完全である:Lean 4による機械検証済み証明",
+      "one_liner": "線形アテンションもチューリング完全と証明",
+      "fingerprint": "2b8ea7afaaaa5c37415870b73f705c86",
+      "score": 86,
+      "allowed_action": "FULLTEXT_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows FULLTEXT_SUMMARY.",
+      "source_names": [
+        "arXiv CS.LG"
+      ]
+    },
+    {
+      "item_id": "item-bcadecc1",
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "title_ja": "言語モデルエージェントはDNAやタンパク質モデルの重みから何を推論できるのか",
+      "one_liner": "LLMエージェントが生物モデルの重みから中身を読む",
+      "fingerprint": "bcadecc15ee5a838f98ee5e5f3a7d0a2",
+      "score": 84,
+      "allowed_action": "FULLTEXT_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows FULLTEXT_SUMMARY.",
+      "source_names": [
+        "arXiv CS.AI"
+      ]
+    },
+    {
+      "item_id": "item-90a36c10",
+      "title": "PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review",
+      "title_ja": "PeerEval:ピアレビューでLLMを順位付けするオープンツールキットとリーダーボード",
+      "one_liner": "LLM同士の相互評価で順位を作る公開基盤",
+      "fingerprint": "90a36c10bae8bb2a29354d5c5a2f52f0",
+      "score": 72,
+      "allowed_action": "FULLTEXT_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows FULLTEXT_SUMMARY.",
+      "source_names": [
+        "arXiv CS.CL"
+      ]
+    },
+    {
+      "item_id": "item-410a76bb",
+      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+      "title_ja": "アンスロピックの社内モデル「Model 7」、途中過程を示さずに複雑な問題を解決可能",
+      "one_liner": "Anthropicの未公開モデル、考えを見せず難問を解く",
+      "fingerprint": "410a76bb0d3455f66d6194056aa6ed0f",
+      "score": 66,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "The Decoder"
+      ]
+    },
+    {
+      "item_id": "item-fbf92033",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "title_ja": "OpenAIのセーフティケースへの取り組みに関する最新情報",
+      "one_liner": "OpenAIが学習の開始・停止をsafety caseで判断",
+      "fingerprint": "fbf92033a11b9c02bee6df77c5e8677f",
+      "score": 49,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "OpenAI News"
+      ]
+    },
+    {
+      "item_id": "item-c49d7d0e",
+      "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+      "title_ja": "キーワードから意図へ:Nice OneがAmazon Bedrockでアラビア語対応のAI商品検索を構築した方法",
+      "one_liner": "キーワード検索から意図理解のAI検索へ",
+      "fingerprint": "c49d7d0e2bf43d9105577536b338af7b",
+      "score": 49,
+      "allowed_action": "METADATA_SUMMARY",
+      "risks": [
+        "source_intent_promotional"
+      ],
+      "decision_reason": "Source allows METADATA_SUMMARY.",
+      "source_names": [
+        "AWS Machine Learning"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "item_id": "item-8c07f420",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement"
+    },
+    {
+      "item_id": "item-aa67d81b",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration"
+    },
+    {
+      "item_id": "item-1d5cc673",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "These are the Copilot skills GitHub employees use every day"
+    },
+    {
+      "item_id": "item-784dd0c2",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering"
+    },
+    {
+      "item_id": "item-921a82f9",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Inspect Channel Presence in a Collaborative E-commerce App: Authorization and Reconnect Handling"
+    },
+    {
+      "item_id": "item-7662249e",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Secret scanning adds Anthropic and Baseten detectors"
+    },
+    {
+      "item_id": "item-ddd5e82d",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B? — LessWrong"
+    },
+    {
+      "item_id": "item-83848ede",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 26, 2026"
+    },
+    {
+      "item_id": "item-7f8330fc",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Opening an OpenAI Office in Canada"
+    },
+    {
+      "item_id": "item-572c5b46",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Public monitoring adds alerts for generic patterns"
+    },
+    {
+      "item_id": "item-a83519dc",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "October 19, 2026"
+    },
+    {
+      "item_id": "item-ad41feea",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts"
+    },
+    {
+      "item_id": "item-733fde2d",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "20 Great Books to Read Over the Holidays 2026"
+    },
+    {
+      "item_id": "item-ce2e6aff",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Partnerships"
+    },
+    {
+      "item_id": "item-26f84a03",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Konecta, Lenders Find Deal to Cut €1.1 Billion Debt, Raise Money"
+    },
+    {
+      "item_id": "item-0b2ccdf0",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "It’s a tough time for influencers"
+    },
+    {
+      "item_id": "item-2e3b88cf",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "I Dreamed of Building a Holzhausen. It Was Worth It."
+    },
+    {
+      "item_id": "item-9c3e0999",
+      "reason": "Ranked too low (skip bucket).",
+      "title": "Do You Need the Apple Pencil for Your iPhone Duo?"
+    }
+  ],
+  "score_cache": {
+    "2e3b88cf22bb482ee60dea49d4d35af6": {
+      "score": 6,
+      "title": "I Dreamed of Building a Holzhausen. It Was Worth It.",
+      "date": "2026-12-27",
+      "reason": "[Claude API Evaluation] タイトルからは個人的な住宅・建築プロジェクト（Holzhausen）に関する体験談と見られ、AI、クラウド、プログラミング言語、アーキテクチャなどソフトウェア技術上の新規性や業界への影響が確認できません。一般的な技術ニュースとしての関連性がほぼないため、最低評価帯としました。"
+    },
+    "fbf92033a11b9c02bee6df77c5e8677f": {
+      "score": 49,
+      "title": "An update on OpenAI’s approach to safety cases",
+      "date": "2026-12-27",
+      "reason": "[Claude API Evaluation] AI開発における安全性評価、封じ込め、監視をトレーニング実行の開始・停止判断に結び付ける実務的なフレームワークであり、モデル開発プロセスへの影響は大きい。一方で、画期的な新技術や具体的な製品発表ではなく、安全運用・ガバナンス寄りの内容である。また、既出キーワードであるOpenAIやAIに関する同系統の話題のため、重複分として減点した。 [Editor"
+    },
+    "ce2e6aff420d72bbf56e8077be344bc9": {
+      "score": 12,
+      "title": "Partnerships",
+      "date": "2026-12-25",
+      "reason": "[ScoreCache 2026-12-25] [ScoreCache 2026-12-25] [Claude API Evaluation] タイトルが「Partnerships」のみで、提携先、技術内容、対象市場、実装や影響範囲が一切示されていません。技術革新やエンジニアリング上の意義を評価できる具体性がなく、一般的なビジネスニュースにとどまるため、低いスコアとします。 [Editorial:"
+    },
+    "aa67d81be23c3def159b4b6ff4694a34": {
+      "score": 44,
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "date": "2026-12-27",
+      "reason": "[Claude API Evaluation] AWS Quick上で、TableauやPower BIの既存ダッシュボードを会話ベースでQuickSight分析へ移行できる実用的な機能です。移行計画の承認、移行済み・近似変換・未対応箇所のレポートまで含み、BI運用の移行コストを下げる点はエンジニアにとって有益です。一方で、既存のBI移行自動化や生成AIによる分析支援の延長線上にある機能で、アーキ"
+    },
+    "1d5cc67304a1dbcee52515d0201a4127": {
+      "score": 43,
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "date": "2026-12-27",
+      "reason": "[Claude API Evaluation] GitHub社員によるCopilotの活用例や自動化の紹介であり、実務上の参考にはなるものの、新しいモデルや基盤技術、アーキテクチャを発表する記事ではありません。既取り上げキーワードの「copilot」に直接該当し、同じ活用・運用事例の角度であるため減点しています。 [Editorial: AI-focused source +6; AI/SaaS "
+    },
+    "7662249eab319017674de0e8166044a0": {
+      "score": 38,
+      "title": "Secret scanning adds Anthropic and Baseten detectors",
+      "date": "2026-12-27",
+      "reason": "[Claude API Evaluation] GitHubのSecret ScanningがAnthropicおよびBasetenの認証情報検出に対応する更新で、漏えいしたAPIキーの早期発見という実務上の価値はあります。一方で、主題はセキュリティ運用ルールと検出対象の拡張であり、基盤技術やAIモデル自体の革新ではありません。Anthropicという既出キーワードは含まれますが、既存話題の続報と"
+    },
+    "a83519dcb8e30a42884e0dbd090f884d": {
+      "score": 27,
+      "title": "October 19, 2026",
+      "date": "2026-12-27",
+      "reason": "[Claude API Evaluation] Agent Platform Workbench v2の更新ですが、内容は依存パッケージの更新と、Jupyter Serverのターミナル設定がDataprocプラグイン設定を上書きする不具合の修正に限られます。開発・運用上の改善ではあるものの、アーキテクチャやAI機能そのものの進化、業界への大きな影響はありません。また、既出キーワードであるAgen"
+    },
+    "784dd0c2ea4a0c0a5518751f2e6bec14": {
+      "score": 43,
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "date": "2026-12-27",
+      "reason": "[Claude API Evaluation] AIを悪用したソーシャルエンジニアリングと北朝鮮系ハッカーによる暗号資産取引所への侵入は、暗号資産業界や企業の端末防御に広く影響する重要なセキュリティ動向です。一方で、新しいAI基盤や製品の発表ではなく、既存の攻撃手法の高度化に関する報道であり、技術革新そのものとしてのインパクトは限定的です。既出のAI関連記事と完全に同じ話題ではなく、AIとWeb3"
+    },
+    "410a76bb0d3455f66d6194056aa6ed0f": {
+      "score": 66,
+      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+      "date": "2026-12-27",
+      "reason": "[Claude API Evaluation] 未公開の高度なAIモデルが、チェーン・オブ・ソートを外部に示さず複雑な数学問題を解き、短い攻撃コードも生成できるという点で、推論能力とAI安全性の両面に大きな技術的意義があります。特に、内部推論を監視・評価しにくくなることや、自動安全テストの約半数を見抜いたという報告は、モデル評価やアラインメント手法の前提に影響します。一方で、Anthropicおよ"
+    },
+    "ad41feea1084531e812c62668fbe1f7f": {
+      "score": 27,
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "date": "2026-12-27",
+      "reason": "[Claude API Evaluation] AIの出力品質とプロンプト設計に関する話題ではあるものの、技術的な新規性や実装上の進展はなく、英国の裁判官による運用上の提言にとどまります。AI関連の既出テーマと重複するため減点し、エンジニアリングへの直接的な影響も限定的と評価しました。 [Editorial: AI-focused source +6; AI/SaaS topic +5]"
+    },
+    "9c3e099975b8062a6b1e1a70b4744730": {
+      "score": 2,
+      "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
+      "date": "2026-12-27",
+      "reason": "[Claude API Evaluation] Appleの折りたたみ式iPhoneでApple Pencil USB-Cが利用可能になる点は新製品仕様としては注目できますが、主題はアクセサリー購入の是非に関する一般消費者向けレビューです。ソフトウェア技術、アーキテクチャ、AI、開発者エコシステムへの影響は限定的で、業界の前提を変えるような技術革新でもないため、重要度は最低評価帯としました。 [E"
+    },
+    "26f84a032b8edba9314075b0c25f1b69": {
+      "score": 12,
+      "title": "Konecta, Lenders Find Deal to Cut €1.1 Billion Debt, Raise Money",
+      "date": "2026-12-27",
+      "reason": "[Claude API Evaluation] アウトソーシング企業の債務再編と資金注入に関する金融・経営ニュースであり、ソフトウェア技術、AI、クラウド、プログラミング言語、アーキテクチャへの直接的な影響は限定的です。一般消費者向けガジェットではないものの、エンジニア視点での技術的新規性や業界の前提を変える要素が乏しいため、低い評価としました。"
+    },
+    "733fde2de86fd9746414250b4ac44dd5": {
+      "score": 15,
+      "title": "20 Great Books to Read Over the Holidays 2026",
+      "date": "2026-12-27",
+      "reason": "[Claude API Evaluation] 休日向けの書籍紹介記事であり、ソフトウェア技術、AI、クラウド、アーキテクチャなどの具体的な新規性や業界への影響はありません。作中ではデジタル意識の複製や長寿化といったAI・未来技術を扱っていますが、あくまで小説の題材であり、技術的発表や実装ではないため、一般消費者向け・非技術ニュースとして最低評価帯に近いスコアです。 [Editorial: AI/"
+    },
+    "bcadecc15ee5a838f98ee5e5f3a7d0a2": {
+      "score": 84,
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "date": "2026-12-27",
+      "reason": "[Claude API Evaluation] LLMエージェントが推論実行やフォワードパスなしに、DNA・タンパク質モデルの重みから学習データの由来、タスク、認識モチーフなどを推定できるか検証する研究で、AIの解釈可能性と生物学向け基盤モデルの監査に関わる新規性の高い内容です。モデル重みを対象にしたメタ推論は、モデル評価・知識抽出・データ漏洩分析などへの応用可能性があります。一方、現時点ではar"
+    },
+    "2b8ea7afaaaa5c37415870b73f705c86": {
+      "score": 86,
+      "title": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
+      "date": "2026-12-27",
+      "reason": "[Claude API Evaluation] 線形アテンション・Transformerがチューリング完全であることをLean 4で機械検証した点は、Transformerの計算能力とアーキテクチャ設計に関わる重要な理論成果です。固定サイズの状態行列で任意の部分再帰関数を計算できることを示しており、長文処理の効率化や推論モデルの設計に示唆があります。一方で、証明は理想化された設定や厳密な比率計算、"
+    },
+    "90a36c10bae8bb2a29354d5c5a2f52f0": {
+      "score": 72,
+      "title": "PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review",
+      "date": "2026-12-27",
+      "reason": "[Claude API Evaluation] LLMの評価方法そのものを改善するオープンツールキットと公開リーダーボードであり、モデル開発・選定・ベンチマークの実務に広く影響し得る重要度の高い発表です。単一のLLMを審査員にする際の自己優遇や判定バイアスに対し、複数モデルによる匿名相互評価、表示順の入れ替え、PRD Peer Rankによる集約を導入している点は技術的に具体性があります。一方で、"
+    },
+    "921a82f9d6cbbb251e67821f940339ee": {
+      "score": 43,
+      "title": "Inspect Channel Presence in a Collaborative E-commerce App: Authorization and Reconnect Handling",
+      "date": "2026-12-27",
+      "reason": "[Claude API Evaluation] リアルタイム共同アプリにおけるプレゼンス情報の認可、スナップショット検証、再接続時の状態再構築を具体的なPython実装とともに解説しており、実務上の有用性は高いです。特に、HTTP 200と業務上有効な状態を区別し、古いカーソルやローカル roster を破棄して再同期する設計は堅実です。一方で、既存のAbly、Pusher、Socket.IOなど"
+    },
+    "ddd5e82d95c67d36b702cabe4325a671": {
+      "score": 38,
+      "title": "Is buffer overflow detection already clean in Qwen3-32B? — LessWrong",
+      "date": "2026-12-27",
+      "reason": "[Claude API Evaluation] Qwen3-32Bという大規模言語モデルのコード理解・セキュリティ分析能力に関する話題で、AI技術として一定の関心があります。特にバッファオーバーフロー検出の精度や限界は、LLMを開発支援やセキュリティレビューへ導入する際に実務的な示唆を持ちます。一方で、タイトルは検証・考察レベルに見え、具体的なベンチマーク結果や新規アーキテクチャ、業界の前提を変え"
+    },
+    "7f8330fc2a4af5af3c51a11458177b9f": {
+      "score": 35,
+      "title": "Opening an OpenAI Office in Canada",
+      "date": "2026-12-27",
+      "reason": "[Claude API Evaluation] OpenAIのカナダ拠点開設と現地採用は事業展開としては注目されますが、技術仕様や新しいモデル、アーキテクチャの発表ではなく、エンジニアリングへの直接的な影響は限定的です。企業での在庫管理や財務文書レビューという導入事例には実用性があるものの、既出のAI・OpenAI関連トピックと近い内容であるため減点しています。 [Editorial: AI-fo"
+    },
+    "8c07f420ad814e2e0fbb4551dbaeec98": {
+      "score": 47,
+      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase addi",
+      "date": "2026-12-27",
+      "reason": "[Claude API Evaluation] AnthropicによるIPOの完了と引受会社の追加株式購入オプションの全行使、同時私募の成立は、同社の資金調達力やAIインフラ・モデル開発への投資余力を示す重要な企業動向です。一方で、記事自体に新しいモデル、アーキテクチャ、開発者向け機能などの技術的発表はなく、エンジニアへの直接的な影響は限定的です。Anthropic関連ではあるものの、既出のAI"
+    },
+    "c49d7d0e2bf43d9105577536b338af7b": {
+      "score": 49,
+      "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+      "date": "2026-12-27",
+      "reason": "[Claude API Evaluation] Amazon BedrockとOpenSearchを組み合わせ、アラビア語の曖昧な検索意図を捉える実運用の設計事例であり、検索品質改善や多言語ECに関心のあるエンジニアには有用です。一方で、基盤技術そのものの画期的な発明ではなく、既存の生成AI・セマンティック検索を具体的な業務へ適用したケーススタディという位置付けです。また、AI、Amazon、Be"
+    },
+    "572c5b46771b863cadffb9a540fb3eac": {
+      "score": 28,
+      "title": "Public monitoring adds alerts for generic patterns",
+      "date": "2026-12-24",
+      "reason": "[ScoreCache 2026-12-24] [Claude API Evaluation] GitHubのPublic monitoringに、特定プロバイダーに依存しない秘密情報（秘密鍵やデータベース接続文字列など）の検知アラートが追加される更新です。企業の認証情報漏えい対策として実務的な価値はありますが、既存のシークレット検知機能の拡張であり、技術的な新規性や業界への影響は限定的です。セキ"
+    },
+    "83848ede50b4decb56c0fbae081771f2": {
+      "score": 38,
+      "title": "October 26, 2026",
+      "date": "2026-12-27",
+      "reason": "[Claude API Evaluation] Agent Platform Workbenchに対する組織ポリシーのカスタム制約とドライラン対応のGAは、企業環境でのガバナンスや誤設定防止に有用です。一方で、機能の中心はインスタンス作成・更新の統制、依存パッケージや証明書の更新、脆弱性対応であり、技術的なブレークスルーやアーキテクチャ上の大きな進化とは言いにくい内容です。既出キーワードである「a"
+    },
+    "0b2ccdf0d26ca108f73c480e1a4b6151": {
+      "score": 10,
+      "title": "It’s a tough time for influencers",
+      "date": "2026-12-27",
+      "reason": "[Claude API Evaluation] インフルエンサーの収益環境悪化に関する一般的な市場動向であり、AI・クラウド・プログラミング言語・先端スタートアップなどの技術革新を扱っていません。ソフトウェアエンジニアへの直接的な影響や具体的な技術要素も乏しいため、一般消費者向け話題に近い低評価としました。"
+    }
+  },
+  "outputs": {
+    "blog_path": "out/2026-12-27/blog.md",
+    "show_notes_path": "out/2026-12-27/show_notes.md",
+    "script_path": "out/2026-12-27/script_2hosts.md",
+    "audio_path": "out/2026-12-27/episode_audio.wav",
+    "video_full_path": null,
+    "note_draft_path": "out/2026-12-27/note_draft.md",
+    "eyecatch_path": null,
+    "chapters_path": "out/2026-12-27/chapters.json"
+  },
+  "cost": {
+    "llm": [
+      {
+        "model": "gpt-5.6-luna",
+        "calls": 34,
+        "input_tokens": 28057,
+        "output_tokens": 10838,
+        "cost_usd": 0.018617
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "calls": 21,
+        "input_tokens": 50102,
+        "output_tokens": 10677,
+        "cost_usd": 0.206974
+      },
+      {
+        "model": "gpt-6-luna",
+        "calls": 6,
+        "input_tokens": 84515,
+        "output_tokens": 1425,
+        "cost_usd": 0.009164
+      }
+    ],
+    "tts": {
+      "chars": 5164,
+      "audio_sec": 756.7,
+      "cost_usd": 0.14594
+    },
+    "openai_tts_details": [],
+    "total_cost_usd": 0.470695
+  }
+}
